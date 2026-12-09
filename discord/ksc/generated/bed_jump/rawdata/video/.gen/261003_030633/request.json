@@ -1,0 +1,13 @@
+{
+  "prompt": "[Motion] Starting from this image. The boy's face lights up with a determined excited grin, he bends his knees and launches himself forward into a head-first dive, his body stretching out long and horizontal in the air, both arms reaching forward like a swimmer and both legs stretched out straight behind him. He dives down toward the bottom of the frame. At that same moment a cozy bed rises into view from the bottom edge of the frame: a soft white pillow and a light blue blanket with a folded white edge, drawn in the same bright cartoon style and the same vivid saturated colors as the character. He flies head-first onto the pillow and lands flat on his belly with a soft flop, his arms spread wide, the blanket puffing up softly around him. The hamster on his shoulder rides along for the whole dive, holding on tight, and bounces softly with him as they land, its eyes wide and happy. After the landing the boy lifts his head and turns his cheek onto the pillow with a sleepy content smile, his eyes half closing, cozy and happy on the bed. The bed stays in place at the bottom of the frame once it has arrived.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed), always facing the camera. [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24,
+    "keyframe": "output/discord/ksc/00_resource/01_key_frame/bed_jump/base.png"
+  },
+  "note": "v2 prompt (2026-10-03, user request): FORWARD head-first dive landing flat on his belly - v1 ended lying on his back (backward fall), user wants a dive into the bed instead. Uses its own keyframe 00_resource/01_key_frame/bed_jump/base.png (explicit path; the tree also has a shared base.png). prompt_suffix copied verbatim from _common.json."
+}

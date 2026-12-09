@@ -1,0 +1,12 @@
+{
+  "prompt": "[Motion] The hamster starts facing forward as in the first frame, then rotates in place about 70 degrees to the left, facing toward screen-left and walks forward in that direction in a steady two-legged (bipedal) walk cycle — one leg steps forward while the other steps back, arms swinging naturally and alternately opposite to the legs, a slight side-to-side body sway with each step. The character stays upright on two legs the entire time, NOT on all fours, NOT crouching down. The character stays centered in the frame the whole time, like a looping turn-then-walk cycle, not travelling off-screen.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera) [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "video_model": "bytedance/seedance-2.0-mini",
+  "duration": 4,
+  "resolution": "480p",
+  "aspect_ratio": "1:1",
+  "prompt_source": "new item requested 2026-09-24: motion prompt copied verbatim from output/weflab/gray_pirate/00_resource/02_video/walk_2legs/_config.json (same 70-degree-right-turn-then-walk motion), prompt_suffix copied from this tree's own _common.json",
+  "note": "first video generation for output/weflab/lightblue_student; full prompt = prompt + ' ' + prompt_suffix, both copied convention-compliant from ../_common.json's character_description/constraints",
+  "fps": 24,
+  "start_offset_frames": 0
+}

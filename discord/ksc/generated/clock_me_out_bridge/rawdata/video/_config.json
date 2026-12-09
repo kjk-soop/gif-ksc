@@ -1,0 +1,26 @@
+{
+  "constraints": "Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "character_description": "Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed), always facing the camera.",
+  "note": "new bridge item 2026-10-29 (user): first_frame = bed_jump/frame/097.png (boy asleep in bed), last_frame = work_think/frame/051.png (boy typing at laptop, thought bubble up, hamster slapping cheek). byteplus platform, first+last frame i2v. v1. v2 (2026-10-29, user): concept changed to dream-reveal - the bed scene shrinks into the upper-left thought bubble while the desk scene fades in around it; hamster already on shoulder slapping from the start. Added no-logo clause (v1 put an Apple logo on the laptop). v3 (2026-10-29, user): first/last frames swapped (first=work_think 051 desk scene, last=bed_jump 097 bed scene) - reverse reveal: thought bubble grows and its inside becomes the bed dream until it fills the frame. Hamster design anchoring is the priority (first frame now shows hamster). duration 5 -> 6, timeout 300 -> 600 ",
+  "usage": "per-item _config.json: prompt = '[Motion] ' + motion text; prompt_suffix = '[Character] ' + character_description + ' [Constraints] ' + constraints. compose_prompt() in s02_video.py already concatenates prompt + ' ' + prompt_suffix to build the final text sent to the model - no code change needed. The [Label] prefixes visually separate each element in the final prompt.",
+  "prompt": "[Motion] Fixed shot, camera does not move. Shot 1: starting from this image, the boy keeps typing at the laptop with his tired worried face, the hamster sits on his shoulder and keeps slapping his cheek in a fast steady rhythm. Shot 2: the white thought bubble high in the upper-left corner grows bigger and bigger while its flat white inside turns into the bed scene: the boy appears sleeping under a blanket on a pillow, still small and framed inside the bubble, right next to and clearly attached to the boy's head with its small round tail dots. Shot 3: the bubble keeps expanding slowly until the sleeping-in-bed scene fills the entire frame edge to edge, ending exactly in the pose and framing of the last image.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed), always facing the camera. [Constraints] Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/discord/ksc/generated/clock_me_out_bridge/rawdata/image/base.png",
+    "last_frame": "output/discord/ksc/00_resource/02_video/bed_jump/frame/097.png",
+    "fps": 24,
+    "duration": 6,
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 600,
+    "resolution": null,
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null
+  }
+}

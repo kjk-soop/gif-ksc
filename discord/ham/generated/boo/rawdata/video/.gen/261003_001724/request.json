@@ -1,0 +1,15 @@
+{
+  "source_script": "manual, this session",
+  "prompt": "[Motion] A cute chibi hamster wearing a crossbody bag stands in place on the green background. Its tan fur and cream muzzle stay visible throughout. Its eyes narrow into a sly, playful grin. Its left arm reaches out horizontally to its side, elbow bent. Its wrist curls down at the end, closing into a fist with only its thumb sticking out, a short stubby thumb pointing straight down. Its right paw cups beside its mouth like a small megaphone. The hamster says \"boooo~\" in a playful, teasing tone. Its head rocks side to side in a bouncy, exaggerated wobble while it boos. The whole performance stays light, silly, and cartoonish - a playful jeer. Motion stays smooth and slow, easy to read frame by frame.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera) [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24,
+    "keyframe": "output/discord/ham/00_resource/01_key_frame/base.png"
+  },
+  "prompt_source": null,
+  "note": "take 9: per user feedback - (1) dropped the camera pull-back entirely (take8's version zoomed out too far, showing feet that don't need to be visible; back to the suffix's default static chest-up framing); (2) hand was still reading as an index-point, not a thumb - per user's clarified orientation (arm horizontal to the side, wrist bends down at the end) rewrote it as 'left arm reaches out horizontally ... wrist curls down ... short stubby thumb', separating the arm's horizontal reach from the thumb's downward point so only the wrist/thumb transition carries the 'down' instruction. Dropped the now-irrelevant 'feet stay planted' line since feet are out of frame again. 2026-10-02"
+}

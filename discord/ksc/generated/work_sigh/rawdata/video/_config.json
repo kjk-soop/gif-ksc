@@ -1,0 +1,21 @@
+{
+  "constraints": "Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "character_description": "Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed), always facing the camera.",
+  "note": "v7 prompt (2026-10-03, user request): make the typing motion clearly visible and add working gestures - hands bounce across the keys, shoulders bob, lean in close to the screen then back, one hand taps the trackpad twice, then back to the keys - while keeping the mild slightly-tired awake look from v6 (half-open eyes, one quiet breath, faint tired smile at the end). No thought bubble, no mug/plant. Shared keyframe 00_resource/01_key_frame/base.png; prompt_suffix verbatim from _common.json.",
+  "usage": "per-item _config.json: prompt = '[Motion] ' + motion text; prompt_suffix = '[Character] ' + character_description + ' [Constraints] ' + constraints. compose_prompt() in s02_video.py already concatenates prompt + ' ' + prompt_suffix to build the final text sent to the model - no code change needed. The [Label] prefixes visually separate each element in the final prompt.",
+  "prompt": "[Motion] Starting from this image. A simple desk with an open laptop rises into view from the bottom edge of the frame. The boy lowers his raised fists and rests his hands on the laptop keyboard. He works actively: his hands bounce across the keys in quick bursts, his shoulders bob with the typing, and his eyes track the screen. He pauses, leans in close to the screen to read, then leans back and keeps typing. One hand slides to the trackpad and taps it twice, then both hands return to the keys. The hamster on his shoulder watches the screen too. After a while the work slows him down: his typing gets slower, he lets out one quiet breath, and his eyelids lower to half open and stay there, so his eyes stay awake and softly weary. He keeps working at the keyboard to the end, and a small tired smile lifts one corner of his mouth while his fingers rest on the keys. Only the boy, the laptop and the hamster are in the frame, on the flat green background.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed), always facing the camera. [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "platform": "byteplus",
+    "duration": 4,
+    "resolution": "480p",
+    "fps": 24,
+    "keyframe": "output/discord/ksc/generated/work_sigh/rawdata/image/base.png",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300
+  }
+}

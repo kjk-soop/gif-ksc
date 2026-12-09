@@ -1,0 +1,12 @@
+{
+  "prompt": "[Motion] The hamster walks forward in a steady two-legged (bipedal) walk cycle, its body and head angled toward screen-left at about a 75-degree diagonal the whole time, as if strolling off toward the left side of the frame. One leg steps forward while the other steps back, arms swing naturally and alternately opposite to the legs, with a slight side-to-side body sway on each step. The character stays upright on two legs, stays centered in the frame, and keeps that same screen-left-facing diagonal angle throughout the whole clip.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), wearing a big red cap backwards (bill pointing toward the back of the head, covering both ears), carrying a black drawstring shoe bag slung on its back [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "video_model": "bytedance/seedance-2.0-mini",
+  "duration": 4,
+  "resolution": "480p",
+  "aspect_ratio": "1:1",
+  "prompt_source": "user request 2026-09-24: angle needs to be 15 degrees further left - bumped from 60 to 75 degrees",
+  "note": "full prompt = prompt + ' ' + prompt_suffix, prompt_suffix copied convention-compliant from ../_common.json's character_description/constraints; motion prompt intentionally has no turn/rotate/spin verbs and no negated clauses",
+  "fps": 24,
+  "start_offset_frames": 0
+}

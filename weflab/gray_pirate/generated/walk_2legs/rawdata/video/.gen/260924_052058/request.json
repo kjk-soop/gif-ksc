@@ -1,0 +1,13 @@
+{
+  "prompt": "[Motion] The hamster starts facing forward as in the first frame, then rotates in place about 70 degrees to the right (turning clockwise so it ends up facing toward screen-right, a clear diagonal-to-side turn, NOT a full spin), and once turned, walks forward in that direction in a steady two-legged (bipedal) walk cycle — one leg steps forward while the other steps back, arms swinging naturally and alternately opposite to the legs, a slight side-to-side body sway with each step. The character stays upright on two legs the entire time, NOT on all fours, NOT crouching down. The character stays centered in the frame the whole time, like a looping turn-then-walk cycle, not travelling off-screen.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera) [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24
+  },
+  "prompt_source": "user request 2026-09-24: restored active video.mp4 to the right-turn take (_tries/video_009.mp4) and re-extracted frames from it",
+  "note": "full prompt = prompt + ' ' + prompt_suffix, both copied from ../_common.json's character_description/constraints; active video.mp4/frame/ now match the right-turn take from _tries/video_009.mp4 (restored, not regenerated); the left-turn take (previously active) was archived to _tries/"
+}

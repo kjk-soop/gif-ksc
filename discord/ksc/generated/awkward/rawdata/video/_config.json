@@ -1,0 +1,24 @@
+{
+  "constraints": "Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "character_description": "Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed), always facing the camera.",
+  "note": "prompt is the one recorded in that attempt's meta.json; fps 24 is derived from 97 frames over the 4 s clip; model/duration are repo defaults, not a record",
+  "usage": "per-item _config.json: prompt = '[Motion] ' + motion text; prompt_suffix = '[Character] ' + character_description + ' [Constraints] ' + constraints. compose_prompt() in s02_video.py already concatenates prompt + ' ' + prompt_suffix to build the final text sent to the model - no code change needed. The [Label] prefixes visually separate each element in the final prompt.",
+  "source_script": "src/pipeline/sticker_pipeline.py (run_video_stage)",
+  "prompt": "Starting from this image. The boy gradually raises his right hand from the chest up to the back of his head and scratches the back of his head awkwardly a couple of times, sheepishly (his fingers in the hair at the back of the head, elbow out to the side). At the same time his confident smile changes into a small embarrassed sheepish smile - closed mouth, shy eyes looking slightly down and to the side - and his left hand STAYS clenched as a fist and lowers down QUICKLY, dropping from chest level to his side at hip level in one fast, decisive downward motion of the fist - clearly faster than the scratching motion. Keep the ENTIRE image in the same bright, light, vivid color tone as the first frame at every moment - the bright vivid green background and all the character's colors (white hoodie, skin, hair, hamster fur, blue straps) must never darken, mute, desaturate, or shift towards grey or brown; everything stays just as bright and saturated as the first frame. A single big comic-style glossy light-blue sweat drop appears at the left temple of his head and slides slowly down along the left side of his head, following the edge of his hair, moving slightly downward by the end. The hamster on his shoulder does the SAME action: it also raises one of its little paws up to its own head and scratches its head sheepishly a couple of times in sync with the boy. The hamster KEEPS ITS EYES exactly as in the first frame - same shape, same size, no eye-shape change at all; only its mouth changes into a small sheepish smile, and a single small glossy sweat drop appears on its own head beside its ear and slides slightly down while it scratches - the hamster mirrors the boy's sheepish head-scratching motion while its eyes stay completely unchanged. Static camera. Same character design, hair, clothes, and colors throughout - no color shifting, no body distortion. Solid flat vivid green chroma-key background (the exact same green as the first frame, hex #1DC065) filling the frame edge to edge the entire time - no frame, border, vignette, or white margin. No sparkles, twinkle icons, motion lines, or other new decorative graphics - only the character, his hand motion, and the sweat drop.",
+  "prompt_suffix": null,
+  "api_parameter": {
+    "platform": "byteplus",
+    "duration": 4,
+    "resolution": "480p",
+    "fps": 24,
+    "keyframe": "output/discord/ksc/generated/awkward/rawdata/image/base.png",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300
+  },
+  "prompt_source": "output/discord/ksc_emoji/01_video/awkward/meta.json",
+  "attempt_source": "02_video/mussuk"
+}

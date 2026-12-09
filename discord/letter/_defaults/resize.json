@@ -1,0 +1,6 @@
+{
+  "values": {
+    "resize_size": 320
+  },
+  "note": "Standard default, matching discord/ksc, discord/ham, weflab/base."
+}

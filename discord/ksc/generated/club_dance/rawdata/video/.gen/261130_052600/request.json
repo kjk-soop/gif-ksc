@@ -1,0 +1,25 @@
+{
+  "prompt": "[Motion] Fixed front shot, hand-drawn flat 2D chibi anime animation with flat colors and bold outlines, over a flat painted neon nightclub stage backdrop. The boy performs the Bully Maguire strut dance with a loose, cocky swagger, in a seamless loop that ends in its opening pose. Shot 1: he flings both arms wide open with his chest out and head tilted up, knees bent in a wide stance. Shot 2: both arms swing up and circle over his head from front to back in big loops while his body twists side to side. Shot 3: his arms drop to waist height and roll round and round in front of his belly, left and right hand crossing over each other, as his hips swing side to side with knees bent, leaning slightly forward and bobbing his head. Shot 4: both arms rise and his hands meet above his head in a loop while his hips keep swaying left and right. The same sequence then repeats once more and he returns to the arms-wide opening pose. The hamster on his shoulder dances along, swaying and waving its tiny paws in time.",
+  "prompt_suffix": "[Character] The boy and the hamster keep exactly the 2D chibi look of the reference image: sunglasses, headset, pink crown cat-ear headband, black hoodie. [Constraints] Keep only one boy and one hamster in the frame, subtitle-free, no logo, no glitter sparkles. The face stays stable without deformation.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/discord/ksc/00_resource/01_key_frame/previz_front_gamer/_tries/base_011_full.png",
+    "reference_video": "previz",
+    "previz_prefix": "The character is [Image 1]; the opening frame matches [Image 1]. Follow the body motion, arm movements and timing of [Video 1] exactly; ignore its rendering style, shading and perspective. In [Video 1] the purple block is the character himself (not a background), the cyan ball is his left hand, the lime ball is his right hand, the small yellow blocks on his shoulder are his hamster and its paws, and the grey boxes are the club stage, floor and wall; no purple, cyan, lime, yellow or grey blocks appear in the result.",
+    "last_frame": null,
+    "fps": 24,
+    "duration": 8,
+    "ratio": "9:16",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 600,
+    "resolution": "480p",
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null
+  },
+  "note": "previz club_dance (8s loop, 9:16, lowest quality 480p)"
+}

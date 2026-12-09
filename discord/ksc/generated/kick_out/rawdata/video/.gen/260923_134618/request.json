@@ -1,0 +1,12 @@
+{
+  "prompt": "Starting from this image, a white door opens by itself behind the boy. Hamster has solid black eyes, no sclera. In sync, both: open-hand gesture at the door while smiling, then a big wide-open-mouth grin while pointing with ONE hand only (boy's index finger, hamster's one paw) straight at the viewer, the other hand/paw staying relaxed at the side. Then that same one hand/paw swings back so the THUMB points at the door behind them, while the grin drops to a flat neutral face - eyes and eyebrows stay clearly drawn and visible, never blank or missing, just no smile - through the end. Boy and hamster match every beat exactly, same timing. Composition fixed, same character design. Flat #1DC065 green background, edge to edge, no decorations.",
+  "prompt_suffix": null,
+  "video_model": "bytedance/seedance-2.0-mini",
+  "duration": 4,
+  "resolution": "480p",
+  "aspect_ratio": "1:1",
+  "fps": 24,
+  "start_offset_frames": 0,
+  "keyframe": "output/discord/ksc/00_resource/01_key_frame/base.png",
+  "note": "fixed again: the previous concise generation both blanked out the face at the neutral beat (missing eyes/eyebrows, the recurring artifact) and had both hands point forward instead of one hand thumb-pointing at the door. Reworded to explicitly require ONE hand only for the point/thumb gesture and eyes/eyebrows staying visible and never blank."
+}

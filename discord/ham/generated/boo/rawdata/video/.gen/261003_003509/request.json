@@ -1,0 +1,15 @@
+{
+  "source_script": "manual, this session",
+  "prompt": "[Motion] A cute chibi hamster wearing a crossbody bag stands in place on the green background. Its tan fur and cream muzzle stay visible throughout. Its eyes narrow into a sly, playful grin. Its left hand forms a fist held upright in front of its chest, knuckles facing forward, with its thumb sticking straight down from the bottom of the fist. The fist wags up and down. Its right paw cups beside its mouth like a small megaphone. The hamster says \"boooo~\" in a playful, teasing tone. Its head rocks side to side in a bouncy, exaggerated wobble while it boos. The whole performance stays light, silly, and cartoonish - a playful jeer. Motion stays smooth and slow, easy to read frame by frame.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera) [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24,
+    "keyframe": "output/discord/ham/00_resource/01_key_frame/base.png"
+  },
+  "prompt_source": null,
+  "note": "take 10: per user feedback - take9's 'arm reaches out horizontally' made the hand/gesture disappear from every sampled frame (model stuck to keyframe's resting pose). Rolled back to a chest-level fist (closer to take8, which did render) and added the explicit orientation the user asked for ('held upright', 'knuckles facing forward') so the fist's vertical axis is unambiguous, instead of leaving rotation to the model (which kept reading as a flat index-point). Camera framing from take9 (no pull-back, chest-up, feet out of frame) kept since that part worked. 2026-10-03"
+}

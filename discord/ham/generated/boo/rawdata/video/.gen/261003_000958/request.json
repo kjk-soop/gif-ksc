@@ -1,0 +1,15 @@
+{
+  "source_script": "manual, this session",
+  "prompt": "[Motion] Camera pulls back slightly at the start, then holds steady. A cute chibi hamster wearing a crossbody bag stands in place on the green background. Its tan fur and cream muzzle stay visible throughout. Its eyes narrow into a sly, playful grin. Its left hand makes a thumbs-down gesture, thumb only with its other fingers curled into a fist, held in front of its chest and wagging up and down. Its right paw cups beside its mouth like a small megaphone. The hamster says \"boooo~\" in a playful, teasing tone. Its head rocks side to side in a bouncy, exaggerated wobble while it boos. Its feet stay planted on the ground the whole time. The whole performance stays light, silly, and cartoonish - a playful jeer. Motion stays smooth and slow, easy to read frame by frame.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera) [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24,
+    "keyframe": "output/discord/ham/00_resource/01_key_frame/base.png"
+  },
+  "prompt_source": null,
+  "note": "take 8: per user feedback - (1) re-added 'camera pulls back slightly at the start, then holds steady' (user explicitly wants this; scoped to the start so it doesn't fully fight the shared Static camera constraint for the rest of the clip); (2) take7's thumb still read as a generic finger, not a thumb - added a short 'thumb only with its other fingers curled into a fist' clarifier (kept short, not full anatomy, which previously backfired); (3) dropped the 'small round pucker' mouth-shape clause entirely - user preferred the mouth when it WASN'T forced into that shape (it kept rendering as a 'C' squiggle), so now the mouth just follows the 'boooo~' line naturally with no explicit shape instruction. 2026-10-02"
+}

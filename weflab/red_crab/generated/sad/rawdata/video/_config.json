@@ -1,0 +1,21 @@
+{
+  "constraints": "Starting from this image. Static camera, same framing/proportions/colors. Character must stay 100% inside the frame — no body part, hat, or bag may ever cross the frame edges. Flat green chroma-key background.",
+  "character_description": "chibi hamster with soft light crimson red fur, cream muzzle and belly, plain solid black eyes no white sclera, no visible ears, wearing a crab-shaped hat on its head (a bright red rounded crab shell with two black bead eyes, two red claws and four red legs, worn like a fitted cap), carrying a white triangular rice-ball crossbody bag with a dark green seaweed strip on its side.",
+  "note": "new item for red_crab: cute crying with eye-rubbing fists and shoulder sobs. keyframe omitted -> falls back to shared base.png.",
+  "usage": "per-item _config.json: prompt = '[Motion] ' + motion text; prompt_suffix = '[Character] ' + character_description + ' [Constraints] ' + constraints.",
+  "prompt": "[Motion] The hamster faces the camera directly, standing upright on two legs with a cute sad crying expression — both solid black eyes look slightly upward with tiny teardrops forming at the outer corners, the eyebrows slant upward in the center, and the mouth forms a small trembling pout. Both hands are brought up to the face, balled into loose fists rubbing at the eyes in a gentle wiping motion — alternating left and right hand wiping each eye. The shoulders shake subtly with soft, rhythmic sobs — a gentle up-and-down quiver in the upper body. The crab-shaped hat stays securely on the head. The crossbody onigiri bag rests against the hip. The overall motion is tender and endearing, like a child crying softly. The character stays 100% inside the frame at all times, centered at the same screen position throughout the clip, with the crying motion contained fully within the frame bounds.",
+  "prompt_suffix": "[Character] chibi hamster with soft light crimson red fur, cream muzzle and belly, plain solid black eyes no white sclera, no visible ears, wearing a crab-shaped hat on its head (a bright red rounded crab shell with two black bead eyes, two red claws and four red legs, worn like a fitted cap), carrying a white triangular rice-ball crossbody bag with a dark green seaweed strip on its side. [Constraints] Starting from this image. Static camera, same framing/proportions/colors. Character must stay 100% inside the frame — no body part, hat, or bag may ever cross the frame edges. Flat green chroma-key background.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "duration": 4,
+    "resolution": "480p",
+    "fps": 24,
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "keyframe": "output/weflab/red_crab/generated/sad/rawdata/image/base.png"
+  }
+}

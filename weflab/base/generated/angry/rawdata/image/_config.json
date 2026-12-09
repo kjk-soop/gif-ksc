@@ -1,0 +1,15 @@
+{
+  "source_script": "scripts/palette_swap/ps_00_key_frame.py",
+  "prompt": "Full-body, front-facing shot of this exact chibi cartoon hamster character. Keep every color and design detail exactly identical to the reference image — same fur color, cheek/nose/eye colors, blue diagonal chest strap connected to a knotted cloth pouch on the back, and bold dark cartoon outline style. Do not recolor or redesign anything.\nSolid flat green-screen background exactly RGB(0,255,0) — the pure, vivid, saturated bright green used in film/TV chroma-key screens. NOT teal, NOT mint, NOT cyan-tinted, NOT a desaturated or muted green — a single flat pure green filling the frame edge to edge, no gradient, no border, no vignette, no other elements. This color must not appear anywhere on the character.\nFlat, unshaded cel-shading only — no gradient, no highlight, no shadow, no ambient occlusion; every colored region is a single flat solid color. Keep the black outline exactly as bold and unchanged. The fur color, the strap/bag color, the eyes/nose/mouth colors, and the background color must all be clearly distinct from each other — no color may repeat between regions.",
+  "prompt_suffix": "",
+  "prompt_source": "output/Fin/palette_swap/videos_v3/01_video/meta.json -> keyframe_prompt",
+  "reference_image_note": "meta.json records only the RESULT of this stage (keyframe: output/palette_swap/260907_hamster_full_body_keyframe_greenscreen_v3.png), in the pre-Fin path form and absent from disk - the input reference the prompt's 'exact reference image' refers to isn't in the tree either (config/characters/boy_hamster/profile.json points at output/pure_base_boy_hamster_retouch.png, also missing). Fill this in before re-running stage 00.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "reference_image": null,
+    "model": "dola-seedream-5-0-flash-260915",
+    "size": "1024x1024"
+  },
+  "note": "one shared keyframe for all six motions (base.png at the stage root); prompt is the recorded one, while image_model/strength/aspect_ratio are seeded repo defaults - meta.json records no image settings for the keyframe; shape wording (pose, limbs, body form, crop change) removed on request 2026-09-19 - original wording kept in output/Fin/palette_swap/videos_v3/01_video/meta.json",
+  "other_keyframes": {}
+}

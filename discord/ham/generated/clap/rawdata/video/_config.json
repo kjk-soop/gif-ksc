@@ -1,0 +1,23 @@
+{
+  "constraints": "Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "character_description": "Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), wearing a crossbody bag",
+  "note": "fps 8 is derived from the frame count over the 4 s clip (matches config/generation_defaults.json); sizes in the deliverable names come from the actual packed files (320 px APNG, 128 px WEBP)",
+  "usage": "per-item _config.json: prompt = '[Motion] ' + motion text; prompt_suffix = '[Character] ' + character_description + ' [Constraints] ' + constraints. compose_prompt() in s02_video.py concatenates prompt + ' ' + prompt_suffix to build the final text sent to the model.",
+  "source_script": "src/pipeline/sticker_pipeline.py (run_video_stage)",
+  "prompt": "The hamster nods its head down and up quickly and repeatedly while smiling brightly, with relaxed, neutral eyebrows throughout (no furrowed, angled, or intense eyebrow expression), both paws held together in front of its chest in a cheering 'fighting!' pose. A cross-shaped, four-pointed sparkle glints in the air beside each side of its head — not on or near the eyes — with the two sparkles at noticeably different sizes, one clearly larger than the other. The character returns to the exact starting pose and framing at the end, for a seamless looping animation. Solid flat chroma-key background (#FF00FF) the entire time, filling the frame edge to edge — no photo frame, border, vignette, white margin, or card mount around the image; the chroma-key background must touch all four edges with nothing else outside it. Same character design and art style throughout. The character's exact fur, skin, and outfit colors must stay identical to the first frame for the whole clip — no color shifting, fading, darkening, or hue change. The character's body shape, proportions, and size must also stay exactly as in the first frame throughout — no stretching, squashing, warping, or other distortion of its form. No sparkles, twinkle icons, motion lines, or any other new decorative graphic — only the character and its motion.",
+  "prompt_suffix": null,
+  "api_parameter": {
+    "platform": "byteplus",
+    "duration": 4,
+    "resolution": "480p",
+    "fps": 24,
+    "keyframe": "output/discord/ham/generated/clap/rawdata/image/base.png",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300
+  },
+  "prompt_source": "output/discord/260904-1851/01_video/ham_clap/meta.json"
+}

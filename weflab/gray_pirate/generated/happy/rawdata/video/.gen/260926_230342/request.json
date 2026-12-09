@@ -1,0 +1,12 @@
+{
+  "prompt": "[Motion] The hamster stands upright on two legs, facing the camera directly. A small brown wooden treasure chest with gold trim appears instantly in front of the hamster at the very start — it's just suddenly there, no slow fade-in, appearing in a blink. The hamster immediately flings the chest lid open in one fast, energetic motion. Right away, a massive shower of shiny gold coins erupts from the chest and fills the air — coins spray upward and outward, raining down continuously for a long, extended sequence. The coins keep pouring out in an endless cascade, sparkling and spinning, filling the frame with gold. The hamster spreads its arms wide in a joyful celebrating pose, bouncing with excitement, head tilting back slightly, enjoying the long rain of treasure. The gold coin shower lasts for most of the clip — a prolonged, abundant downpour of coins. The chest remains open, spilling coins nonstop. The character's center point remains locked — no drifting. The hamster remains fully inside the frame at all times, no part ever clips. The coins stay within the frame.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), same black eyepatch, same red pirate tricorn hat. The mouth is closed in an excited happy smile — lips together, no open mouth, no teeth visible. [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24
+  },
+  "note": "2026-09-27: new item — pirate hamster opening treasure chest, gold coins bursting out"
+}

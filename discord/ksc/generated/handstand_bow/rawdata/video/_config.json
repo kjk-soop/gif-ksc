@@ -1,0 +1,21 @@
+{
+  "constraints": "Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "character_description": "Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed), always facing the camera.",
+  "note": "2026-09-24: prompt composed from motion + character_description + constraints (latter two sourced from ../_common.json), each tagged with [Label] prefix ([Motion]/[Character]/[Constraints]) per established convention (see robber/_config.json). Motion: kneeling dogeza bow that transitions into an elbows-on-ground tripod handstand, hamster mirrors in sync, both crying throughout per user request (2026-09-24). Removed the 'always facing the camera, never turning' clause per user request (2026-09-24) - physically impossible to keep during an inverted handstand, was forcing bad renders.",
+  "usage": "per-item _config.json: prompt = '[Motion] ' + motion text; prompt_suffix = '[Character] ' + character_description + ' [Constraints] ' + constraints. compose_prompt() in s02_video.py already concatenates prompt + ' ' + prompt_suffix to build the final text sent to the model - no code change needed. The [Label] prefixes visually separate each element in the final prompt.",
+  "prompt": "[Motion] Starting from this image, the boy drops to his knees and bows deeply forward in a dogeza-style apology, pressing his palms flat onto the ground and lowering his head down near his hands. Then, keeping both elbows and forearms planted firmly flat on the ground exactly where they landed, he kicks his legs straight up into the air one after another, inverting his body into a tripod handstand - hips lifted high overhead, legs straight and pressed together pointing straight up, head staying low between his forearms near the ground, in an exaggerated, over-the-top, comedic apology pose. He is crying the entire time - eyes scrunched shut, mouth open in a wavering sob, big tears streaming down his face and dripping off, face flushed - the same crying, pained, apologetic expression held throughout, even while upside down. AT THE EXACT SAME TIME the hamster on his shoulder mirrors the same sequence in miniature: it first presses its tiny front paws together and bows its head down, then plants its front paws flat on the boy's shoulder and kicks its hind legs straight up into the same tripod handstand pose beside the boy's head, its whole body inverted in sync with his, also crying with scrunched shut eyes and its own tiny tears streaming down.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed). [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background, exact hex #1DC065, edge to edge, no border or vignette. No text, sparkles, or other decorations.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "duration": 4,
+    "resolution": "480p",
+    "fps": 24,
+    "keyframe": "output/discord/ksc/generated/handstand_bow/rawdata/image/base.png",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "constraints": "Starting from this image. Static camera, same framing/proportions/colors. Flat green chroma-key background (#00FF00).",
+  "character_description": "Chibi ninja hamster with two-tone fur: royal blue on head and upper body/back, warm ivory on belly, a small round tail matching the royal blue back fur color, bare chin, bold dark cartoon outline on every contour, plain solid black eye, no white sclera. Wearing a single black ninja outfit:  A rectangular silver metal plate is attached to the front on the forehead. A single small black katana sword is strapped diagonally across the back.  ",
+  "note": "angry v2: dynamic ninjutsu — power stance drop, rapid 3-seal sequence (ram→tiger→dragon), chakra burst, energetic and fierce",
+  "usage": "per-item _config.json: prompt = '[Motion] ' + motion text; prompt_suffix = '[Character] ' + character_description + ' [Constraints] ' + constraints. compose_prompt() in s02_video.py concatenates prompt + ' ' + prompt_suffix to build the final text sent to the model.",
+  "prompt": "[Motion] The ninja hamster snaps into action from a still standing pose — feet spread wider into a power stance, knees bent, body drops low and grounded. Both arms whip up explosively from the sides, elbows sharply bending, hands slamming together at chest center with force. The fingers rapidly flash through a sequence of three different ninjutsu hand seals in quick succession — first the ram seal, then the tiger seal, finally the dragon seal — each seal change is a sharp, fast wrist-and-finger snap, no pause between transitions. The body bounces subtly with each seal change, a visible recoil of power flowing through the small frame. The head tilts slightly forward, eyes narrowing with fierce intensity, the gaze sharp and piercing. The katana on the back shudders slightly from the motion. A faint burst of translucent blue chakra energy flickers outward from the hands at the final dragon seal, radiating outward briefly before fading. The final seal is held rock-steady for the last half-second, body locked in position, the energy dissipating. The character remains fully inside the frame at all times, center point locked at the exact same screen position throughout the entire clip.",
+  "prompt_suffix": "[Character] Chibi ninja hamster with two-tone fur: royal blue on head and upper body/back, warm ivory on belly, a small round tail matching the royal blue back fur color, bare chin, bold dark cartoon outline on every contour, plain solid black eye, no white sclera. Wearing a single black ninja outfit:  A rectangular silver metal plate is attached to the front on the forehead. A single small black katana sword is strapped diagonally across the back. [Constraints] Starting from this image. Static camera, same framing/proportions/colors. Flat green chroma-key background (#00FF00).",
+  "api_parameter": {
+    "platform": "byteplus",
+    "duration": 4,
+    "resolution": "480p",
+    "fps": 24,
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "keyframe": "output/weflab/blue_ninja/generated/angry/rawdata/image/base.png"
+  }
+}

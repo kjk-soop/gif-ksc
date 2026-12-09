@@ -1,0 +1,13 @@
+{
+  "prompt": "[Motion] The hamster stands in the same spot with its wide open laughing mouth. A pair of glossy black sunglasses slides onto its face and covers both eyes, resting on its nose. A shiny gold money gun appears in each front paw, both held up at chest height with the barrels pointing forward and slightly up toward the viewer. Both guns fire together in quick bursts, and from each barrel a spray of green banknotes shoots out and flutters up over the hamster's head, spreading across the frame. With every burst the paws kick up and the whole body bounces, while the wide open laughing mouth stays exactly the same. The bursts keep coming in a steady rhythm, one after another, until the very last frame. The sunglasses stay on its face for the whole clip. The gold money guns stay gripped in its paws for the whole clip. The blue crossbody bag stays on its body. Bills keep flying up with every burst. The green background stays clean and flat with only the flying bills over it.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), wearing a crossbody bag [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24,
+    "keyframe": "output/discord/ham/00_resource/01_key_frame/base.png"
+  },
+  "note": "take 1: first render of this item (user: hamster wears sunglasses and fires a money gun in each paw, spraying banknotes). Layout: green key 27.7% of pixels, character x8-639 y38-639, 90% green on the top edge. Rendered fine visually (VLM PASS: sunglasses f013+, guns in both paws f025+, bills spraying from f037, laughing mouth and blue bag intact, no warping) BUT unusable downstream: the green banknotes (42,135,49) are only 65 away from the tree's green key (21,190,21), and the render's background itself drifted from (17,187,21) f001 to (28,96,23) f060 - straight into the bill color. Default cutout margin keeps 0.6% of the bill pixels; chroma_key_seed 69%; margin 110/110 99%; all variants show either bill holes or leftover green per VLM. Superseded by take 2 (golden yellow banknotes + a background-stability sentence), archived here."
+}

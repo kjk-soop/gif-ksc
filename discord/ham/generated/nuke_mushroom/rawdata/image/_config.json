@@ -1,0 +1,20 @@
+{
+  "source_script": null,
+  "prompt": null,
+  "prompt_suffix": "",
+  "other_keyframes": {
+    "clap.png": {
+      "prompt": null,
+      "prompt_source": null,
+      "note": "active keyframe: manually derived from clap/frame/083.png (two star sparkles painted out, #FF00FF chroma background swapped for green matching ksc's 00_resource/01_key_frame/base.png green) via a one-off cleanup script using a hue-gated background mask (avoids leaking through the blue sash's shadow gradient - a raw color-distance threshold did leak there in try 003, punching a hole patched as green); art pixels outside the background/sparkle mask are byte-identical to the source frame; prior tries archived to _tries/clap_001.png (original magenta+sparkle), _tries/clap_002.png (green, frame/091, superseded per user request for frame/083), _tries/clap_003.png (green, frame/083, had the sash hole bug)"
+    }
+  },
+  "api_parameter": {
+    "platform": "byteplus",
+    "reference_image": null,
+    "model": "dola-seedream-5-0-flash-260915",
+    "size": "1024x1024"
+  },
+  "note": "single keyframe image for this work item; no prompt was recorded in the tree; aspect_ratio filled from 00_key_frame/.run/defaults.json (stage defaults); image_model, strength filled from stage defaults",
+  "reference_image_note": "no reference image was recorded in this tree; the keyframe came from the old one-off pipeline"
+}

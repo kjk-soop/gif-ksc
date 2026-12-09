@@ -1,0 +1,16 @@
+{
+  "source_script": "manual, this session",
+  "prompt": "[Motion] Camera pulls back slightly at the start. A cute chibi hamster wearing a crossbody bag, with eyes curved into cute happy arches and a cheerful smile, raises its left hand high in a clear thumbs-down gesture (fingers tightly curled into a closed fist, knuckles stacked vertically, the thumb extended pointing straight down), the thumb wagging slightly up and down in a playful rhythm. At the same time, the hamster cups its right hand beside its wide-open mouth, leans forward slightly, shakes its head from side to side, and shouts a cheerful 'boooo~!' — all happening together in one continuous motion.",
+
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera) [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24,
+    "keyframe": "output/discord/ham/00_resource/01_key_frame/base.png"
+  },
+  "prompt_source": null,
+  "note": "restored: user picked _tries/video_025 as the best take. video.mp4 restored from video_025.mp4 (current take-2 archived to _tries/video_030), frames re-extracted via --frames-only (no new API call). prompt restored to match video_025.json. 2026-10-02"
+}

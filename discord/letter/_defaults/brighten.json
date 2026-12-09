@@ -1,0 +1,6 @@
+{
+  "values": {
+    "brighten_factor": 1.1
+  },
+  "note": "Standard default, matching discord/ksc, discord/ham, weflab/base."
+}

@@ -1,0 +1,14 @@
+{
+  "prompt": "Full-body, front-facing chibi cartoon hamster character. Keep everything exactly identical to the reference image — same pose, body shape, proportions, face design, gray fur color, cream muzzle/belly patch color, red pirate tricorn hat, black eyepatch, framing/crop/margin, and green background. Do not change anything except the bag.\nSimplify only the bag: replace the detailed leather messenger bag with a plain, simpler version — a plain brown leather diagonal strap connected to a small plain rectangular leather bag with a simple rounded flap and one small round rivet, no buckle, no extra straps, no visible stitching lines, no metal hardware beyond the single rivet, flat solid-color leather shapes with a single dark outline, in the same position/size as the reference bag.",
+  "prompt_suffix": "",
+  "prompt_source": "restored front-facing design (canonical base.png) - no new image drawn per standing instruction; stage 00 now requires --confirm to regenerate",
+  "reference_image_note": "self-reference to the rolled-back iteration 2 image (restored from _tries/base_002.png) — only the bag should change",
+  "api_parameter": {
+    "platform": "byteplus",
+    "reference_image": "output/weflab/gray_pirate/00_resource/01_key_frame/base.png",
+    "model": "dola-seedream-5-0-flash-260915",
+    "size": "1024x1024"
+  },
+  "note": "gray pirate hamster with leather messenger bag, front-facing - the canonical shared keyframe, restored from _tries/base_007.png (no new draw)",
+  "other_keyframes": {}
+}

@@ -1,0 +1,21 @@
+{
+  "constraints": "Starting from this image. Static camera, same framing/proportions/colors. Character must stay 100% inside the frame — no body part, hat, monocle, cape, cane, or tail may ever cross the frame edges. Flat green chroma-key background.",
+  "character_description": "chibi hamster with light sky blue fur, cream muzzle and belly, plain solid black eyes no white sclera, wearing a small lemon-yellow propeller cap on its head, holding a pink lollipop in its right hand, carrying a black drawstring shoe bag on its back.",
+  "note": "user request 2026-09-26: 손 크게 흔들며 깡총깡총 뛰며 기뻐하는 모션 — waving hand big, hopping happily",
+  "usage": "per-item _config.json: prompt = '[Motion] ' + motion text; prompt_suffix = '[Character] ' + character_description + ' [Constraints] ' + constraints. compose_prompt() in s02_video.py concatenates prompt + ' ' + prompt_suffix to build the final text sent to the model.",
+  "prompt": "[Motion] The hamster faces the camera directly, holding the pink lollipop in its right hand. It jumps up and down in place with bouncy, energetic little hops — both feet leaving the ground and landing again in a joyful, rhythmic bounce. At the same time, its left arm waves high in the air with big, enthusiastic sweeping motions, as if cheering with pure happiness. The propeller cap bounces with each hop. The lollipop in its right hand bobs along naturally with the jumping motion. Both solid black eyes stay visible and face the camera — the face never turns away or goes into profile. The hamster stays fully inside the frame at all times, no body part, hat, lollipop, backpack, or tail clips or goes off-screen, with the whole motion staying strictly in place without drifting forward or sideways.",
+  "prompt_suffix": "[Character] chibi hamster with light sky blue fur, cream muzzle and belly, plain solid black eyes no white sclera, wearing a small lemon-yellow propeller cap on its head, holding a pink lollipop in its right hand, carrying a small black backpack on its back. [Constraints] Starting from this image. Static camera, same framing/proportions/colors. Character must stay 100% inside the frame — no body part, hat, lollipop, or tail may ever cross the frame edges. Flat green chroma-key background.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "duration": 4,
+    "resolution": "480p",
+    "fps": 24,
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "keyframe": "output/weflab/lightblue_student/generated/happy/rawdata/image/base.png"
+  }
+}

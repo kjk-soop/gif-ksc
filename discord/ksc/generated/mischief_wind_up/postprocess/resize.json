@@ -1,0 +1,4 @@
+{
+  "frame_count": 40,
+  "note": "RECONSTRUCTED, LOWER CONFIDENCE: targets ksc's historical 40-frame count (see docs/palette_swap_trial_and_error.md's final settings), but that count was previously reached via crossfade BLENDING (now-removed stage), whereas this restructure's frame_count uses discrete select_even picks - same count, different frames/visual motion smoothness. Visually review after regeneration; lower frame_count if the motion looks too choppy without blending."
+}

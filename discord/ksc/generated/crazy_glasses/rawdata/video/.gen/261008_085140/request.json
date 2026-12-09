@@ -1,0 +1,13 @@
+{
+  "prompt": "[Motion] Starting from this image. The boy is wearing all four pairs of sunglasses and the hamster is wearing its own pair. The camera pulls back quickly and slightly, widening the frame so the boy's whole body comes into view down to his feet. The scene turns into a club: the club lights wash over everything and completely change the colours of the whole scene, so the flat green backdrop becomes deep club colours of purple, blue and magenta, with bright pink and white beams sweeping across in time with the music. Four of them dance together in the same rhythm at the same time, bouncing their knees, swinging their hips side to side and pumping both fists to the beat, while AT THE EXACT SAME TIME their hamsters bounce and sway on their shoulders in the same rhythm. They keep dancing through the end of the clip.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed), always facing the camera. [Constraints] Starting from this image. The camera pulls back once at the start and then holds steady. The whole scene changes colour as the club lights take over, while the characters keep their bright saturated colours and their exact body shapes.",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24,
+    "keyframe": "output/discord/ksc/00_resource/01_key_frame/crazy_glasses/base.png"
+  },
+  "note": "v8 (2026-10-08, user request): the kaleidoscope placement description is removed - the prompt now just says four of them dance together - and the club lighting no longer tints the background subtly, it completely changes the colour of the whole scene (deep purple/blue/magenta with pink and white beams). prompt_suffix now deviates from ../_common.json in three clauses, all deliberate: 'Static camera, same proportions and framing' -> camera pulls back once then holds; 'no color shift' dropped; 'Colors stay exactly as bright and saturated as the first frame' + 'Flat vivid green chroma-key background(#00FF00)' -> the whole scene changes colour, characters keep their saturated colours. CONSEQUENCE, accepted by the user: the clip no longer carries a green chroma-key background, so 10_postprocess/12_cutout cannot key it - this item is not usable for the green-screen sticker chain as configured. Keyframe unchanged: 00_resource/01_key_frame/crazy_glasses/base.png (frame 066 copy). Clips archived in _tries: v1-v5 glasses-placement (video_001..004), v6 mirror-ball club dance (video_005), v7 kaleidoscope dance (video_006)."
+}

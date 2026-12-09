@@ -1,0 +1,21 @@
+{
+  "constraints": "Starting from this image. Static camera, same framing/proportions/colors. Character must stay 100% inside the frame — no body part, hat, monocle, cape, cane, or tail may ever cross the frame edges. Flat green chroma-key background.",
+  "character_description": "chibi hamster with pure white on head and upper body/back, warm ivory on cheeks and belly with visible boundary between zones, and a small perfectly round ball-shaped tail matching the pure white back fur color.  bare chin (No whiskers),  plain solid black eye, no white sclera. a silver-rimmed round monocle on the right eye, a short black shoulder cape fastened at the front with a small silver circular clasp, and gripping the shaft/neck of a slim black walking cane with a polished silver round knob handle on top, carried upright while walking.",
+  "note": "cute hearty laughter. bouncing body, squinting eyes, belly tap, tail wagging like puppy, monocle wobble.",
+  "usage": "per-item _config.json: prompt = '[Motion] ' + motion text; prompt_suffix = '[Character] ' + character_description + ' [Constraints] ' + constraints. compose_prompt() in s02_video.py concatenates prompt + ' ' + prompt_suffix to build the final text sent to the model.",
+  "prompt": "[Motion] The hamster faces the camera directly, its tiny body bouncing with hearty, adorable laughter. The chubby warm ivory cheeks bounce and jiggle with each giggle, both plain solid black eyes squinting and crinkling at the corners from the wide, joyful smile. The hamster's head tilts slightly back with each burst of laughter, then bobs forward again, the motion repeating in a rhythmic, infectious cycle. The silver-rimmed monocle on the right eye wobbles and catches the light with each bounce. The short black shoulder cape flutters lightly as the shoulders shake with mirth. The hamster's free paw occasionally taps its round white belly in a cute gesture of delight, while the other paw keeps a firm but relaxed grip on the slim black walking cane, its polished silver knob handle glinting. The small perfectly round white tail wags back and forth rapidly behind the body like a happy puppy, stiff and upright. The whole body sways side to side slightly, feet planted, as if the laughter is so strong it can barely stay still. The motion is pure, overflowing joy made precious by the hamster's tiny size — an adorable little gentleman having a wonderfully good laugh. The character remains fully inside the frame at all times, no part ever clipping or going off-screen.",
+  "prompt_suffix": "[Character] chibi hamster with pure white on head and upper body/back, warm ivory on cheeks and belly with visible boundary between zones, and a small perfectly round ball-shaped tail matching the pure white back fur color.  bare chin (No whiskers), plain solid black eye, no white sclera. a silver-rimmed round monocle on the right eye, a short black shoulder cape fastened at the front with a small silver circular clasp, and gripping the shaft/neck of a slim black walking cane with a polished silver round knob handle on top, carried upright while walking. [Constraints] Starting from this image. Static camera, same framing/proportions/colors. Character must stay 100% inside the frame — no body part, hat, monocle, cape, cane, or tail may ever cross the frame edges. Flat green chroma-key background.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "duration": 4,
+    "resolution": "480p",
+    "fps": 24,
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "keyframe": "output/weflab/white_gentleman/generated/happy/rawdata/image/base.png"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "prompt": "Edit the reference image: keep the character, pose, outfit, headphones, pink crown cat-ear headband, sunglasses, hamster, jeans, shoes, proportions, and the flat 2D chibi anime style with bold outlines exactly the same. Only two changes: give both the boy and the hamster a smug, cocky, self-satisfied smirk with a confident raised chin; and replace the white background with a dark nightclub dance floor with glowing neon colored spotlights, light beams and LED lights in pink, cyan and purple, drawn in the same flat 2D style.",
+  "reference_image_note": "edit of previz_front_gamer/_tries/base_011_full.png: smug expression + dark neon club background",
+  "max_dimension": 512,
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dola-seedream-5-0-flash-260915",
+    "reference_image": "output/discord/ksc/00_resource/01_key_frame/previz_front_gamer/_tries/base_011_full.png",
+    "additional_reference_images": null,
+    "size": "720x1280",
+    "output_format": "png",
+    "response_format": null,
+    "watermark": false,
+    "background": null,
+    "optimize_prompt_options": null,
+    "layer_decomposition": null
+  },
+  "note": "previz reference, lowest quality"
+}

@@ -1,0 +1,12 @@
+{
+  "prompt": "[Motion] Hamster turns 85 degrees to its left, then walks forward in a steady bipedal walk cycle: legs alternate, arms swing naturally, slight body sway. Stays upright, centered in frame.",
+  "prompt_suffix": "[Character] Same hamster design: fur, body, eyes. Backwards red cap, snug fit. Black drawstring bag on back. [Constraints] Starting from this image. Static camera, same framing/proportions/colors. Flat green chroma-key background (#00FF00).",
+  "video_model": "bytedance/seedance-2.0-mini",
+  "duration": 4,
+  "resolution": "480p",
+  "aspect_ratio": "1:1",
+  "prompt_source": "user request 2026-09-24: prompt suspected too long/over-qualified, causing unreliable motion - condensed to essential phrases only (both motion prompt and ../_common.json's shared fields)",
+  "note": "full prompt = prompt + ' ' + prompt_suffix, prompt_suffix copied convention-compliant from ../_common.json's character_description/constraints; direction is character-relative (hamster's own left); prompt intentionally kept short after longer heavily-qualified versions produced inconsistent results",
+  "fps": 24,
+  "start_offset_frames": 0
+}

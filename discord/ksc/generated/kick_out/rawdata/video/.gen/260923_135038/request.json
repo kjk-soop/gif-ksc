@@ -1,0 +1,12 @@
+{
+  "prompt": "Starting from this image, a white door swings open by itself behind the boy. The hamster on his shoulder has solid black eyes with no white sclera, just like the first frame - keep this eye style throughout. He steps his body aside, shifting out of the way so the open door is clearly visible, and smiling, gestures toward the open door with an OPEN HAND - palm and fingers open, not a pointing finger - to show it off. AT THE EXACT SAME MOMENT the hamster on his shoulder makes the identical open-hand gesture toward the door with the same warm smile - both of them move and change expression together, frame for frame, never one before the other. Then, still facing forward, both the boy AND the hamster break into a big, bright, wide beaming grin at the exact same instant and thrust their pointing hand/paw out in a big, bold motion straight at the viewer at the exact same instant - the boy's index finger and the hamster's paw moving in perfect unison. Then, at the exact same instant, both the boy's hand and the hamster's paw swing back so the boy's THUMB and the hamster's paw point at the open door together, while both of their expressions flatten to the same calm neutral look at the exact same instant - eyes and eyebrows stay normally drawn on both, just no more smile, in perfect sync with each other throughout the entire sequence - the hamster never lags behind or leads the boy's timing, both change pose and expression together at every single beat. The hamster's facial expression must match the boy's exactly at every moment - smiling when he smiles, grinning wide when he grins, and neutral the instant he goes neutral. Composition and framing stay fixed, same character design and colors. Flat #1DC065 green background, edge to edge, no decorations.",
+  "prompt_suffix": null,
+  "video_model": "bytedance/seedance-2.0-mini",
+  "duration": 4,
+  "resolution": "480p",
+  "aspect_ratio": "1:1",
+  "fps": 24,
+  "start_offset_frames": 0,
+  "keyframe": "output/discord/ksc/00_resource/01_key_frame/base.png",
+  "note": "reverted to the earlier full sync-focused prompt per user request, with an added explicit sentence requiring the hamster's facial expression to match the boy's exactly at every moment (smile/grin/neutral transitions in lockstep)."
+}

@@ -1,0 +1,22 @@
+{
+  "constraints": "",
+  "character_description": "",
+  "note": "full prompt = prompt + ' ' + prompt_suffix (meta.json's own rule); shape wording (pose, limbs, body form, crop change) removed on request 2026-09-19 - original wording kept in output/Fin/palette_swap/videos_v3/01_video/meta.json; frames are extracted into frame/ by stage 01 (the separate frames stage was folded in)",
+  "source_script": "scripts/palette_swap/ps_01_video.py",
+  "prompt": "The hamster shows a cute, exaggerated angry expression — furrowed brow, pouty clenched mouth — in place.",
+  "prompt_suffix": "Solid flat green-screen background exactly RGB(0,255,0) — the pure, vivid, saturated bright green used in film/TV chroma-key screens. NOT teal, NOT mint, NOT cyan-tinted, NOT a desaturated or muted green — a single flat pure green filling the frame edge to edge, no gradient, no border, no vignette, no other elements. This color must not appear anywhere on the character. Same character design and art style throughout. The character's exact fur, skin, and outfit colors must stay identical to the first frame for the whole clip - no color shifting, fading, darkening, or hue change. Flat unshaded cel-shading throughout, no gradients/highlights/shadows appearing during motion. The character's body shape and proportions must stay exactly as in the first frame - no stretching, squashing, warping. The character stays centered in the frame the whole time, not walking off-screen. No sparkles, twinkle icons, motion lines, or any other new decorative graphic - only the character and its motion.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "duration": 4,
+    "resolution": "480p",
+    "fps": 24,
+    "keyframe": "output/weflab/base/generated/angry/rawdata/image/base.png",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300
+  },
+  "prompt_source": "output/Fin/palette_swap/videos_v3/01_video/meta.json -> videos.cute_angry.motion"
+}

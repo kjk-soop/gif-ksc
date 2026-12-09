@@ -1,0 +1,13 @@
+{
+  "prompt": "[Motion] The hamster begins facing the camera directly, then its body angle shifts to face diagonally toward the screen-left foreground — a gentle angle change, never a spin or full turn. The small round tail becomes visible on the far side, and it walks forward in that diagonal direction. Both eyes remain fully visible to the camera at all times — the face stays angled so both eyes are clearly seen, never turning fully sideways into profile. The hamster maintains an upright two-legged posture, stepping forward rhythmically with relaxed natural arm swings — arms bend gently at the elbows and swing smoothly in natural counter-rhythm with the legs, left arm forward when right leg steps, no stiff or robotic arm motion — plus subtle body sway, remaining fully inside the frame at all times, no part of the character ever clips or goes off-screen, with the walk cycle staying strictly in place without drifting forward or sideways, the character's center point locked at the exact same screen position throughout the entire clip.",
+  "prompt_suffix": "[Character] chibi hamster with light sky blue fur, cream muzzle and belly, plain solid black eyes no white sclera, wearing a small lemon-yellow propeller cap on its head, holding a pink lollipop in its right hand, carrying a black drawstring shoe bag on its back. [Constraints] Starting from this image. Static camera, same framing/proportions/colors. Character must stay 100% inside the frame — no body part, hat, lollipop, or tail may ever cross the frame edges. Flat green chroma-key background.",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24
+  },
+  "prompt_source": "user request 2026-09-24: restored active video.mp4 to the video_010.mp4 take (85-degree right-front turn, snug cap covering both ears) and re-extracted frames from it, after the condensed-prompt/direction-flip retries produced inconsistent rotation results",
+  "note": "active video.mp4/frame/ now match _tries/video_010.mp4 (restored, not regenerated); config restored to match its matching _tries/video_010.json prompt so the record stays accurate; prior in-flight condensed prompt was archived to _tries/video_015"
+}

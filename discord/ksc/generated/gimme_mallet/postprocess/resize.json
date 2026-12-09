@@ -1,0 +1,4 @@
+{
+  "frame_count": 40,
+  "note": "ksc tree convention: 40-frame output = the full 16-55 clip (40 frames), so no resampling occurs."
+}

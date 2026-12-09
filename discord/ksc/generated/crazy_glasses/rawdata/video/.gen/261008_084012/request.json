@@ -1,0 +1,13 @@
+{
+  "prompt": "[Motion] Starting from this image. The boy is wearing all four pairs of sunglasses and the hamster is wearing its own pair. The camera pulls back quickly and slightly, widening the frame so the boy's whole body comes into view down to his feet. At the same moment a glittering mirror ball lowers from above into the top of the frame and spins, turning the scene into a club: pink, blue and white light beams and small sparkles sweep across the boy and the hamster in time with the music. The two of them dance in place together: the boy bounces his knees and swings his hips side to side, both fists pumping up and down to the beat with his head nodding, while AT THE EXACT SAME TIME the hamster bounces and sways on his shoulder in the same rhythm, its paws waving to the beat. They keep dancing together through the end of the clip, staying in perfect time with each other.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed), always facing the camera. [Constraints] Starting from this image. The camera pulls back once at the start and then holds steady; no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24,
+    "keyframe": "output/discord/ksc/00_resource/01_key_frame/crazy_glasses/base.png"
+  },
+  "note": "v6 (2026-10-08, user request): the item's keyframe is now 00_resource/01_key_frame/crazy_glasses/base.png, copied from frame 066 of the v5 clip (all four pairs on the boy plus the hamster's pair); the previous 768x768 keyframe image was archived to _tries/base_007.png. The motion is now a club dance: camera pulls back so the boy's feet show, a mirror ball lowers and spins club light beams over the two, and both dance together. prompt_suffix deviates from ../_common.json in one clause - 'Static camera, same proportions and framing' is replaced by 'The camera pulls back once at the start and then holds steady', because the requested motion needs a camera pull-back; [Character] stays verbatim. Earlier motion history: v1-v5 were the one-pair-at-a-time / all-at-once glasses placement motion (clips archived in _tries/video_001..004)."
+}

@@ -1,0 +1,23 @@
+{
+  "prompt": "[Motion] Starting from this image. Fixed shot, camera does not move. Shot 1: in one smooth quick change the boy's hoodie becomes a light-blue hospital patient gown and he lies in a hospital bed, his brown hair unchanged, his fists lowering to rest on the blanket. A doctor appears standing at the left side of the screen: middle-aged, black hair, a squarish head, round black horn-rimmed glasses, a stethoscope around his neck, classic side-part hairstyle, both hands in his white coat pockets. The hamster hops onto the doctor's shoulder and sits there with a pitying, sorrowful face, eyebrows tilted up. On the right side of the screen a small shelf holds a black rotary dial telephone. Shot 2: the boy's eyes well up, tears roll down his cheeks, his lips tremble in quiet crying. The doctor looks down at the boy; the hamster keeps its pitying face; the phone sits still on the shelf. The boy keeps crying to the end.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed), always facing the camera. [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/discord/ksc/00_resource/01_key_frame/base.png",
+    "last_frame": null,
+    "fps": 24,
+    "duration": 8,
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 900,
+    "resolution": "480p",
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null
+  },
+  "note": "new item (2026-10-31): boy in hospital bed crying, middle-aged doctor at left (hands in coat pockets, round black horn-rimmed glasses, stethoscope, classic side part), hamster moves onto doctor's shoulder. Scene change is done in-clip from the hoodie/fists base.png; green chroma-key background kept per _common.json. prompt_suffix copied verbatim from _common.json. (2026-10-31: timeout_s 300->900 after paid job cgt-20261031064026-k46pq still queued past 300s.) (2026-10-31: regen per user - doctor opposite/far end of bed, black hair, squarish head; hamster pitying expression; black dial phone at boy's left; brown hair explicitly kept; duration 8->5.) (2026-10-31: regen per user - phone moved to a shelf on the right side of the screen, doctor on the left side of the screen, duration 5->8.)"
+}

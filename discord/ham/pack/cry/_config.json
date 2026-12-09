@@ -1,0 +1,9 @@
+{
+  "outputs": [
+    { "format": "webp", "size": 128, "max_bytes": 8000000 },
+    { "format": "apng", "size": 240, "max_bytes": 524288 },
+    { "format": "webp", "size": 320, "max_bytes": 8000000, "legacy_truecolor": true },
+    { "format": "webp", "size": 320, "max_bytes": 8000000 }
+  ],
+  "note": "apng max_bytes back to the stage default 524288 per user request. The actual frame-count reduction to fit that cap isn't done by running s90_pack.py directly, though: the user wants dropped frames confined to the 19-66 window (frames 10-18 and 67-77 always kept), starting from 50 frames and stepping down by 2 within that window - a windowed variant of select_even this stage's own pack_apng_fitting doesn't support. Produced instead by a one-off script reusing this module's pack_webp_fitting/encode_apng_indexed_zopfli/_load_* helpers with a custom windowed selector; this config is kept accurate for any future default (non-windowed) rerun."
+}

@@ -1,0 +1,13 @@
+{
+  "prompt": "[Motion] The hamster begins facing the camera directly, then its body angle shifts to face diagonally toward the screen-right foreground — a gentle angle change, never a spin or full turn. It walks forward in that diagonal direction while holding a pink lollipop steady in its right hand (the right arm stays relatively still, gently holding the lollipop without swinging). The left arm swings naturally in a relaxed rhythm, bending gently at the elbow in counter-rhythm with the legs. Both eyes remain fully visible at all times. The hamster maintains an upright two-legged posture, stepping forward rhythmically with subtle body sway, the character's center point locked at the exact same screen position, fully inside the frame at all times with no drifting.",
+  "prompt_suffix": "[Character] chibi hamster with light sky blue fur, cream muzzle and belly, plain solid black eyes no white sclera, wearing a small lemon-yellow propeller cap on its head, holding a pink lollipop in its right hand, carrying a black drawstring shoe bag on its back. [Constraints] Starting from this image. Static camera, same framing/proportions/colors. Character must stay 100% inside the frame — no body part, hat, lollipop, or tail may ever cross the frame edges. Flat green chroma-key background.",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24
+  },
+  "prompt_source": "user request 2026-09-24: restored active video.mp4 to the video_010.mp4 take (85-degree right-front turn, snug cap covering both ears) and re-extracted frames from it, after the condensed-prompt/direction-flip retries produced inconsistent rotation results",
+  "note": "active video.mp4/frame/ now match _tries/video_010.mp4 (restored, not regenerated); config restored to match its matching _tries/video_010.json prompt so the record stays accurate; prior in-flight condensed prompt was archived to _tries/video_015"
+}

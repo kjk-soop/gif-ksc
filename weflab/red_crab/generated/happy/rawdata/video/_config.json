@@ -1,0 +1,21 @@
+{
+  "constraints": "Starting from this image. Static camera, same framing/proportions/colors. Character must stay 100% inside the frame — no body part, hat, or bag may ever cross the frame edges. Flat green chroma-key background.",
+  "character_description": "chibi hamster with soft light crimson red fur, cream muzzle and belly, plain solid black eyes no white sclera, no visible ears, wearing a crab-shaped hat on its head (a bright red rounded crab shell with two black bead eyes, two red claws and four red legs, worn like a fitted cap), carrying a white triangular rice-ball crossbody bag with a dark green seaweed strip on its side.",
+  "note": "new item for red_crab: joyful bouncy jumps in place, arms raised high, big smile. keyframe omitted -> falls back to shared base.png.",
+  "usage": "per-item _config.json: prompt = '[Motion] ' + motion text; prompt_suffix = '[Character] ' + character_description + ' [Constraints] ' + constraints.",
+  "prompt": "[Motion] The hamster faces the camera directly, standing upright on two legs with a joyful, excited expression — both solid black eyes wide open and sparkling, mouth forming a big happy open smile. The hamster performs repeated small, bouncy jumps straight up in place — each jump is a quick spring upward with both feet leaving the ground together, landing softly with knees bending to absorb the landing, then immediately bouncing up again. The arms are raised high above the head in an excited celebratory pose, hands open with fingers spread wide, elbows slightly bent. The arms stay raised throughout the jumping. The crab-shaped hat stays securely on the head, its attached claws and legs bouncing slightly with each jump. The crossbody onigiri bag bounces against the hip in sync with the jumps. The entire motion loop is light, energetic, and cheerful. The character stays 100% inside the frame at all times, centered at the same screen position throughout the clip — the jumps are strictly vertical in place with no drifting sideways, and the character never goes off the top of the frame even at the peak of each jump.",
+  "prompt_suffix": "[Character] chibi hamster with soft light crimson red fur, cream muzzle and belly, plain solid black eyes no white sclera, no visible ears, wearing a crab-shaped hat on its head (a bright red rounded crab shell with two black bead eyes, two red claws and four red legs, worn like a fitted cap), carrying a white triangular rice-ball crossbody bag with a dark green seaweed strip on its side. [Constraints] Starting from this image. Static camera, same framing/proportions/colors. Character must stay 100% inside the frame — no body part, hat, or bag may ever cross the frame edges. Flat green chroma-key background.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "duration": 4,
+    "resolution": "480p",
+    "fps": 24,
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "keyframe": "output/weflab/red_crab/generated/happy/rawdata/image/base.png"
+  }
+}

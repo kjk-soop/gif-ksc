@@ -1,0 +1,15 @@
+{
+  "source_script": "manual, this session",
+  "prompt": "[Motion] The chibi hamster stands in place on the green background. Its tan fur and cream muzzle stay visible, with its blue crossbody bag strap crossing its chest. Its left hand closes into a fist, with its four fingers curled in and only its thumb sticking out. That thumb points straight down, held still for the whole clip. At the exact same time, its right paw cups beside its mouth. Its lips purse forward into a small round pucker, like blowing a kiss. The hamster goes \"booo~\" in a teasing, singsong tone. Its head rocks side to side in a bouncy, exaggerated wobble while it boos. Its feet stay planted on the ground the whole time. The whole performance stays light, silly, and cartoonish - a playful jeer. Motion stays smooth and slow, easy to read frame by frame.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera) [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24,
+    "keyframe": "output/discord/ham/00_resource/01_key_frame/base.png"
+  },
+  "prompt_source": null,
+  "note": "take 2: generated clip showed an index-finger point instead of thumbs-down, and a wide-open shouting mouth instead of a booing pucker. Fixed by spelling out the hand shape explicitly (fist, four fingers curled, only thumb out) and replacing 'wide-open mouth'/'shout' with a small round lip pucker ('blowing a kiss' shape) for the boo sound. prompt_suffix unchanged, copied verbatim from _common.json. 2026-10-02"
+}

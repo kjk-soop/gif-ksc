@@ -1,0 +1,26 @@
+{
+  "constraints": "Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "character_description": "Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed), always facing the camera.",
+  "note": "prompt adapted to ksc keyframe (boy + hamster on green); constraints omitted: common 'static camera/same framing/green chroma-key' conflict with push-in and background fill-in",
+  "usage": "per-item _config.json: prompt = '[Motion] ' + motion text; prompt_suffix = '[Character] ' + character_description + ' [Constraints] ' + constraints. compose_prompt() in s02_video.py already concatenates prompt + ' ' + prompt_suffix to build the final text sent to the model - no code change needed. The [Label] prefixes visually separate each element in the final prompt.",
+  "prompt": "[Motion] Wide establishing shot with one slow push-in. The flat green background fills in as a cozy dark gaming room at night with glowing monitors, shelves and purple and blue RGB light strips. Shot 1: the boy sits in a gaming chair facing the camera, wearing a headset, game light flickering on his face, the hamster resting on his shoulder. Shot 2: a notification chimes, the boy leans forward with wide brown eyes, then grins and gives a small wave with one hand while the hamster looks at the screen.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed), always facing the camera.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/hd_size/ksc/generated/gaming_room/rawdata/image/base.png",
+    "last_frame": null,
+    "fps": 24,
+    "duration": 5,
+    "ratio": "16:9",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "resolution": "720p",
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null
+  }
+}

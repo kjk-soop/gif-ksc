@@ -1,0 +1,24 @@
+{
+  "constraints": "Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "character_description": "Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed), always facing the camera.",
+  "note": "prompt is the one recorded in that attempt's meta.json; fps 24 is derived from 97 frames over the 4 s clip; model/duration are repo defaults, not a record",
+  "usage": "per-item _config.json: prompt = '[Motion] ' + motion text; prompt_suffix = '[Character] ' + character_description + ' [Constraints] ' + constraints. compose_prompt() in s02_video.py already concatenates prompt + ' ' + prompt_suffix to build the final text sent to the model - no code change needed. The [Label] prefixes visually separate each element in the final prompt.",
+  "source_script": "src/pipeline/sticker_pipeline.py (run_video_stage)",
+  "prompt": "Starting from this image. Small tired dark circles gradually appear under BOTH the boy's eyes and the hamster's eyes - prominent, DARK dark circles clearly darker than the skin (pronounced dark grey-purple shadows, quite dark and visible); the boy looks tired with these dark circles under his eyes; the hamster gets the same dark circles under its eyes while its EYE SHAPE stays exactly the same as the first frame (only the dark circles appear under the eyes, the eye outline, size and iris never change). Meanwhile the boy raises his right hand holding a CLEAR PLASTIC cup of iced americano coffee (light brown iced coffee in a see-through plastic cup with a single straw sticking out of the lid, no steam) up to his mouth, puts the straw in his mouth and takes a slow sip of iced coffee through the straw - head tilting slightly, eyes closing a moment as he drinks - while the hamster mirrors him at the exact same time, holding a tiny matching clear plastic cup with a little straw and sipping through its straw too. After a couple of sips they finish the coffee, and then the dark circles GRADUALLY FADE AWAY completely and their eyes become BRIGHT AND SPARKLING - fresh awake shining eyes with glossy highlights and a lively refreshed sparkle in them (only a glossy shine is added to the eyes, the eye shape and size never change), a bright refreshed smile of energy returning, and they lower their cups a little. The boy's left hand stays down at his side. Static camera. Same character design, hair, clothes, hamster fur and colors throughout - no color shifting, no body distortion, same proportions and framing as the first frame. Keep the ENTIRE image in the same bright, light, vivid color tone as the first frame at every moment - the bright vivid green background and all the character's colors must never darken, mute, desaturate, or shift towards grey or brown; everything stays just as bright and saturated as the first frame. Solid flat vivid green chroma-key background (the exact same green as the first frame, hex #1DC065) filling the frame edge to edge the entire time - no frame, border, vignette, or white margin. No sparkles, twinkle icons, motion lines, or other new decorative graphics - only the character, the coffee cups, and the dark circles.",
+  "prompt_suffix": null,
+  "api_parameter": {
+    "platform": "byteplus",
+    "duration": 4,
+    "resolution": "480p",
+    "fps": 24,
+    "keyframe": "output/discord/ksc/generated/coffee/rawdata/image/base.png",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300
+  },
+  "prompt_source": "output/discord/ksc_emoji/01_video/coffee/meta.json",
+  "attempt_source": "02_video/03"
+}

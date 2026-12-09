@@ -1,0 +1,12 @@
+{
+  "prompt": "[Motion] A wooden staff stands vertically in the center of the frame, planted firmly on the ground directly in front of the hamster — it remains perfectly still and stationary throughout the entire clip, never tilting or shifting. The hamster faces the camera, standing upright on two legs behind the staff. Both hands reach forward and rest gently on top of the staff, fingers loosely wrapped around it, hands stacked one above the other or side by side on the staff's top. The hands and the staff stay fixed in place — only the hamster's body moves. From the waist up, the upper body sways rhythmically from side to side in a soft, gentle motion — a slow, relaxed pendulum-like sway shifting the torso left then right then left again, each full cycle taking about one and a half seconds, repeated throughout the clip. The hips and legs stay planted and stable, only the upper body from the waist up participates in the sway. The head tilts very slightly in the same direction as the sway for a playful effect, but both solid black eyes remain clearly visible and fixed on the camera at all times. The crab-shaped hat stays securely on the head, its attached claws and legs bobbing subtly with the sway. The crossbody onigiri bag rests against the hip and sways gently with the body motion. The overall motion is soft and gentle, like a relaxed idle animation, with the character centered at the same screen position throughout the clip and the sway contained fully within the frame bounds.",
+  "prompt_suffix": "[Character] chibi hamster with soft light crimson red fur, cream muzzle and belly, plain solid black eyes no white sclera, no visible ears, wearing a crab-shaped hat on its head (a bright red rounded crab shell with two black bead eyes, two red claws and four red legs, worn like a fitted cap), carrying a white triangular rice-ball crossbody bag with a dark green seaweed strip on its side. [Constraints] Starting from this image. Static camera, same framing/proportions/colors. Character must stay 100% inside the frame — no body part, hat, or bag may ever cross the frame edges. Flat green chroma-key background.",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24
+  },
+  "note": "staff planted center-frame, both hands resting on it, only upper body sways gently side to side. keyframe omitted -> falls back to shared base.png."
+}

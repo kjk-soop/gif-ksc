@@ -1,0 +1,12 @@
+{
+  "prompt": "[Motion] The hamster stands upright on two legs, facing the camera directly. It throws an adorable but intense little angry tantrum — both feet stomp the ground rapidly and forcefully, alternating hard quick stomps that make the whole body bounce up and down with each impact. Both small paws are clenched into tight fists raised to chest height, shaking and trembling with exaggerated fury, pumping up and down. The head shakes side to side in quick little bursts of angry refusal. The cheeks are noticeably puffed out, and the mouth forms a tight, deep pout — lips pressed firmly together, corners pulled down sharply in a strong frown. The eyes and eyepatch area stay completely clean and unchanged — no narrowing, no scrunching, no distortion. The anger is all in the body language and mouth. The whole body quakes with each stomp, pure adorable rage. It stays planted in one spot — no walking or turning. The character's center point remains locked at the exact same screen position — no drifting. The hamster remains fully inside the frame at all times, no part of the character ever clips or goes off-screen.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), and the black eyepatch stays clean and intact over one eye — no distortion or shifting. The eyes and eyepatch stay completely unchanged — no narrowing, no brow furrow, no distortion. The mouth forms a tight, deep pout — lips pressed firmly together, corners pulled down in a strong frown, no open mouth, no teeth visible. The cheeks are noticeably puffed out. [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24
+  },
+  "note": "2026-09-26: new item — cute angry tantrum, stomping feet, clenched fists, puffed cheeks, pout"
+}

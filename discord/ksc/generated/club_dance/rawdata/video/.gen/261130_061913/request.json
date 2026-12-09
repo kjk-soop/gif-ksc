@@ -1,0 +1,24 @@
+{
+  "prompt": "[Motion] Fixed front shot of a flat 2D chibi anime animation with flat cel colors and bold outlines in a dark nightclub where colored neon spotlights, laser beams and LED lights keep flashing and blinking in time with the beat. The boy dances the Bully Maguire strut with an excited, joyful, cocky energy and a smug smirk, bouncing to the music. Shot 1: he strikes a pose with his chest out, then flings both arms wide open and swings his hips side to side. Shot 2: both arms shoot up, his open hands clap together beside his head, then his arms circle over his head and sweep down. Shot 3: his hands drop to waist height, clenched into tight fists, and roll round and round in front of his belly, left and right fist crossing over each other, as his hips swing side to side with knees bent and head bobbing. Shot 4: he throws both arms up again with a proud grin, hands overhead, and keeps swaying his hips to the beat. The hamster on his shoulder dances along with the same smug smirk, swaying and waving its tiny paws in time.",
+  "prompt_suffix": "[Character] The boy and the hamster keep exactly the 2D chibi look of the reference image: sunglasses, headset, pink crown cat-ear headband, black hoodie. [Constraints] Strictly 2D chibi anime style throughout: flat cel colors, bold clean outlines, big head, short arms and legs. His hands are open flat palms when clapping above his head, and tight clenched fists while rolling at his waist. Keep only one boy and one hamster in the frame, subtitle-free, no logo. The face stays stable without deformation.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/discord/ksc/00_resource/01_key_frame/club_dance/_tries/base_001_full.png",
+    "reference_video": null,
+    "last_frame": null,
+    "fps": 24,
+    "duration": 6,
+    "ratio": "9:16",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 600,
+    "resolution": "480p",
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null
+  },
+  "note": "previz club_dance (8s loop, 9:16, lowest quality 480p)"
+}

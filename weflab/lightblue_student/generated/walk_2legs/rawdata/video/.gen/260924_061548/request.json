@@ -1,0 +1,12 @@
+{
+  "prompt": "[Motion] The hamster starts facing forward as in the first frame, then change direction in place about 60 degrees to the left, facing toward screen-left and walks forward in that direction in a steady two-legged (bipedal) walk cycle — one leg steps forward while the other steps back, arms swinging naturally and alternately opposite to the legs, a slight side-to-side body sway with each step. The character stays upright on two legs the entire time, NOT on all fours, NOT crouching down. The character stays centered in the frame the whole time, like a looping turn-then-walk cycle, not travelling off-screen.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), wearing a big red cap backwards (bill pointing toward the back of the head, covering both ears), carrying a black drawstring shoe bag slung on its back [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "video_model": "bytedance/seedance-2.0-mini",
+  "duration": 4,
+  "resolution": "480p",
+  "aspect_ratio": "1:1",
+  "prompt_source": "user request 2026-09-24: ../_common.json's character_description updated to call out the backwards cap and shoe bag explicitly, prompt_suffix re-copied here to match",
+  "note": "full prompt = prompt + ' ' + prompt_suffix, both copied convention-compliant from ../_common.json's character_description/constraints; motion prompt (left turn) left as previously user-edited",
+  "fps": 24,
+  "start_offset_frames": 0
+}

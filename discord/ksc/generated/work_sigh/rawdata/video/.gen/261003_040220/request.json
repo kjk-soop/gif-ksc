@@ -1,0 +1,13 @@
+{
+  "prompt": "[Motion] Starting from this image. A calm, slightly tired look settles on the boy's face. His small smile softens into a gentle flat line. His eyelids rest a little lower and his eyes stay open and calm. His shoulders relax down a little with one soft quiet breath. He blinks once, slowly. His head tilts just a touch to one side. At the end a faint tired smile returns at the corner of his mouth. He stays awake and gentle, only a little tired, calm rather than sleepy. The hamster on his shoulder blinks slowly AT THE EXACT SAME TIME and keeps its place. Only the boy and the hamster are in the frame, on the flat green background. He holds the mild, slightly tired look until the end.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed), always facing the camera. [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24,
+    "keyframe": "output/discord/ksc/00_resource/01_key_frame/base.png"
+  },
+  "note": "v2 prompt (2026-10-03, user request): plain slightly-tired expression only (no desk/laptop/office, no thought bubble). v1 rendered him 'very tired, almost asleep' (VLM FAIL, eyes progressively closing, open-mouth sighs), so v2 keeps the eyes explicitly open and calm, softens the sigh to one quiet breath and stresses 'only a little tired, calm rather than sleepy'. Shared keyframe 00_resource/01_key_frame/base.png. prompt_suffix copied verbatim from _common.json."
+}

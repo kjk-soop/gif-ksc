@@ -1,0 +1,23 @@
+{
+  "prompt": "[Motion] Fixed shot, camera does not move. Shot 1: a blinding white-yellow flash erupts from the center of the empty green screen and swells into a rising fireball. Shot 2: the fireball lifts into a thick stem and a huge puffy cap, forming a complete anime-style explosion mushroom cloud in orange, yellow and white with bold dark outlines, glowing heat haze around it. The cloud keeps swelling slightly and holds its mushroom shape at the end.",
+  "prompt_suffix": "[Constraints] Nothing else appears in the frame - no characters, no objects, only the explosion. Flat vivid green chroma-key background (#00FF00) stays pure green around the explosion, edge to edge. No text, no watermark, no logo.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/discord/ksc/00_resource/02_video/nuke_mushroom/green.png",
+    "last_frame": null,
+    "fps": 24,
+    "duration": 5,
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "resolution": "480p",
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null
+  },
+  "note": "2026-11-04 v2: explosion only, no base image. First frame is a flat #00FF00 green screen (green.png, generated with PIL - free). Common's chroma-key constraint reused, character part dropped. Anime style instead of cartoon."
+}

@@ -1,0 +1,25 @@
+{
+  "prompt": "[Motion] Fixed front shot of a flat 2D chibi anime animation with flat colors and bold outlines on a plain white background. The boy performs the Bully Maguire strut dance with a loose, cocky swagger, in a seamless loop that returns to its opening pose. Shot 1: he stands with his chest out and arms hanging, then swings both arms out wide to the sides. Shot 2: both arms rise and his open hands clap together beside his head. Shot 3: both arms swing up and circle overhead, then sweep down past his sides. Shot 4: his hands drop to waist height, clenched into tight fists, and roll round and round in front of his belly, left and right fist crossing over each other, as his hips swing side to side with knees bent. The same sequence repeats once more and returns to the opening pose. The hamster on his shoulder dances along, swaying and waving its tiny paws in time.",
+  "prompt_suffix": "[Character] The boy and the hamster keep exactly the 2D chibi look of the reference image: sunglasses, headset, pink crown cat-ear headband, black hoodie. [Constraints] Strictly 2D chibi anime style throughout: flat cel colors, bold clean outlines, big head, short arms and legs. His hands are open flat palms when clapping above his head, and tight clenched fists while rolling at his waist. Keep only one boy and one hamster in the frame, subtitle-free, no logo, no glitter sparkles. The face stays stable without deformation.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/discord/ksc/00_resource/01_key_frame/previz_front_gamer/_tries/base_011_full.png",
+    "reference_video": "previz",
+    "previz_prefix": "The character is [Image 1]; the opening frame matches [Image 1]. Follow the body motion, arm movements and timing of [Video 1] exactly; ignore its rendering style, shading and perspective. In [Video 1] the purple shape is the character himself (not a background), the cyan ball is his left hand, the green ball is his right hand, the small yellow shapes on his shoulder are his hamster and its paws, and the grey area is just an empty backdrop; no purple, cyan, green, yellow or grey shapes appear in the result.",
+    "last_frame": null,
+    "fps": 24,
+    "duration": 6,
+    "ratio": "9:16",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 600,
+    "resolution": "480p",
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null
+  },
+  "note": "previz club_dance (8s loop, 9:16, lowest quality 480p)"
+}

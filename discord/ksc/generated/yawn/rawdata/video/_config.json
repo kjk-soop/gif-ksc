@@ -1,0 +1,24 @@
+{
+  "constraints": "Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "character_description": "Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed), always facing the camera.",
+  "note": "prompt is the one recorded in that attempt's meta.json; fps 24 is derived from 97 frames over the 4 s clip; model/duration are repo defaults, not a record",
+  "usage": "per-item _config.json: prompt = '[Motion] ' + motion text; prompt_suffix = '[Character] ' + character_description + ' [Constraints] ' + constraints. compose_prompt() in s02_video.py already concatenates prompt + ' ' + prompt_suffix to build the final text sent to the model - no code change needed. The [Label] prefixes visually separate each element in the final prompt.",
+  "source_script": "src/pipeline/sticker_pipeline.py (run_video_stage)",
+  "prompt": "Starting from this image. The boy lowers both fists from his chest down to his sides, then pauses in a calm waiting pose with his hands down at his sides for a moment (standing by calmly with hands at his sides), and only AFTER that wait he and the hamster on his shoulder yawn TOGETHER AT THE EXACT SAME TIME: both open their mouths in a natural yawn simultaneously - the boy's mouth opens, his eyes squeeze shut a moment with a tiny bit of tears welling up at the corners, his head tilts back a little; meanwhile one of his hands comes up slightly and lightly covers his mouth a bit (just the fingers in front of the open mouth, the other hand stays down at his side); the hamster mirrors him, opening its own mouth and closing its eyes in the exact same quick yawn at the same moment. The hamster KEEPS ITS EYES the exact same shape throughout the whole clip - same eye outline, same size, same iris and pupil, same drawing as the first frame; its eyes only open and close (lid movement), the eye shape itself never changes. They hold the yawn for a moment, then their mouths close and BOTH CHARACTERS fully open their eyes again (the hamster's eyes always reopen after the yawn), the covering hand lowers back down to the boy's side, and they end in a calm relaxed small smile. Static camera. Same character design, hair, clothes, hamster fur and colors throughout - no color shifting, no body distortion, same proportions and framing as the first frame. The hamster's eye shape only closes for the yawn and returns exactly as it was. Keep the ENTIRE image in the same bright, light, vivid color tone as the first frame at every moment - the bright vivid green background and all the character's colors (white hoodie, skin, hair, hamster fur, blue straps) must never darken, mute, desaturate, or shift towards grey or brown; everything stays just as bright and saturated as the first frame. Solid flat vivid green chroma-key background (the exact same green as the first frame, hex #1DC065) filling the frame edge to edge the entire time - no frame, border, vignette, or white margin. No sparkles, twinkle icons, motion lines, or other new decorative graphics - only the characters and their synchronized yawn.",
+  "prompt_suffix": null,
+  "api_parameter": {
+    "platform": "byteplus",
+    "duration": 4,
+    "resolution": "480p",
+    "fps": 24,
+    "keyframe": "output/discord/ksc/generated/yawn/rawdata/image/base.png",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300
+  },
+  "prompt_source": "output/discord/ksc_emoji/01_video/yawn/meta.json",
+  "attempt_source": "02_video/02"
+}

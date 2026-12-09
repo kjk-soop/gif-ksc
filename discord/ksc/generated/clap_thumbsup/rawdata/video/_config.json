@@ -1,0 +1,24 @@
+{
+  "constraints": "Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "character_description": "Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed), always facing the camera.",
+  "note": "prompt is the one recorded in that attempt's meta.json; fps 24 is derived from 97 frames over the 4 s clip; model/duration are repo defaults, not a record",
+  "usage": "per-item _config.json: prompt = '[Motion] ' + motion text; prompt_suffix = '[Character] ' + character_description + ' [Constraints] ' + constraints. compose_prompt() in s02_video.py already concatenates prompt + ' ' + prompt_suffix to build the final text sent to the model - no code change needed. The [Label] prefixes visually separate each element in the final prompt.",
+  "source_script": "src/pipeline/sticker_pipeline.py (run_video_stage)",
+  "prompt": "Starting from this image. The boy bursts into BIG hearty laughter and CLAPS his hands cheerfully a few times while laughing - a happy joyful clap with a big open-mouth laugh - and the hamster on his shoulder follows along identically, clapping its little paws and laughing cheerfully at the same moments. Then both characters stop clapping and go into a BIG DOUBLE THUMBS-UP: both hands go up, both fists raised in front pointing up with thumbs extended, a wide bright happy smile on the boy and a bright happy smile on the hamster, and the hamster does the exact same double thumbs-up with its little paws at the same time - front of the paws facing the camera, thumbs pointing up, not mirrored. They hold the double-thumbs-up pose with happy smiles. There is no deadpan face, no finger gestures other than the thumbs up, and no crossed arms - just a happy cheerful clapping-then-thumbs-up sequence. Throughout: the Keep the hamster's design exactly as the first frame (same eyes, same body, nothing about it changes). The hamster has NO TAIL - it must never show a tail. Fix the hamster's standing direction: it must always stand and face the exact same direction as in the first frame - never turning, never reversing, never showing its back or side. Static camera. Same character design, hair, clothes, hamster fur and colors throughout - no color shifting, no body distortion, same proportions and framing as the first frame. Keep the ENTIRE image in the same bright, light, vivid color tone as the first frame at every moment - the bright vivid green background and all the character's colors must never darken, mute, desaturate, or shift towards grey or brown; everything stays just as bright and saturated as the first frame. Solid flat vivid green chroma-key background (the exact same green as the first frame, hex #1DC065) filling the frame edge to edge the entire time - no frame, border, vignette, or white margin. No sparkles, twinkle icons, motion lines, or other new decorative graphics - only the characters' clapping and their double thumbs-up.",
+  "prompt_suffix": null,
+  "api_parameter": {
+    "platform": "byteplus",
+    "duration": 4,
+    "resolution": "480p",
+    "fps": 24,
+    "keyframe": "output/discord/ksc/generated/clap_thumbsup/rawdata/image/base.png",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300
+  },
+  "prompt_source": "output/discord/ksc_emoji/01_video/clap_thumbsup/meta.json",
+  "attempt_source": "02_video/04"
+}

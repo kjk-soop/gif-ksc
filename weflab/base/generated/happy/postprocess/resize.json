@@ -1,0 +1,6 @@
+{
+  "resize_size": 320,
+  "note": "12_resize/.run/defaults.json과 동일한 값 - 아이템별 오버라이드 없음. 입력 640x640 -> 320x320 (NEAREST)",
+  "frame_count": 9999,
+  "frame_count_note": "explicitly uncapped (was implicitly uncapped pre-restructure too - the old pipeline's per-item output already showed the full clip length, e.g. happy at 90 frames with no thinning) - user confirmed 2026-09-22: weflab keeps every clipped frame, no reduction."
+}

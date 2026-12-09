@@ -1,0 +1,15 @@
+{
+  "source_script": "manual, this session",
+  "prompt": "[Motion] A cute chibi hamster wearing a crossbody bag stands in place on the green background. Its tan fur and cream muzzle stay visible throughout. Its left arm hangs straight down at its side, forming one clean vertical line from shoulder to fist. That hand closes into a fist, four fingers curled in, only the thumb sticking out at the bottom. The thumb points straight down along that same line and wags up and down in a clear, repeating motion. Its right paw cups beside its mouth like a small megaphone. Its mouth opens into a small round \"O\", lips pushed forward together with a clear round opening in the center, like it's about to whistle. The hamster goes \"boooo~\" in a playful, teasing tone. Its head rocks side to side in a bouncy, exaggerated wobble while it boos. Its feet stay planted on the ground the whole time. The whole performance stays light, silly, and cartoonish - a playful jeer. Motion stays smooth and slow, easy to read frame by frame.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera) [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24,
+    "keyframe": "output/discord/ham/00_resource/01_key_frame/base.png"
+  },
+  "prompt_source": null,
+  "note": "take 6: two fixes - (1) mouth rendered as a thin 'C' crescent last take, reworded to a 'small round O, clear opening in the center, like about to whistle' to push for a visible hole instead of a closed line; (2) fist was held at a diagonal, reworded the arm as 'hangs straight down at its side, one clean vertical line from shoulder to fist' (vertical but NOT raised/high, to avoid the earlier up-direction flip). 2026-10-02"
+}

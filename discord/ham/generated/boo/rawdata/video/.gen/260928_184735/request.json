@@ -1,0 +1,15 @@
+{
+  "source_script": "manual, this session",
+  "prompt": "[Motion] Chibi hamster (tan fur, cream muzzle, pink cheek blush, blue bow) raises one paw high and makes a big, clear thumbs-down, the gesture made large and prominent so it reads instantly - while its other paw cups beside its open mouth like a megaphone, the hamster leaning forward slightly as it shouts a long playful 'boooo~!' - its mouth wide open in a cute yelling shape, eyes squeezed into happy little arches, cheeks puffed with effort - the thumbs-down paw pushes down sharply twice in rhythm with the shout, the thumbs-down wagging down emphatically each time, while the cupped paw stays fixed beside the mouth - then it relaxes back to neutral, both paws settling at its sides and mouth closing into a satisfied little smile - seamless loop. Solid black eyes only, no sclera, no eyelashes, even when eyes curve into happy arches. Flat #00FF00 green background, edge to edge, no border. Same character colors, proportions, and art style throughout; no sparkles or extra decorations.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera) [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24,
+    "keyframe": "output/discord/ham/00_resource/01_key_frame/base.png"
+  },
+  "prompt_source": null,
+  "note": "rewritten: use 'thumbs-down' term instead of descriptive thumb-down phrasing. prompt_suffix from _common.json. 2026-10-15"
+}

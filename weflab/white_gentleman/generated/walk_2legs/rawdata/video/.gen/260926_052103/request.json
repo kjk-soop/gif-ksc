@@ -1,0 +1,12 @@
+{
+  "prompt": "[Motion] The hamster begins facing the camera directly, then its body angle shifts to face diagonally toward the screen-left foreground — a gentle angle change, never a spin or full turn. The small round tail becomes visible on the far side, and it walks forward in that diagonal direction. Both eyes remain fully visible to the camera at all times — the face stays angled so both eyes are clearly seen, never turning fully sideways into profile. The hamster maintains an upright two-legged posture, stepping forward rhythmically with alternate arm swings and subtle body sway, remaining fully inside the frame at all times, no part of the character ever clips or goes off-screen, with the walk cycle staying strictly in place without drifting forward or sideways, the character's center point locked at the exact same screen position throughout the entire clip.",
+  "prompt_suffix": "[Character] chibi hamster with pure white on head and upper body/back, warm ivory on cheeks and belly with visible boundary between zones, and a small perfectly round ball-shaped tail matching the pure white back fur color.  bare chin (No whiskers), plain solid black eye, no white sclera. a silver-rimmed round monocle on the right eye, a short black shoulder cape fastened at the front with a small silver circular clasp, and gripping the shaft/neck of a slim black walking cane with a polished silver round knob handle on top, carried upright while walking. [Constraints] Starting from this image. Static camera, same framing/proportions/colors. Character must stay 100% inside the frame — no body part, hat, monocle, cape, cane, or tail may ever cross the frame edges. Flat green chroma-key background.",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24
+  },
+  "note": "motion prompt from lightblue_student/walk_2legs; keyframe auto-falls back to white_gentleman shared base.png"
+}

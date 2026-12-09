@@ -1,0 +1,21 @@
+{
+  "prompt": "Full-body front view of the boy in image 1, standing straight, arms relaxed at the sides, facing the camera. Same brown messy hair, white zip hoodie, blue jeans with rolled cuffs, blue sneakers and navy backpack as in the references; chibi anime sticker style. Image 1 gives the face, hair and the small hamster with its blue bundle; image 2 gives the lower outfit and backpack. His eyes are open with a calm gentle smile. The hamster sits on his shoulder facing the camera. Plain white background edge to edge, single character centered, head to toe visible with a small margin.",
+  "reference_image_note": "image 1 = hd_size/ksc base.png (face, hamster with bundle); image 2 = frame 064 (lower outfit, backpack)",
+  "max_dimension": 512,
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dola-seedream-5-0-flash-260915",
+    "reference_image": "output/hd_size/ksc/00_resource/01_key_frame/base.png",
+    "additional_reference_images": [
+      "output/hd_size/ksc/00_resource/02_video/op_stylemorph_zoom/frame/064.png"
+    ],
+    "size": "720x1280",
+    "output_format": "png",
+    "response_format": null,
+    "watermark": false,
+    "background": null,
+    "optimize_prompt_options": null,
+    "layer_decomposition": null
+  },
+  "note": "previz reference, lowest quality"
+}

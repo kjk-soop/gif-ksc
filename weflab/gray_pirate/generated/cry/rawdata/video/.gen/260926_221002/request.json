@@ -1,0 +1,12 @@
+{
+  "prompt": "[Motion] The hamster stands upright on two legs, facing the camera directly, crying a sad but adorable cry. Tears stream down from the visible eye — big round teardrops rolling down the cheek. Tears also seep out from under the black eyepatch, visible as wet streaks running down the cheek on the eyepatch side. The hamster lifts one small paw up to the eyepatch, gently flips the eyepatch up to reveal the teary eye underneath, and uses the paw to wipe the tears from that eye with a soft dabbing motion. Then the paw comes down and wipes the tears from the other cheek too. The mouth forms a quivering pout — lips trembling, corners pulled down, a soft sad frown. The shoulders hunch slightly, and the whole body gives tiny little sniffle-bounces. After wiping, the eyepatch falls back into place naturally. The whole sequence loops — tears keep flowing, the hamster keeps dabbing and wiping, a gentle sad-cry cycle. The character's center point remains locked — no drifting. The hamster remains fully inside the frame at all times, no part of the character ever clips or goes off-screen.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), and the black eyepatch that can be lifted and flipped up to reveal the eye underneath — the eyepatch is flexible fabric, not a rigid piece. The eyes are teary with big round teardrops. The mouth forms a quivering pout — trembling closed lips, no open mouth, no teeth visible. [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24
+  },
+  "note": "2026-09-26: new item — crying with tears, lifting eyepatch to wipe tears from both eyes"
+}

@@ -1,0 +1,13 @@
+{
+  "prompt": "[Motion] The hamster stands in the same spot with its wide open laughing mouth. A pair of glossy black sunglasses slides onto its face and covers both eyes, resting on its nose. A shiny gold money gun appears in each front paw, both held up at chest height with the barrels pointing forward and slightly up toward the viewer. Both guns fire together in quick bursts, and from each barrel a spray of bright golden yellow banknotes shoots out and flutters up over the hamster's head, spreading across the frame. The banknotes are warm golden yellow with fine dark print lines, the same gold family as the guns. With every burst the paws kick up and the whole body bounces, while the wide open laughing mouth stays exactly the same. The bursts keep coming in a steady rhythm, one after another, until the very last frame. The sunglasses stay on its face for the whole clip. The gold money guns stay gripped in its paws for the whole clip. The blue crossbody bag stays on its body. The flat green background stays exactly the same bright even green from the first frame to the very last frame, evenly lit with nothing tinting it. Golden banknotes keep flying up with every burst.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), wearing a crossbody bag [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24,
+    "keyframe": "output/discord/ham/00_resource/01_key_frame/base.png"
+  },
+  "note": "new item 2026-10-03 (user): hamster wears sunglasses and fires a money gun in each paw. Take 1 (archived _tries/video_001): green banknotes (42,135,49) - only 65 away from this tree's green key (21,190,21), and the render's own background drifted from (17,187,21) at f001 to (28,96,23) by f060, i.e. right onto the bill color. Measured: default cutout margin (12/8) keeps 0.6% of the bills, chroma_key_seed 69%, margin 110/110 99% - none of them can separate bills from a background that has drifted into the same green family (VLM: every variant either eats the bills or leaves green patches / halo). Take 2 (this config): banknotes recolored to warm golden yellow (gold also matches the gold guns) so the key family is unambiguous, plus an explicit sentence holding the background at one bright even green for the whole clip so it does not drift again. prompt_suffix verbatim from this tree's _common.json."
+}

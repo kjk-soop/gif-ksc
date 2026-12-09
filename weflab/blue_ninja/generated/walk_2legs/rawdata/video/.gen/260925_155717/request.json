@@ -1,0 +1,12 @@
+{
+  "prompt": "[Motion]  Starting from facing forward exactly as in the first frame, the hamster turns its body and head through a partial arc, ending up angled to look diagonally toward its own right-right-front . Once at that angle, the hamster walks forward in that direction in a steady two-legged (bipedal) walk cycle, one leg stepping forward while the other steps back, arms swinging naturally and alternately opposite to the legs, with a slight side-to-side body sway on each step. The character stays upright on two legs, stays centered in the frame.",
+  "prompt_suffix": "[Character] Chibi ninja hamster with two-tone fur: light lavender purple on head and upper body/back, warm ivory on belly, a small round tail matching the light lavender purple back fur color, round black dot eyes with white catchlights, no whiskers, bold dark cartoon outline on every contour. Wearing a single black ninja outfit: a mask and hood covering the entire face from the eyes down lying flat with no cheek bulges,  A rectangular silver metal plate is attached to the front on the forehead. A single small black katana sword is strapped diagonally across the back. [Constraints] Starting from this image. Static camera, same framing/proportions/colors. Flat green chroma-key background (#00FF00).",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24
+  },
+  "note": "walk_2legs motion from white_gentleman; keyframe auto-falls back to ninja shared base.png"
+}

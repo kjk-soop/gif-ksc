@@ -1,0 +1,13 @@
+{
+  "prompt": "[Motion] Starting from this image. The boy holds all four pairs of sunglasses up together, then sets them onto his head in one quick motion, layered one above the other in even tiers. The four pairs land in their places at the same moment: the silver-framed pair with bright orange lenses rests high above his forehead in his hair as the top tier; the thick black-framed pair with lenses that glow bright white rests on his forehead as the second tier; the alien-shaped purple pair sits the right way up over his eyes as the third tier, its almost black opaque lenses hiding his eyes; the fourth pair, the same alien design in a fully black frame with fully black lenses, hangs flipped upside down below the third pair as the bottom tier. The four pairs sit in four neat tiers, each one clear of the others and none of them slipping. AT THE EXACT SAME TIME the hamster pulls one alien-shaped pair of sunglasses out of its blue pouch and settles it over its eyes. At the end both hold still and grin at the camera with every pair in its place.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed), always facing the camera. [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24,
+    "keyframe": "output/discord/ksc/00_resource/01_key_frame/base.png"
+  },
+  "note": "2026-10-08: new item (user request) - a keyframe image with all four glasses already on was rejected in favour of this motion, which starts from the tree's shared base.png (no glasses at frame 1); no new image was generated. prompt_suffix copied verbatim from ../_common.json (character_description + constraints). v2: the 4th pair hooks BELOW the 3rd instead of settling over it. v3: 1st pair rides above the forehead high in the hair, 2nd sits on the forehead, clip ends holding all pairs at once. v4: the hamster also pulls one alien-shaped pair out of its blue pouch. v5 (2026-10-08, user request): the four pairs are no longer put on one beat at a time - the boy holds all four up and sets them into their spots in one motion, in four even tiers; the 2nd pair is explicitly on the forehead; the 4th pair is the same alien design as the 3rd but in a fully black frame with fully black lenses. The words wear/wears/worn and put on are avoided throughout."
+}

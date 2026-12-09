@@ -1,0 +1,13 @@
+{
+  "prompt": "[Motion] The hamster faces the camera: black sunglasses on its face, the blue crossbody bag across its chest. Its arms sweep from side to side. Each paw holds a black cuboid money gun: a plain matte black block, a short grip below, and a wide flat rectangular slot across its whole front face. Golden yellow banknotes shoot straight forward out of that front slot in a fast stream of loose flat sheets. The slot stays matte black and quiet - no flash, no glow, no sparkle. A huge amount of golden bills bursts out of the two guns, filling the air thickly around the hamster and over its head, and more bills drift through the background. Bills keep pouring out of the muzzles to the last frame.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), wearing a crossbody bag [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24,
+    "keyframe": "output/discord/ham/00_resource/01_key_frame/money_gun/base.png"
+  },
+  "note": "new item 2026-10-03 (user): hamster with sunglasses + black cuboid money guns spraying golden bills. Takes 1-19 archived in _tries (1-9 on the shared base.png, 10-11 per-item keyframe 01_key_frame/money_gun/base.png + arm sweep + background bills, 12 camera back ~11%, 13 sheets instead of a ribbon, 14 feet-crop sentence - measured no-op, 15 bills a bit faster, 16 bills extremely fast - isolated-bill tracking 9.4 px/frame, 17 several bills per shot - bundle confirmed by VLM, 18 the user's own prompt text, 19 short concise prompt reviewed by the user: velocity 7.9 px/frame, single sheets, mirror arm sweep). Take 20 (this config): user wants (a) NO flash at the slot - the VLM kept reporting a bright flash/glow where the bill leaves the muzzle, so the prompt now says the slot stays matte black and quiet with no flash, no glow, no sparkle; (b) MUCH more bills - 'a huge amount of golden bills bursts out of the two guns, filling the air thickly around the hamster and over its head'; (c) the bills must visibly come out of the FRONT muzzle - 'shoot straight forward out of that front slot', 'bills keep pouring out of the muzzles'. Arms/sunglasses/bag lines kept from take 19. NOTE: keep this file ASCII-only - the Windows-side stages load it with the cp949 locale codec. prompt_suffix verbatim from this tree's _common.json."
+}

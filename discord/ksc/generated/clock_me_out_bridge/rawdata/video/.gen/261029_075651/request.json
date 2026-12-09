@@ -1,0 +1,23 @@
+{
+  "prompt": "[Motion] Fixed shot, camera does not move. Shot 1: the opening image of the boy sleeping in bed is revealed to be an imagined daydream: the whole bed scene shrinks and gathers into a flat white thought bubble positioned in the empty upper-left corner of the frame. Shot 2: around the shrinking bubble the real scene fades in: the boy sits at his desk typing on his laptop, tired worried frowning face, in the exact pose and framing of the last image. Shot 3: the hamster is already on his shoulder, holding its paw pressed against his cheek. It keeps slapping his cheek hard in a fast steady rhythm, the boy's head jolting with each slap, until the very last frame. The laptop stays a plain gray metal back with no logo.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed), always facing the camera. [Constraints] Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/discord/ksc/00_resource/02_video/bed_jump/frame/097.png",
+    "last_frame": "output/discord/ksc/00_resource/02_video/work_think/frame/051.png",
+    "fps": 24,
+    "duration": 4,
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 600,
+    "resolution": null,
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null
+  },
+  "note": "new bridge item 2026-10-29 (user): first_frame = bed_jump/frame/097.png (boy asleep in bed), last_frame = work_think/frame/051.png (boy typing at laptop, thought bubble up, hamster slapping cheek). byteplus platform, first+last frame i2v. v1. v2 (2026-10-29, user): concept changed to dream-reveal - the bed scene shrinks into the upper-left thought bubble while the desk scene fades in around it; hamster already on shoulder slapping from the start. Added no-logo clause (v1 put an Apple logo on the laptop)."
+}

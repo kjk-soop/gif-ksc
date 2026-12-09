@@ -1,0 +1,21 @@
+{
+  "constraints": "Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "character_description": "Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed), always facing the camera.",
+  "note": "2026-09-24: new item, prompt composed from motion + character_description + constraints (latter two sourced from ../_common.json), each tagged with [Label] prefix ([Motion]/[Character]/[Constraints]) per established convention (see robber/_config.json). Motion: rapid repeated pleading bows, hamster mirrors in sync.",
+  "usage": "per-item _config.json: prompt = '[Motion] ' + motion text; prompt_suffix = '[Character] ' + character_description + ' [Constraints] ' + constraints. compose_prompt() in s02_video.py already concatenates prompt + ' ' + prompt_suffix to build the final text sent to the model - no code change needed. The [Label] prefixes visually separate each element in the final prompt.",
+  "prompt": "[Motion] The boy presses both palms together in front of his chest and bows his head forward repeatedly in quick, small, urgent bows - like a rapid pleading dogeza-style apology - his eyebrows tilted up and inward in a pained, sorry expression, eyes scrunched shut, mouth in a small wincing grimace. Between bows his head snaps back up just enough to look at the camera with a desperate, guilty look before bowing again. AT THE EXACT SAME TIME the hamster on his shoulder mirrors the same rapid bowing motion, its tiny paws pressed together in front of its chest, dipping its head forward in sync with the boy's bows, its eyes also scrunched shut in the same pained apologetic expression.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed), always facing the camera, never turning. [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background, exact hex #1DC065, edge to edge, no border or vignette. No text, sparkles, or other decorations.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "duration": 4,
+    "resolution": "480p",
+    "fps": 24,
+    "keyframe": "output/discord/ksc/generated/apologize/rawdata/image/base.png",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300
+  }
+}

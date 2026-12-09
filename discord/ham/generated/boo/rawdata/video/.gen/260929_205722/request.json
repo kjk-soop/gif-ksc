@@ -1,0 +1,15 @@
+{
+  "source_script": "manual, this session",
+  "prompt": "[Motion] A cute chibi hamster wearing a crossbody bag stands with its eyes curved into cute happy arches and a cheerful smile. Its left arm raises straight up, forming one clean vertical line from elbow to fist. That hand closes into a tight fist, four fingers curled in, knuckles stacked in a column. Only its thumb sticks out at the bottom of the fist, pointing straight down along that same vertical line. The thumb wags up and down in a clear, repeating motion, continuing for the whole boo. At the exact same time, its right paw cups beside its wide-open mouth. The hamster leans forward slightly and shakes its head side to side. It shouts a cheerful \"boooo~!\" the whole time.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera) [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24,
+    "keyframe": "output/discord/ham/00_resource/01_key_frame/base.png"
+  },
+  "prompt_source": null,
+  "note": "edited per user feedback on this take: thumb was static (now wags up/down, repeating), and the fist/arm was held at a diagonal tilt (now a clean vertical line, elbow to fist, thumb pointing straight down along it). Also dropped the camera-pull-back clause that contradicted the shared 'Static camera' constraint. 2026-10-02"
+}

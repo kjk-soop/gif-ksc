@@ -1,0 +1,13 @@
+{
+  "prompt": "[Motion] The hamster sits in its starting pose and slowly lifts one paw to its chin, gazing upward with a dreamy daydreaming expression, eyes softly closed, small happy smile. Its eyes are simple solid black pupils with no white sclera whenever they show. One single plain white thought bubble forms above its head: one soft white cloud shape with a light grey outline, empty white inside with nothing drawn inside it, and it is the only cloud shape in the whole picture. Beneath that one cloud, two tiny round dots of growing size trail down to the top of the hamster's head. The cloud bobs gently. The hamster holds the dreaming pose, chin on its paw, eyes softly closed, happy, until the end of the clip.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), wearing a crossbody bag [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24,
+    "keyframe": "output/discord/ham/00_resource/01_key_frame/base.png"
+  },
+  "note": "take 7: take 6 rendered TWO cloud shapes (one blob at x32-543 merged with the head, a second at x346-615) - user wants a single thought bubble. Prompt now says one single cloud, spelled out as 'the only cloud shape in the whole picture', and demotes the trailing trail to two tiny round dots."
+}

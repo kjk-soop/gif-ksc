@@ -1,0 +1,21 @@
+{
+  "constraints": "Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "character_description": "Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), wearing a crossbody bag",
+  "note": "new item 2026-10-03 (user): hamster with sunglasses + black cuboid money guns firing golden bills that flutter in the background and carry a sunflower seed design. Takes 1-24 archived in _tries (1-9 shared base.png iterations, 10-11 per-item keyframe 01_key_frame/money_gun/base.png + sweep + background bills, 12-22 gun/bill/flash/density iterations, 23 flutter-only + sunflower seed wording, 24 the user said the muzzle flash no longer matters so all no-flash wording was dropped and the emission is now just 'Golden yellow banknotes come out of the front slot of each gun'). Take 25 (this config): take 24's render came back with a circular dollar-sign-like design on the bills instead of a seed (VLM: SEED other), so the bill sentence now spells the seed out - 'one sunflower seed printed in the middle: a small oval seed, dark brown with pale stripes, the seed of a sunflower. The bills carry no dollar sign and no currency symbol, just the seed.' Everything else kept. NOTE: keep this file ASCII-only - the Windows-side stages load it with the cp949 locale codec. prompt_suffix verbatim from this tree's _common.json.",
+  "usage": "per-item _config.json: prompt = '[Motion] ' + motion text; prompt_suffix = '[Character] ' + character_description + ' [Constraints] ' + constraints. compose_prompt() in s02_video.py concatenates prompt + ' ' + prompt_suffix to build the final text sent to the model.",
+  "prompt": "[Motion] The hamster faces the camera: black sunglasses on its face, the blue crossbody bag across its chest. Its arms keep swinging side to side in wide arcs the whole clip, the money guns travelling left and right across the frame, and the swing never stops. Each paw holds a black cuboid money gun: a plain matte black block, a short grip below, and a wide flat rectangular slot across its whole front face. Golden yellow banknotes come out of the front slot of each gun and fly up over the hamster's head. A huge amount of bills pours out of the two guns, a thick cloud of bills filling the air around the hamster and over its head. The bills only flutter in the air - none of them drop, and no heap of money piles up anywhere. Each bill is a plain flat golden sheet with one sunflower seed printed in the middle: a small oval seed, dark brown with pale stripes, the seed of a sunflower. The bills carry no dollar sign and no currency symbol, just the seed. Bills keep coming out of the front slots to the last frame.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), wearing a crossbody bag [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "platform": "byteplus",
+    "duration": 4,
+    "resolution": "480p",
+    "fps": 24,
+    "keyframe": "output/discord/ham/generated/money_gun/rawdata/image/base.png",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300
+  }
+}

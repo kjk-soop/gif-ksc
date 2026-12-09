@@ -1,0 +1,23 @@
+{
+  "constraints": "Starting from this image. Static camera, same framing/proportions/colors. Character must stay 100% inside the frame — no body part, hat, or bag may ever cross the frame edges. Flat green chroma-key background.",
+  "character_description": "chibi hamster with soft light crimson red fur, cream muzzle and belly, plain solid black eyes no white sclera, no visible ears, wearing a crab-shaped hat on its head (a bright red rounded crab shell with two black bead eyes, two red claws and four red legs, worn like a fitted cap), carrying a white triangular rice-ball crossbody bag with a dark green seaweed strip on its side.",
+  "note": "new item for red_crab: walk_2legs motion with red_crab character (crab hat + onigiri bag). keyframe omitted -> falls back to red_crab's shared base.png.",
+  "usage": "per-item _config.json: prompt = '[Motion] ' + motion text; prompt_suffix = '[Character] ' + character_description + ' [Constraints] ' + constraints.",
+  "prompt": "[Motion] The hamster begins facing the camera directly, then its body angle shifts to face diagonally toward the screen-left foreground — a gentle angle change, never a spin or full turn. The small round tail becomes visible on the far side, and it walks forward in that diagonal direction. Both eyes remain fully visible to the camera at all times — the face stays angled so both eyes are clearly seen, never turning fully sideways into profile. The hamster maintains an upright two-legged posture, stepping forward rhythmically with relaxed natural arm swings — arms bend gently at the elbows and swing smoothly in natural counter-rhythm with the legs, left arm forward when right leg steps, no stiff or robotic arm motion — plus subtle body sway, remaining fully inside the frame at all times, no part of the character ever clips or goes off-screen, with the walk cycle staying strictly in place without drifting forward or sideways, the character's center point locked at the exact same screen position throughout the entire clip.",
+  "prompt_suffix": "[Character] chibi hamster with soft light crimson red fur, cream muzzle and belly, plain solid black eyes no white sclera, no visible ears, wearing a crab-shaped hat on its head (a bright red rounded crab shell with two black bead eyes, two red claws and four red legs, worn like a fitted cap), carrying a white triangular rice-ball crossbody bag with a dark green seaweed strip on its side. [Constraints] Starting from this image. Static camera, same framing/proportions/colors. Character must stay 100% inside the frame — no body part, hat, or bag may ever cross the frame edges. Flat green chroma-key background.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "duration": 4,
+    "resolution": "480p",
+    "fps": 24,
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "keyframe": "output/weflab/red_crab/generated/walk_2legs/rawdata/image/base.png"
+  },
+  "prompt_source": "motion copied from lightblue_student/walk_2legs/_config.json; character_description rewritten for red_crab",
+  "prompt_used": null
+}

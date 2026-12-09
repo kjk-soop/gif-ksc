@@ -1,0 +1,15 @@
+{
+  "source_script": "manual, this session",
+  "prompt": "[Motion] A cute chibi hamster wearing a crossbody bag stands in place on the green background. Its tan fur and cream muzzle stay visible throughout. Its left hand closes into a fist in front of its chest, with its four fingers curled in and only its thumb sticking out. That thumb points straight down and wags up and down in a clear, repeating motion. Its right paw cups beside its mouth like a small megaphone. Its lips purse forward into a small round pucker. The hamster goes \"boooo~\" in a playful, teasing tone, its lips puckering in and out with each syllable. Its head rocks side to side in a bouncy, exaggerated wobble while it boos. Its feet stay planted on the ground the whole time. The whole performance stays light, silly, and cartoonish - a playful jeer. Motion stays smooth and slow, easy to read frame by frame.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera) [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24,
+    "keyframe": "output/discord/ham/00_resource/01_key_frame/base.png"
+  },
+  "prompt_source": null,
+  "note": "take 5: re-added the thumbs-down per user request, but kept the hand LOW in front of the chest instead of raised high - every prior take that said 'raise/high/vertical line' rendered the digit pointing UP instead of down, so this version drops that language entirely and just places the fist at chest height. Kept the working take-4 boo-pucker mouth + megaphone paw unchanged. 2026-10-02"
+}

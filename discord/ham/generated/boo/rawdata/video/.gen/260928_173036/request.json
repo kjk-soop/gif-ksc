@@ -1,0 +1,15 @@
+{
+  "source_script": "manual, this session",
+  "prompt": "[Motion] Chibi hamster (tan fur, cream muzzle, pink cheek blush, blue bow) puffs its cheeks adorably, raises both tiny paws up beside its face, then flips both paws into cute little thumbs-down gestures - paws held high near the cheeks, tiny thumbs pointing down in a playful, teasing boo - the hamster bounces lightly up and down two times, its whole round body springing with each bounce, eyes curved into happy little arches, mouth forming a playful pout as if going 'boo boo~!' in the most endearing way - then wobbles back to neutral, paws settling gently at its sides, cheeks slowly deflating - seamless loop. Solid black eyes only, no sclera, no eyelashes, even when eyes curve into happy arches. Flat #00FF00 green background, edge to edge, no border. Same character colors, proportions, and art style throughout; no sparkles or extra decorations.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera) [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24,
+    "keyframe": "output/discord/ham/00_resource/01_key_frame/base.png"
+  },
+  "prompt_source": null,
+  "note": "rewritten: cute version - both paws thumbs-down near cheeks, cheek puff, bouncy boo-boo gesture. prompt_suffix from _common.json. 2026-10-15"
+}

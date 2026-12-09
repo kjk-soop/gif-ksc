@@ -1,0 +1,39 @@
+{
+  "source_script": "src/pipeline/sticker_pipeline.py (run_image_stage)",
+  "prompt": "Repaint ONLY the background of this image to a solid, flat, fully saturated green chroma-key color (RGB 29,190,97, hex #1DC065) that fills the entire background and touches all four edges with no gradient, texture, shadow or vignette. Change nothing else about the image: keep the boy and his hamster 100 percent identical - same pose (both fists raised at the chest), same relaxed calm expression, same clothes, same hair, same hamster fur colors, blue straps and pouch, same style and proportions. Keep the exact same framing, character scale, margins and orientation - do not zoom, crop, or flip the image. The green must never spill onto, tint, or glow on the character itself and no character pixel may turn green.",
+  "prompt_suffix": "",
+  "reference_image_note": "base.json recorded 'output/Fin/mischief_wind_up/ref_lightbrown_relaxed/api_swap_03.png'; the pre-Fin path no longer exists and the file was not found under output/ - the item it pointed at (mischief_wind_up/ref_lightbrown_relaxed) is not in this tree",
+  "api_parameter": {
+    "platform": "byteplus",
+    "reference_image": null,
+    "model": "dola-seedream-5-0-flash-260915",
+    "size": "1024x1024"
+  },
+  "note": "one shared keyframe for every emote; image settings are seeded repo defaults (base.json recorded none)",
+  "other_keyframes": {
+    "mischief_wind_up.png": {
+      "prompt": null,
+      "prompt_note": "not recorded in the tree it came from",
+      "used_by": [
+        "mischief_wind_up"
+      ]
+    },
+    "crazy_glasses/base.png": {
+      "prompt": "Image 1 is the character reference. Image 2 is a real photo of novelty sunglasses for their shape and style. Redraw image 1 in the same anime sticker style and framing: the boy stays centered with equal green margins on the left and right, and his hoodie is cut by the bottom edge like image 1. Keep the boy identical: same brown messy hair, white zip hoodie, navy backpack straps, both fists raised at the chest. The hamster with the blue bundle stays on the right side of the picture, as in image 1. The boy now wears four pairs of sunglasses stacked up his head, top to bottom: the top pair is silver frame with bright orange lenses; the second pair is thick black frame with bright glowing lenses; the third pair has an alien-shaped purple frame, worn the right way up directly over his eyes; the fourth pair has the same alien shape in black frame, worn upside down over the third pair. The third and fourth pair have almost black opaque lenses, hiding his eyes completely. He grins. Flat green stays above his head. The background is solid flat green, hex #1DC065, touching all four edges.",
+      "reference_image_note": "image 1 (character + style/pose) is this stage's shared base.png; image 2 (the novelty glasses props) is crazy_glasses/reference_photo.png, copied from the user-supplied photo",
+      "api_parameter": {
+        "image_model": "bytedance-seed/seedream-4.5",
+        "strength": 0.6,
+        "aspect_ratio": "1:1",
+        "reference_image": "output/discord/ksc/00_resource/01_key_frame/base.png"
+      },
+      "additional_reference_images": [
+        "output/discord/ksc/00_resource/01_key_frame/crazy_glasses/reference_photo.png"
+      ],
+      "max_dimension": 768,
+      "postprocess": "no crop (no dark bottom band detected); the 2048x2048 full-res is archived to _tries/base_007_full.png and Lanczos-downscaled to 768x768",
+      "used_by": [],
+      "note": "2026-10-08: 4 pairs stacked (top: silver frame + orange lenses; 2nd: black frame + glowing lenses; 3rd: alien-shaped purple frame worn right side up over the eyes; 4th: same alien shape in black frame, worn upside down over the 3rd; 3rd+4th lenses opaque so the eyes are hidden). Fake nose + mustache removed (user request). Rejected try base_006: white margins on all four edges. Tries base_001..003: earlier 3-glasses versions. Every attempt, including the final one, was generated from the stage's shared base.png (image 1) plus the props photo (image 2); no attempt ever edited a previous crazy_glasses output."
+    }
+  }
+}

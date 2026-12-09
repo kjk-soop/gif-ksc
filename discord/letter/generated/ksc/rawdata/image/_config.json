@@ -1,0 +1,30 @@
+{
+  "source_script": null,
+  "prompt": null,
+  "prompt_suffix": "",
+  "other_keyframes": {
+    "ex.png": {
+      "prompt": "A vibrant comic-pop-art style square illustration. Bold large lowercase text 'ex' in the center, glowing neon pink with thick black comic outline. Explosive comic burst background — magenta, cyan, yellow radial starburst with Ben-Day dots. Sparks, halftone shadows, action lines radiating outward from the text. Flat solid #FF00FF background. Flashy, loud, cartoon energy.",
+      "prompt_source": "scripts/generate_ex_animation.py -> prompt",
+      "note": "prompt/params extracted from the script with ast, not re-typed; NOTE the file in this folder is frame_001.png, which is byte-identical to 01_video/ex/frame/frame_001.png (a 640x640 extracted frame, not the 2048x2048 generated keyframe like ksc/kscex have) - the generated ex_first_frame.png was written to the flat output/ and is not in this tree | image moved to 00_key_frame/ex.png (one file per image)"
+    },
+    "ksc.png": {
+      "prompt": "A vibrant comic-pop-art style square illustration. Bold large text 'KSC' in the center, made of glowing neon yellow-green with thick black comic outline. Explosive comic burst background — magenta, cyan, yellow radial starburst with Ben-Day dots. Sparks, halftone shadows, action lines radiating outward from the text. Flat solid #FF00FF background. Flashy, loud, cartoon energy.",
+      "prompt_source": "scripts/generate_ksc_animation.py -> prompt_frame",
+      "note": "prompt/params extracted from the script with ast, not re-typed; the keyframe is ksc_first_frame.png in this folder | image moved to 00_key_frame/ksc.png (one file per image)"
+    },
+    "kscex.png": {
+      "prompt": "A vibrant comic-pop-art style square illustration. Bold large text 'KSCex' in the center, 'KSC' in glowing neon yellow-green with thick black comic outline, 'ex' in smaller neon pink comic style attached right after. Explosive comic burst background — magenta, cyan, yellow radial starburst with Ben-Day dots. Sparks, halftone shadows, action lines radiating outward from the text. Flat solid #FF00FF background. Flashy, loud, cartoon energy.",
+      "prompt_source": "scripts/generate_kscex_animation.py -> prompt_frame",
+      "note": "prompt/params extracted from the script with ast, not re-typed; the keyframe is kscex_first_frame.png in this folder | image moved to 00_key_frame/kscex.png (one file per image)"
+    }
+  },
+  "api_parameter": {
+    "platform": "byteplus",
+    "reference_image": null,
+    "model": "dola-seedream-5-0-flash-260915",
+    "size": "1024x1024"
+  },
+  "note": "one keyframe image per item (ex.png / ksc.png / kscex.png); prompts were extracted from scripts/generate_{ex,ksc,kscex}_animation.py and are recorded per image below; aspect_ratio filled from 00_key_frame/.run/defaults.json (stage defaults); image_model, strength filled from stage defaults",
+  "reference_image_note": "the generate_*_animation.py scripts build a flat magenta dummy in memory and pass it with strength=1.0, so a null reference means exactly that behaviour"
+}

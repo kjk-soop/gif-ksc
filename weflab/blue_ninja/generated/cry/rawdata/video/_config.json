@@ -1,0 +1,21 @@
+{
+  "constraints": "Starting from this image. Static camera, same framing/proportions/colors. Flat green chroma-key background (#00FF00).",
+  "character_description": "Chibi ninja hamster with two-tone fur: royal blue on head and upper body/back, warm ivory on belly, a small round tail matching the royal blue back fur color, bare chin, bold dark cartoon outline on every contour, plain solid black eye, no white sclera. Wearing a single black ninja outfit:  A rectangular silver metal plate is attached to the front on the forehead. A single small black katana sword is strapped diagonally across the back.  ",
+  "note": "cry v2: mask down → wipe tears → mask up, plain solid black eyes no sclera, cute and tender",
+  "usage": "per-item _config.json: prompt = '[Motion] ' + motion text; prompt_suffix = '[Character] ' + character_description + ' [Constraints] ' + constraints. compose_prompt() in s02_video.py concatenates prompt + ' ' + prompt_suffix to build the final text sent to the model.",
+  "prompt": "[Motion] The ninja hamster stands facing the camera, looking pitiful and utterly cute. A black ninja cloth mask covers the lower half of the face, from the nose bridge down to the neck. Each eye is a single solid pure-black circle, like a simple cartoon dot — the entire eye is only black, nothing else. Both small paws reach up together and grab the mask from the top edge, pulling it downward slowly with both hands — only the mask moves, the rest of the ninja outfit stays completely in place, revealing the trembling mouth and bare chin underneath — the mask bunches up around the neck. Fresh tear streaks are visible on the cheeks. Both paws then rise to the eyes, rubbing and wiping the tears away in a clumsy, adorable manner — left paw then right paw, alternating back and forth, like a little child. After the tears are wiped, both paws reach down together, grab the bunched mask with both hands, and pull it back up smoothly over the nose and mouth, covering the lower face again. The ears droop slightly throughout, the small round tail droops limp and sad behind. The katana on the back stays still. The entire motion is soft and tender, no aggressive or fast movement. The character remains fully inside the frame at all times, center point locked at the exact same screen position throughout the entire clip.",
+  "prompt_suffix": "[Character] Chibi ninja hamster with two-tone fur: royal blue on head and upper body/back, warm ivory on belly, a small round tail matching the royal blue back fur color, bare chin, bold dark cartoon outline on every contour, each eye is a single solid pure-black circle, the entire eye is only black. Wearing a single black ninja outfit:  A rectangular silver metal plate is attached to the front on the forehead. A single small black katana sword is strapped diagonally across the back. [Constraints] Starting from this image. Static camera, same framing/proportions/colors. Flat green chroma-key background (#00FF00).",
+  "api_parameter": {
+    "platform": "byteplus",
+    "duration": 4,
+    "resolution": "480p",
+    "fps": 24,
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "keyframe": "output/weflab/blue_ninja/generated/cry/rawdata/image/base.png"
+  }
+}

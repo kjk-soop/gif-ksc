@@ -1,0 +1,13 @@
+{
+  "prompt": "[Motion] The hamster begins facing the camera directly, then its body angle shifts to face diagonally toward the screen-left foreground — a gentle angle change, never a spin or full turn. The ears are not visible, and the small round tail is only slightly visible on the far side, and it walks forward in that diagonal direction. Both eyes remain fully visible to the camera at all times — the face stays angled so both eyes are clearly seen, never turning fully sideways into profile. The hamster maintains an upright two-legged posture, stepping forward rhythmically with relaxed natural arm swings — arms bend gently at the elbows and swing smoothly in natural counter-rhythm with the legs, left arm forward when right leg steps, no stiff or robotic arm motion — plus subtle body sway, remaining fully inside the frame at all times, no part of the character ever clips or goes off-screen, with the walk cycle staying strictly in place without drifting forward or sideways, the character's center point locked at the exact same screen position throughout the entire clip.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera) [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24
+  },
+  "prompt_source": "user request 2026-09-24: restored active video.mp4 to the right-turn take (_tries/video_009.mp4) and re-extracted frames from it",
+  "note": "full prompt = prompt + ' ' + prompt_suffix, both copied from ../_common.json's character_description/constraints; active video.mp4/frame/ now match the right-turn take from _tries/video_009.mp4 (restored, not regenerated); the left-turn take (previously active) was archived to _tries/"
+}

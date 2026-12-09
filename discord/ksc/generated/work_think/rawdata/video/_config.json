@@ -1,0 +1,21 @@
+{
+  "constraints": "Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "character_description": "Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed), always facing the camera.",
+  "note": "new item 2026-10-03 (user): small empty white thought bubble, left side, plus the hamster slapping the boy's cheek. Iterations: v1 shared base.png; v2 user keyframe work_think/base.png (boy typing at a laptop); v3 bubble small on the left 21.6% + two slaps; v4 'slap after slap' - paw froze (zone motion 3.6); v5 'arm like a small hammer, two slaps per second' - rhythm worked (peaks ~6.8 frames apart), bubble 18% at y224-315; v6 bubble higher (y51-154, level with the hair) + harder slaps (zone motion 5.8 -> 11.8, head jolt 3.2 -> 9.9, model added a red cheek mark) but the slapping ran from the start instead of starting with the bubble. v7 (2026-10-03, user): the hamster rests until the bubble appears and only then starts the hard slaps, and the bubble is one step bigger (asked for one sixth of the frame width; this model rendered 1.44x the asked fraction in v5/v6 - 'one eighth' came out 18% - so one sixth should land near a quarter). Layout for QC: hamster x448-576 y320-448, face x256-448 y256-384; slap zone x320-580 y260-480, bubble expected x~20-180 y~40-200. prompt_suffix verbatim from _common.json.",
+  "usage": "per-item _config.json: prompt = '[Motion] ' + motion text; prompt_suffix = '[Character] ' + character_description + ' [Constraints] ' + constraints. compose_prompt() in s02_video.py already concatenates prompt + ' ' + prompt_suffix to build the final text sent to the model - no code change needed. The [Label] prefixes visually separate each element in the final prompt.",
+  "prompt": "[Motion] The boy keeps typing at the laptop on his desk, in the exact pose of the first frame, and stays seated in place. The hamster sits still on his shoulder with its paw at rest while the boy types. In the empty green space high on the left side of the frame, up beside his hair, a small white circle pops into view and a white cloud bubble puffs into shape above it. The moment that cloud bubble is up, the hamster lifts its whole arm up high and slams its paw down on the boy's cheek hard, and it keeps slapping like that in a fast steady rhythm until the very last frame. The boy's cheek and his head jolt sideways with every hard slap. The bubble is a neat rounded cloud with a soft gray outline and a flat white inside, floating high on the left, level with the top of his hair. Its inside stays plain and blank the whole time. The bubble is about one sixth of the frame width, with green space all around it. The bubble, the small circle and the hamster's paw all stay fully inside the frame. The bubble and the circle stay in that same spot for the rest of the clip. The green background stays clean and flat with only the cloud on it. His fingers keep moving on the keys the whole time. His eyes stay half open and awake, the same as the first frame, looking at the screen.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed), always facing the camera. [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "platform": "byteplus",
+    "duration": 4,
+    "resolution": "480p",
+    "fps": 24,
+    "keyframe": "output/discord/ksc/generated/work_think/rawdata/image/base.png",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300
+  }
+}

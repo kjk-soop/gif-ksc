@@ -1,0 +1,4 @@
+{
+  "frame_count": 68,
+  "note": "per user request (no frame reduction): the 11_clip range [10,77] is 68 frames, so this equals the clip length and select_even never drops any"
+}

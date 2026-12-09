@@ -1,0 +1,21 @@
+{
+  "constraints": "Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "character_description": "Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), wearing a crossbody bag",
+  "note": "manual, this session, take 2: same 3D-glasses + popcorn subject, rewritten for SINGLE-PAW operation (take 1 used both paws - glasses with both paws, bucket held in one paw while the other ate - user rejected that) and with the return-to-start / seamless-loop sentences dropped (user: no loop needed). prompt_suffix verbatim from _common.json.",
+  "usage": "per-item _config.json: prompt = '[Motion] ' + motion text; prompt_suffix = '[Character] ' + character_description + ' [Constraints] ' + constraints. compose_prompt() in s02_video.py concatenates prompt + ' ' + prompt_suffix to build the final text sent to the model.",
+  "prompt": "[Motion] The hamster holds a pair of folded cardboard 3D cinema glasses in one paw. The glasses have a white paper frame with one red lens and one blue lens. The hamster slides the glasses onto its face with that same paw. The glasses sit on its muzzle with the red lens over one eye and the blue lens over the other eye, and they stay on its face for the rest of the motion. The hamster's other paw stays still against its chest and does not move at all. A red-and-white striped popcorn bucket sits in front of the hamster at the bottom of the frame. The hamster dips its moving paw down into the bucket and lifts a clump of popcorn up to its mouth. It opens its mouth and eats the popcorn. It chews with puffed cheeks and happy eyes behind the lenses. It dips the same paw into the bucket and eats a second pawful in the same way. Only one paw moves during the whole motion. The camera stays static. The scene contains only the hamster, the 3D glasses, and the popcorn bucket.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), wearing a crossbody bag [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "platform": "byteplus",
+    "duration": 4,
+    "resolution": "480p",
+    "fps": 24,
+    "keyframe": "output/discord/ham/generated/movie/rawdata/image/base.png",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300
+  }
+}

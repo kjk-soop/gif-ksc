@@ -1,0 +1,28 @@
+{
+  "values": {
+    "outputs": [
+      {
+        "format": "webp",
+        "size": 64,
+        "max_bytes": 8000000
+      },
+      {
+        "format": "apng",
+        "size": 120,
+        "max_bytes": 524288
+      },
+      {
+        "format": "webp",
+        "size": 160,
+        "max_bytes": 8000000,
+        "legacy_truecolor": true
+      },
+      {
+        "format": "webp",
+        "size": 160,
+        "max_bytes": 8000000
+      }
+    ]
+  },
+  "note": "2026-10-29: sizes halved (128/240/320 -> 64/120/160) per user request for hd_size/ksc"
+}

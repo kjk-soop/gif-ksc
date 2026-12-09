@@ -1,0 +1,20 @@
+{
+  "source_script": "scripts/generate_kscex_animation.py",
+  "prompt": "Cartoon comic-style animation. The bold text 'KSCex' pulses and glows brightly, surrounded by sparkling stars, comic action lines radiating outward, exaggerated squash-and-stretch bounce. Flashing alternating background colors — magenta to cyan to yellow — with comic halftone dot patterns popping in and out. High-energy cartoon intro feel, vibrant and loud.",
+  "prompt_source": "scripts/generate_kscex_animation.py -> video_prompt",
+  "prompt_suffix": null,
+  "api_parameter": {
+    "platform": "byteplus",
+    "duration": 4,
+    "resolution": "480p",
+    "fps": 24,
+    "keyframe": "output/discord/letter/generated/kscex/rawdata/image/base.png",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300
+  },
+  "note": "the clip is kscex_cartoon_intro.mp4 (copied to video.mp4) in this folder; fps raised 4->24 (native) 2026-09-22 per user request to extract every frame instead of a 4fps subsample."
+}

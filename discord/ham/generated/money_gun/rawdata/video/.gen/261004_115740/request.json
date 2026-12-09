@@ -1,0 +1,13 @@
+{
+  "prompt": "[Motion] The hamster faces the camera: black sunglasses on its face, the blue crossbody bag across its chest. Its arms sweep from side to side across the frame. Each paw holds a black cuboid money gun: a plain black block with a short grip below and a wide flat rectangular slot across its whole front face. Golden yellow banknotes fire out of both slots at once in rapid bursts, spraying up fast in a flurry of loose flat sheets, scattering over its head, while many single bills drift through the background.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), wearing a crossbody bag [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24,
+    "keyframe": "output/discord/ham/00_resource/01_key_frame/money_gun/base.png"
+  },
+  "note": "new item 2026-10-03 (user): hamster with sunglasses + black cuboid money guns, golden bills sprayed fast, bills drifting in the background. Takes 1-18 archived in _tries (1-9 on the shared base.png, 10-11 per-item keyframe 01_key_frame/money_gun/base.png + arm sweep + background bills, 12 camera back ~11%, 13 separate sheets instead of a ribbon, 14 feet-crop sentence - measured no-op, 15 bills a bit faster, 16 bills extremely fast - isolated-bill tracking median 5.4 -> 9.6 px/frame, 17 several bills per shot - bundle confirmed by VLM, 18 the user's own prompt text verbatim). Take 19 (this config): user asked for a SHORT, concise motion prompt covering only (a) the money gun, (b) the money spraying fast, (c) the hamster's look - then reviewed the English draft and the Korean translation before this run, and edited it: dropped 'sits up', the laughing mouth, 'slowly', replaced 'tear out' with 'fire out of both slots at once in rapid bursts', and removed the closing 'sheets stay separate / spray keeps rushing to the last frame' sentence. Prompt is 510 chars, below this tree's observed 600-1300 band (flagged to the user; they chose to run it as-is). Only change made: the leading '[Motion] ' tag kept for this tree's prompt convention. NOTE: keep this file ASCII-only - the Windows-side stages load it with the cp949 locale codec (a Korean comment here raised UnicodeDecodeError once). prompt_suffix verbatim from this tree's _common.json."
+}

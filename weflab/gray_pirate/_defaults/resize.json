@@ -1,0 +1,7 @@
+{
+  "stage": "12_resize",
+  "values": {
+    "resize_size": 320
+  },
+  "note": "640->320, NEAREST"
+}

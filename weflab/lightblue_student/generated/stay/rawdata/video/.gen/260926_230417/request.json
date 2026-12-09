@@ -1,0 +1,12 @@
+{
+  "prompt": "[Motion] The hamster faces the camera directly, holding the pink lollipop in its right hand. It brings the lollipop to its mouth and takes small bites — nibbling the candy with quick, repeated mouth movements, the lollipop staying pressed near the mouth throughout. At the same time, the hamster's entire body sways gently and slowly from side to side in a relaxed, rhythmic rocking motion — weight shifting from left to right and back, the propeller cap wobbling slightly from the sway. Both solid black eyes stay visible and face the camera — the face never turns away or goes into profile. The hamster stays fully inside the frame at all times, no body part, hat, lollipop, backpack, or tail clips or goes off-screen, with the whole motion staying strictly in place without drifting forward or sideways.",
+  "prompt_suffix": "[Character] chibi hamster with light sky blue fur, cream muzzle and belly, plain solid black eyes no white sclera, wearing a small lemon-yellow propeller cap on its head, holding a pink lollipop in its right hand, carrying a small black backpack on its back. [Constraints] Starting from this image. Static camera, same framing/proportions/colors. Character must stay 100% inside the frame — no body part, hat, lollipop, or tail may ever cross the frame edges. Flat green chroma-key background.",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24
+  },
+  "note": "user request 2026-09-26: 사탕 먹으면서 좌우로 흔들흔들 — nibbling candy with gentle side-to-side sway"
+}

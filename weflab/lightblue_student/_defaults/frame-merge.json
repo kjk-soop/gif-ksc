@@ -1,0 +1,7 @@
+{
+  "stage": "21_frame-merge",
+  "values": {
+    "chain_merge_edge_delta_e": 0.5,
+    "chain_merge_total_delta_e": 1.5
+  }
+}

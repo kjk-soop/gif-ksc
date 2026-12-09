@@ -1,0 +1,4 @@
+{
+  "last_frame_hold_frames": 5,
+  "note": "user request (2026-09-22): hold the last frame for 5 extra frame-durations (static pause at clip end), applied to all deliverables."
+}

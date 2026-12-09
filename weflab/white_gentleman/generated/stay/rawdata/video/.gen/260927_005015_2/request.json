@@ -1,0 +1,12 @@
+{
+  "prompt": "[Motion] A slim black walking cane with a polished silver round knob handle is planted vertically at the very center of the frame, standing upright on the ground. The hamster stands behind the cane, facing the camera directly. Both small paws rest gently on top of the silver knob handle. The cane remains perfectly still and fixed in place — it never moves, tilts, or shifts at all, serving as a solid anchor throughout the entire clip. Only the hamster's body sways gently from side to side behind the still cane: a soft, relaxed rocking motion, tilting the torso left, then right, then left again, like a slow pendulum. The hips and shoulders shift subtly with each sway, while the head stays centered above the cane, both plain solid black eyes fully visible to the camera at all times. The small perfectly round white fur tail swings lightly in the opposite direction of each body sway. The short black shoulder cape flutters faintly with the body motion. The silver-rimmed monocle stays on the right eye. The swaying is continuous and loopable, returning to center between each tilt. The character remains fully inside the frame at all times, no part ever clipping or going off-screen.",
+  "prompt_suffix": "[Character] chibi hamster with pure white on head and upper body/back, warm ivory on cheeks and belly with visible boundary between zones, and a small perfectly round ball-shaped tail matching the pure white back fur color.  bare chin (No whiskers), plain solid black eye, no white sclera. a silver-rimmed round monocle on the right eye, a short black shoulder cape fastened at the front with a small silver circular clasp, and gripping the shaft/neck of a slim black walking cane with a polished silver round knob handle on top, carried upright while walking. [Constraints] Starting from this image. Static camera, same framing/proportions/colors. Character must stay 100% inside the frame — no body part, hat, monocle, cape, cane, or tail may ever cross the frame edges. Flat green chroma-key background.",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24
+  },
+  "note": "cane planted center, both paws on knob, body sways gently behind still cane. looping idle motion."
+}

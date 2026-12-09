@@ -1,0 +1,23 @@
+{
+  "prompt": "[Motion] Starting from this image. Fixed shot, camera does not move. Shot 1 (very brief, fast): in one instant change the boy's hoodie becomes a light-blue hospital patient gown and he lies in a hospital bed, brown hair unchanged, fists dropping to the blanket. A hospital vital signs monitor on a stand appears beside the bed; its screen shows the number 90 in bright digits that blink on and off, and a green heartbeat line pulsing steadily. The hamster stands on top of the vital monitor. Shot 2 (most of the clip): the boy has a cold: flushed red cheeks and nose, heavy half-closed tired eyes, no runny nose, dry face. He lies back weakly with a feverish look. The number 90 keeps blinking. Exactly ONE hamster, standing on top of the vital monitor the whole time, watching him with a pitying, sorrowful face, not moving away.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed), always facing the camera. [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/discord/ksc/00_resource/01_key_frame/base.png",
+    "last_frame": null,
+    "fps": 24,
+    "duration": 8,
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 900,
+    "resolution": "480p",
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null
+  },
+  "note": "new item (2026-10-31): derived from hospital_cry; doctor and phone removed, vital monitor added, hamster on shelf at bed headboard watching pityingly, boy shows a cold (flushed, sniffles, sneeze, cough) instead of crying. prompt_suffix verbatim from _common.json. (2026-10-31 regen per user: no runny nose, shelf removed, monitor shows 90 + heartbeat, single hamster on top of monitor.) (2026-10-31 regen per user's own prompt: sneeze/cough/tears/shelf lines dropped, monitor number blinks, hamster stands on monitor instead of hopping.)"
+}

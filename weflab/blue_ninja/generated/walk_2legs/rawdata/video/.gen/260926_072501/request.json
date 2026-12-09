@@ -1,0 +1,12 @@
+{
+  "prompt": "[Motion] The hamster begins facing the camera directly, then its body angle shifts to face diagonally toward the screen-right foreground — a gentle angle change, never a spin or full turn. The small round tail becomes visible on the far side, and it walks forward in that diagonal direction. Both eyes remain fully visible to the camera at all times — the face stays angled so both eyes are clearly seen, never turning fully sideways into profile. The hamster maintains an upright two-legged posture, stepping forward rhythmically with relaxed natural arm swings — arms bend gently at the elbows and swing smoothly in natural counter-rhythm with the legs, left arm forward when right leg steps, no stiff or robotic arm motion — plus subtle body sway, remaining fully inside the frame at all times, no part of the character ever clips or goes off-screen, with the walk cycle staying strictly in place without drifting forward or sideways, the character's center point locked at the exact same screen position throughout the entire clip.",
+  "prompt_suffix": "[Character] Chibi ninja hamster with two-tone fur: royal blue on head and upper body/back, warm ivory on belly, a small round tail matching the royal blue back fur color, bare chin, bold dark cartoon outline on every contour, plain solid black eye, no white sclera. Wearing a single black ninja outfit:  A rectangular silver metal plate is attached to the front on the forehead. A single small black katana sword is strapped diagonally across the back. [Constraints] Starting from this image. Static camera, same framing/proportions/colors. Flat green chroma-key background (#00FF00).",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24
+  },
+  "note": "walk_2legs motion from white_gentleman; keyframe auto-falls back to ninja shared base.png"
+}

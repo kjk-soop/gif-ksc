@@ -1,0 +1,13 @@
+{
+  "prompt": "[Motion] Starting from this image. The boy builds a stack of four pairs of sunglasses on his head, one pair at a time, in four quick beats. First he brings a silver-framed pair with bright orange lenses up to his face, sets it over his eyes, then slides it up to rest on his forehead. Second he brings a thick black-framed pair with bright glowing lenses up, sets it over his eyes, then slides it up so it stacks directly above the first pair. Third he brings a pair with alien-shaped purple frames up and settles it the right way up over his eyes, where its almost black opaque lenses hide his eyes completely. Fourth he brings the same alien shape in a black frame, flips it upside down as he lifts it, and hooks it below the third pair so it hangs off the lower edge of the third pair. He works fast and sure, and every pair stays hooked in its place on his face. Between beats his hands drop back down to his chest. His grin grows happier with each pair he adds. AT THE EXACT SAME TIME the hamster rides on his shoulder and watches the glasses stack up, its paws steady on his hoodie.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed), always facing the camera. [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24,
+    "keyframe": "output/discord/ksc/00_resource/01_key_frame/base.png"
+  },
+  "note": "2026-10-08: new item (user request) - instead of a keyframe image with all four glasses already on, the motion puts them on one pair per beat. Starts from the tree's shared base.png (no glasses at frame 1), so no new image was generated. Glasses spec from the user: 1st silver frame + bright orange lenses, 2nd thick black frame + bright glowing lenses, 3rd alien-shaped purple frame worn right side up over the eyes, 4th the same alien shape in black frame flipped upside down over the 3rd; 3rd and 4th lenses are almost black and opaque so the eyes stay hidden. prompt_suffix copied verbatim from ../_common.json (character_description + constraints). v2 (2026-10-08, user request): placement fixed as 1st + 2nd hooked on the forehead, 3rd worn the right way up over the eyes, 4th flipped upside down and hooked BELOW the 3rd pair instead of over it (v1 had it settling over the 3rd)."
+}

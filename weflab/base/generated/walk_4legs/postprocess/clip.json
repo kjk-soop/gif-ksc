@@ -1,0 +1,8 @@
+{
+  "source_script": "scripts/palette_swap/ps_10_clip.py",
+  "range": [
+    50,
+    95
+  ],
+  "range_note": "10_clip/.config.json declared [45, 95], but the frames on disk (and every downstream stage) are [50, 95] - the on-disk range is recorded here so a re-run reproduces what exists"
+}

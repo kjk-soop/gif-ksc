@@ -1,0 +1,12 @@
+{
+  "prompt": "[Motion] Starting from facing forward exactly as in the first frame, the hamster turns its body and head through a partial arc of exactly 85 degrees, ending up angled to look diagonally toward its own right-front (the hamster's own right side, over its right shoulder). This is a single quarter-turn-sized arc, stopping precisely at the 85-degree angle and going no further. Once at that angle, the hamster walks forward in that direction in a steady two-legged (bipedal) walk cycle, one leg stepping forward while the other steps back, arms swinging naturally and alternately opposite to the legs, with a slight side-to-side body sway on each step. The character stays upright on two legs, stays centered in the frame, and holds that same 85-degree right-front-facing angle for the rest of the clip once reached.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), wearing a big red cap backwards pressed down snugly on its head with no slack or looseness (bill pointing toward the back of the head, covering both ears), carrying a black drawstring shoe bag slung on its back [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "video_model": "bytedance/seedance-2.0-mini",
+  "duration": 4,
+  "resolution": "480p",
+  "aspect_ratio": "1:1",
+  "prompt_source": "user request 2026-09-24: ../_common.json's character_description updated to call out the cap being worn snugly/pressed down with no slack, prompt_suffix re-copied here to match",
+  "note": "full prompt = prompt + ' ' + prompt_suffix, prompt_suffix copied convention-compliant from ../_common.json's character_description/constraints; direction is character-relative (hamster's own right); turn amount is bounded numerically (85 degrees, quarter-turn) rather than via negated 'not a full spin' wording",
+  "fps": 24,
+  "start_offset_frames": 0
+}

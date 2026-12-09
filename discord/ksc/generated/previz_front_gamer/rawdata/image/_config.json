@@ -1,0 +1,19 @@
+{
+  "prompt": "Edit the reference image: keep everything exactly the same - character, face size, pose, hamster position, hoodie, headphones, headband, sunglasses, shoes, proportions, white background and framing. Only one change: redraw the jeans as perfectly smooth, flat solid blue denim with no wrinkles, no creases, no fold lines, no knee or thigh lines, no fading or whisker marks and no shading streaks - just clean outlines, a plain even blue fill with soft simple shading, and one simple center seam.",
+  "reference_image_note": "edit of _tries/base_010_full.png (jeans wrinkles removed); earlier prompts in _config_prev.json/_config_prev2.json",
+  "max_dimension": 512,
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dola-seedream-5-0-flash-260915",
+    "reference_image": "output/discord/ksc/00_resource/01_key_frame/previz_front_gamer/_tries/base_010_full.png",
+    "additional_reference_images": null,
+    "size": "720x1280",
+    "output_format": "png",
+    "response_format": null,
+    "watermark": false,
+    "background": null,
+    "optimize_prompt_options": null,
+    "layer_decomposition": null
+  },
+  "note": "previz reference, lowest quality"
+}

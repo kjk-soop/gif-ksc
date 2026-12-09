@@ -1,0 +1,6 @@
+{
+  "note": "brighten_factor: flat multiplicative RGB brightness lift (alpha untouched). 1.1 matches the lift this project's own archived pre-cutout brightness fix used (scripts/archive/ksc/tmp_ksc_brighten.py's MAX_LIFT) before this stage even existed - a reasonable anchor, not re-derived from scratch.",
+  "values": {
+    "brighten_factor": 1.1
+  }
+}

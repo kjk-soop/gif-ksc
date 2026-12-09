@@ -1,0 +1,13 @@
+{
+  "prompt": "[Motion] Starting from this image. A mild, slightly tired look settles on the boy's face. His small smile fades into a gentle flat line. His eyes stay open the whole time and soften into a gentle, slightly weary look. His eyelids move only a little and never close. His head tilts a touch to one side. He lets out one quiet breath. At the end his eyes are still open and awake, with a faint tired smile at one corner of his mouth. He stays seated and awake through the whole shot. The hamster on his shoulder keeps its place AT THE EXACT SAME TIME and relaxes its ears. Only the boy and the hamster are in the frame, on the flat green background. The calm, slightly tired look holds through the last frame.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed), always facing the camera. [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24,
+    "keyframe": "output/discord/ksc/00_resource/01_key_frame/base.png"
+  },
+  "note": "v5 prompt (2026-10-03, user request): plain slightly-tired expression, no desk/office, no thought bubble, eyes must stay awake. v1 'almost asleep'; v2 closed mid-clip; v3 open until f49 then closed; v4 closed only at f25/f37 then half open to the end - each time the model let the eyes shut at some point, so v5 keeps the end-state pin and adds 'his eyes stay open the whole time ... and never close'. Shared keyframe 00_resource/01_key_frame/base.png; prompt_suffix verbatim from _common.json."
+}

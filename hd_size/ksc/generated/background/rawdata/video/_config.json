@@ -1,0 +1,26 @@
+{
+  "constraints": "Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "character_description": "Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed), always facing the camera.",
+  "note": "calm ambient loop; common not applied per user",
+  "usage": "per-item _config.json: prompt = '[Motion] ' + motion text; prompt_suffix = '[Character] ' + character_description + ' [Constraints] ' + constraints. compose_prompt() in s02_video.py already concatenates prompt + ' ' + prompt_suffix to build the final text sent to the model - no code change needed. The [Label] prefixes visually separate each element in the final prompt.",
+  "prompt": "[Motion] Fixed shot, camera does not move, the whole scene stays almost still with only subtle, calm looping effects. The crescent moon glows and softly pulses; the stars twinkle gently at different moments; the wispy clouds drift and sway slowly; the shop windows, neon GAME sign, street lamps and the red light on the rooftop antenna flicker softly; the glow on the TV screen flickers slightly and the ON AIR sign blinks gently; soft shadows under the awnings, trees and street lamps sway lightly. Buildings, shop layout, TV and the empty news desk keep their exact shape and position. Pixel-art style stays unchanged. No people appear, no camera movement.",
+  "prompt_suffix": "",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/hd_size/ksc/generated/background/rawdata/image/base.png",
+    "last_frame": null,
+    "fps": 24,
+    "duration": 10,
+    "ratio": "16:9",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 600,
+    "resolution": "720p",
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null
+  }
+}

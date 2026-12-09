@@ -1,0 +1,12 @@
+{
+  "source_script": "scripts/palette_swap/ps_11_cutout.py",
+  "green_hue_r_margin": 12,
+  "green_hue_b_margin": 8,
+  "median_filter_passes": [
+    3,
+    3
+  ],
+  "input_dir": "frame",
+  "note": "input_dir filled from 11_cutout/.run/defaults.json (stage defaults)",
+  "alpha_matte_bleed_px": 3
+}

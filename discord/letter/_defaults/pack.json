@@ -1,0 +1,28 @@
+{
+  "values": {
+    "outputs": [
+      {
+        "format": "webp",
+        "size": 128,
+        "max_bytes": 8000000
+      },
+      {
+        "format": "apng",
+        "size": 240,
+        "max_bytes": 524288
+      },
+      {
+        "format": "webp",
+        "size": 320,
+        "max_bytes": 8000000,
+        "legacy_truecolor": true
+      },
+      {
+        "format": "webp",
+        "size": 320,
+        "max_bytes": 8000000
+      }
+    ]
+  },
+  "note": "Matches the universal default outputs spec established 2026-09-22 for discord/ksc, discord/ham, weflab/base."
+}

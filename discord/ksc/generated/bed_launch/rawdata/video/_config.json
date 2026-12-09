@@ -1,0 +1,21 @@
+{
+  "constraints": "Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "character_description": "Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed), always facing the camera.",
+  "note": "new item (2026-10-03, user request): the bed tilts up like a catapult and flings the sleeping boy up and out of the top of the frame; the emptied bed rocks back flat. User picked this variant over 'bed flies away alone' and 'boy rides the bed'. Own keyframe: 00_resource/01_key_frame/bed_launch/base.png (boy asleep on his side in a white bed, light-blue star pajamas, no hamster visible in this keyframe). prompt_suffix copied verbatim from _common.json. v2 (2026-10-03, user request): fling direction changed to the RIGHT - he sails sideways out through the right edge instead of up out of the top. v3 (2026-10-03, user request): the clip opens with a camera zoom-out to a wide shot of the whole bed, and the launch happens from that wide view (rightward fling kept). Because the shared suffix's 'Static camera, same proportions and framing' fights the requested zoom-out, this item's [Constraints] scopes that sentence to 'The camera pulls back in one smooth zoom-out to show the whole bed, then holds still.' - every other suffix word is identical to _common.json.",
+  "usage": "per-item _config.json: prompt = '[Motion] ' + motion text; prompt_suffix = '[Character] ' + character_description + ' [Constraints] ' + constraints. compose_prompt() in s02_video.py already concatenates prompt + ' ' + prompt_suffix to build the final text sent to the model - no code change needed. The [Label] prefixes visually separate each element in the final prompt.",
+  "prompt": "[Motion] Starting from this image. The boy sleeps peacefully on his side, cozy under the covers. The camera gently zooms out, pulling back into a wide shot that shows the whole bed and its complete frame, with generous green space around it. Suddenly the bed springs to life beneath him. In one quick motion the mattress tips up sharply, tilting to a steep diagonal like a catapult. The boy is flung off the slanted bedding and flies sideways to the right, arms and legs flung wide, eyes snapping wide open in surprise. He sails across the frame toward the right and exits through the right edge in a fast arc, with small comic motion lines trailing behind him. The emptied bed wobbles, rocks back, and settles flat again, the pillow and blanket flopping back into place. Soft dust puffs rise and drift away. His light-blue pajamas with yellow stars stay bright and vivid the entire time, and the pillow and bedding stay the same clean white. The whole gag is springy and fast, with snappy cartoon timing.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed), always facing the camera. [Constraints] Starting from this image. The camera pulls back in one smooth zoom-out to show the whole bed, then holds still. No color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "platform": "byteplus",
+    "duration": 4,
+    "resolution": "480p",
+    "fps": 24,
+    "keyframe": "output/discord/ksc/generated/bed_launch/rawdata/image/base.png",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300
+  }
+}

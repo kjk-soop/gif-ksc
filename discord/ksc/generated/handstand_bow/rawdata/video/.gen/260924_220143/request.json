@@ -1,0 +1,12 @@
+{
+  "prompt": "[Motion] Starting from this image, the boy drops to his knees and bows deeply forward in a dogeza-style apology, pressing his palms flat onto the ground and lowering his head down near his hands. Then, keeping both elbows and forearms planted firmly flat on the ground exactly where they landed, he kicks his legs straight up into the air one after another, inverting his body into a tripod handstand - hips lifted high overhead, legs straight and pressed together pointing straight up, head staying low between his forearms near the ground, in an exaggerated, over-the-top, comedic apology pose. His face keeps the same pained, sorry, apologetic expression throughout, even while upside down. AT THE EXACT SAME TIME the hamster on his shoulder mirrors the same sequence in miniature: it first presses its tiny front paws together and bows its head down, then plants its front paws flat on the boy's shoulder and kicks its hind legs straight up into the same tripod handstand pose beside the boy's head, its whole body inverted in sync with his, same sorry scrunched-eyed expression.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed). [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background, exact hex #1DC065, edge to edge, no border or vignette. No text, sparkles, or other decorations.",
+  "video_model": "bytedance/seedance-2.0-mini",
+  "duration": 4,
+  "resolution": "480p",
+  "aspect_ratio": "1:1",
+  "fps": 24,
+  "start_offset_frames": 0,
+  "note": "2026-09-24: prompt composed from motion + character_description + constraints (latter two sourced from ../_common.json), each tagged with [Label] prefix ([Motion]/[Character]/[Constraints]) per established convention (see robber/_config.json). Motion: kneeling dogeza bow that transitions into an elbows-on-ground tripod handstand, hamster mirrors in sync. Removed the 'always facing the camera, never turning' clause per user request (2026-09-24) - physically impossible to keep during an inverted handstand, was forcing bad renders.",
+  "keyframe": "output/discord/ksc/00_resource/01_key_frame/base.png"
+}

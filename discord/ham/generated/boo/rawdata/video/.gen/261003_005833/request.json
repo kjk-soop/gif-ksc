@@ -1,0 +1,15 @@
+{
+  "source_script": "manual, this session",
+  "prompt": "[Motion] A cute chibi hamster wearing a crossbody bag stands in place on the green background. Its tan fur and cream muzzle stay visible throughout. Its eyes narrow into a sly, playful grin. Its left hand curls into a tight fist in front of its chest, palm facing left, fingers wrapped into a tight ball. Its thumb is the exception: it pops far out of the fist, long and straight like a hitchhiker's thumb, sticking straight down below the curled fingers. The fist wags up and down. Its right paw cups beside its mouth like a small megaphone. The hamster says \"boooo~\" in a playful, teasing tone. Its head sways gently from side to side while it boos. The whole performance stays light, silly, and cartoonish - a playful jeer. Motion stays smooth and slow, easy to read frame by frame.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera) [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24,
+    "keyframe": "output/discord/ham/00_resource/01_key_frame/base.png"
+  },
+  "prompt_source": null,
+  "note": "take 14: per user feedback - head motion was too much ('rocks side to side in a bouncy, exaggerated wobble'); toned down to 'sways gently from side to side'. Hand/thumb wording unchanged from take13 (still the plain-fist ceiling, pending the user's decision on pivoting to a keyframe regen). 2026-10-03"
+}

@@ -1,0 +1,13 @@
+{
+  "prompt": "[Motion] Starting from this image. A mild, slightly tired look settles on the boy's face. His small smile fades into a gentle flat line. His eyes soften into a weary, gentle look and stay open and awake. His shoulders relax down with one quiet breath out. His head tilts a touch to one side and holds there. At the end a small tired smile lifts one corner of his mouth. He stays relaxed and only a little tired. The hamster on his shoulder relaxes its ears AT THE EXACT SAME TIME and stays in place. Only the boy and the hamster are in the frame, on the flat green background. The calm, slightly tired look holds until the end.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed), always facing the camera. [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24,
+    "keyframe": "output/discord/ksc/00_resource/01_key_frame/base.png"
+  },
+  "note": "v3 prompt (2026-10-03, user request): plain slightly-tired expression only, no desk/office, no thought bubble. v1 -> 'very tired, almost asleep' (FAIL); v2 -> eyes fully closed through the middle (the 'blinks once, slowly' line stretched into sleep, FAIL). v3 drops every closing-eye cue (no blink, no drooping lids) and states his eyes stay open through a weary soft look - fatigue reads through the faded smile, one quiet breath and a small head tilt. Shared keyframe 00_resource/01_key_frame/base.png; prompt_suffix verbatim from _common.json."
+}

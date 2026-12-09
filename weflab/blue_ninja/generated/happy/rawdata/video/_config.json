@@ -1,0 +1,21 @@
+{
+  "constraints": "Starting from this image. Static camera, same framing/proportions/colors. Flat green chroma-key background (#00FF00).",
+  "character_description": "Chibi ninja hamster with two-tone fur: royal blue on head and upper body/back, warm ivory on belly, a small round tail matching the royal blue back fur color, bare chin, bold dark cartoon outline on every contour, plain solid black eye, no white sclera. Wearing a single black ninja outfit:  A rectangular silver metal plate is attached to the front on the forehead. A single small black katana sword is strapped diagonally across the back.  ",
+  "note": "happy: joyful bouncing, clasped hands, cherry blossom petals swirling, cheerful atmosphere",
+  "usage": "per-item _config.json: prompt = '[Motion] ' + motion text; prompt_suffix = '[Character] ' + character_description + ' [Constraints] ' + constraints. compose_prompt() in s02_video.py concatenates prompt + ' ' + prompt_suffix to build the final text sent to the model.",
+  "prompt": "[Motion] The ninja hamster stands facing the camera, overjoyed and beaming with happiness. The body bounces lightly up and down on the spot, feet together, a cheerful little hop in place. Both hands are clasped together near the cheek in a cute delighted gesture, eyes curve into happy crescents, smiling with the eyes only, the mouth is not visible under the black ninja mask at all times. The small round royal blue tail bounces lightly behind. Pink cherry blossom petals dance and swirl all around the character — dozens of petals flutter in a gentle breeze, twirling and drifting across the frame from all directions. The petals never obscure the character's face or body, they flow around and past. The muffler scarf flutters softly in the same breeze. The katana on the back stays in place. The motion is bright, joyful, and full of warmth. The character remains fully inside the frame at all times, center point locked at the exact same screen position throughout the entire clip.",
+  "prompt_suffix": "[Character] Chibi ninja hamster with two-tone fur: royal blue on head and upper body/back, warm ivory on belly, a small round tail matching the royal blue back fur color, bare chin, bold dark cartoon outline on every contour, each eye is a single solid pure-black circle, the entire eye is only black. Wearing a single black ninja outfit:  A rectangular silver metal plate is attached to the front on the forehead. A single small black katana sword is strapped diagonally across the back. [Constraints] Starting from this image. Static camera, same framing/proportions/colors. Flat green chroma-key background (#00FF00).",
+  "api_parameter": {
+    "platform": "byteplus",
+    "duration": 4,
+    "resolution": "480p",
+    "fps": 24,
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "keyframe": "output/weflab/blue_ninja/generated/happy/rawdata/image/base.png"
+  }
+}

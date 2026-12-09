@@ -1,0 +1,21 @@
+{
+  "constraints": "Starting from this image. Static camera, same framing/proportions/colors. Character must stay 100% inside the frame — no body part, hat, or bag may ever cross the frame edges. Flat green chroma-key background.",
+  "character_description": "chibi hamster with soft light crimson red fur, cream muzzle and belly, plain solid black eyes no white sclera, no visible ears, wearing a crab-shaped hat on its head (a bright red rounded crab shell with two black bead eyes, two red claws and four red legs, worn like a fitted cap), carrying a white triangular rice-ball crossbody bag with a dark green seaweed strip on its side.",
+  "note": "new item for red_crab: cute-angry pout, pulls round onigiri from bag, throws it forward in an arc. keyframe omitted -> falls back to shared base.png.",
+  "usage": "per-item _config.json: prompt = '[Motion] ' + motion text; prompt_suffix = '[Character] ' + character_description + ' [Constraints] ' + constraints.",
+  "prompt": "[Motion] The hamster faces the camera directly, standing upright on two legs. The right hand reaches into the crossbody onigiri bag at the hip and pulls out a small, perfectly round white rice ball. The hamster holds the round rice ball in the right hand, arm slightly raised. The hamster's expression shifts to a cute pouty anger — both solid black eyes narrow slightly into half-circles, the cheeks puff out a little, and the mouth forms a small pout, but the overall look remains adorable and playful, never genuinely upset. With a quick overhand throwing motion, the right arm swings forward and releases the round rice ball — the rice ball flies in a gentle arc forward and upward, exiting the top of the frame. After the throw, the right arm stays extended for a brief moment in the follow-through pose, then relaxes back down to the side. The left arm hangs naturally at the side throughout. The crab-shaped hat stays securely on the head. The crossbody onigiri bag rests against the hip. The character stays 100% inside the frame at all times, centered at the same screen position throughout the clip, with the throwing motion contained fully within the frame bounds.",
+  "prompt_suffix": "[Character] chibi hamster with soft light crimson red fur, cream muzzle and belly, plain solid black eyes no white sclera, no visible ears, wearing a crab-shaped hat on its head (a bright red rounded crab shell with two black bead eyes, two red claws and four red legs, worn like a fitted cap), carrying a white triangular rice-ball crossbody bag with a dark green seaweed strip on its side. [Constraints] Starting from this image. Static camera, same framing/proportions/colors. Character must stay 100% inside the frame — no body part, hat, or bag may ever cross the frame edges. Flat green chroma-key background.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "duration": 4,
+    "resolution": "480p",
+    "fps": 24,
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "keyframe": "output/weflab/red_crab/generated/angry/rawdata/image/base.png"
+  }
+}

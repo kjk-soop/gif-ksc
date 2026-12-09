@@ -1,0 +1,8 @@
+{
+  "note": "min_alpha_island_ratio lowered from the 0.01 (1%) default (2026-09-21, user report of a sparkle decoration disappearing in 24_indexed-palette specifically, not 23_global-palette) - remove_small_alpha_islands() treats any opaque connected blob under min_size_ratio of the character's own body size as leftover cutout noise and deletes it. Measured across all 69 frames' 23_global-palette output: body ~72000-75000px, and every non-body connected component is EITHER exactly 1px (18 instances, genuine stray noise) OR >=20px (the sparkles' own dimmest twinkle-cycle low points, up to ~3000px at their brightest) - a clean gap, no ambiguous sizes in between. First tried 0.001 (72px floor): still wiped the sparkles' dim-twinkle frames (20-70px). 0.0001 (0.01%, ~7px floor at this body size) sits inside that gap - clears the real 1px noise, keeps every real sparkle instance including its dimmest moments.",
+  "min_alpha_island_ratio": 0.0001,
+  "_analysis": {
+    "palette_entries": 255,
+    "avg_colors_per_frame": 218.56896551724137
+  }
+}

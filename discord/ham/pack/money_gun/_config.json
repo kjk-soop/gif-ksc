@@ -1,0 +1,4 @@
+{
+  "playback_speed": 0.9,
+  "note": "user request 2026-10-03: playback speed 0.9 instead of the stage default 0.70 (~29% faster motion than the previous packs of this item). Only this key; the deliverable set still comes from 90_pack/_defaults.json."
+}

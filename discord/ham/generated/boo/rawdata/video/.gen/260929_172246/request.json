@@ -1,0 +1,15 @@
+{
+  "source_script": "manual, this session",
+  "prompt": "[Motion] Camera pulls back slightly at the start. A cute chibi hamster wearing a crossbody bag, with eyes wide open and an adorable expression, raises its left hand high in a clear thumbs-down gesture (four fingers tightly curled into a closed fist, only the thumb pointing strictly down), keeping all other fingers clenched into a fist without pointing any index finger. Simultaneously, the hamster cups its right hand beside its wide-open mouth, leans forward slightly, shaking its right hand up and down while shaking its head playfully from side to side, shouting a cheerful 'boooo~!'.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera) [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24,
+    "keyframe": "output/discord/ham/00_resource/01_key_frame/base.png"
+  },
+  "prompt_source": null,
+  "note": "rewritten: use 'thumbs-down' term instead of descriptive thumb-down phrasing. prompt_suffix from _common.json. 2026-10-15"
+}

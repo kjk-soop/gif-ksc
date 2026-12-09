@@ -1,0 +1,12 @@
+{
+  "prompt": "[Motion] The hamster stands upright on two legs, facing the camera directly. In front of it sits a small brown wooden treasure chest with gold trim and a curved lid. The hamster reaches down with both paws, grabs the lid of the chest, and flings it open with an excited motion. As the lid opens, a burst of shiny gold coins erupts from inside the chest — coins fly up into the air and scatter outward in all directions, sparkling and spinning as they fall around the hamster. The hamster's arms spread wide in a joyful pose, eyes bright and cheerful, body bouncing with excitement as the gold rains down. The coins tumble to the ground around the chest. The whole motion is energetic and triumphant — a pirate discovering treasure. The character's center point remains locked — no drifting. The hamster remains fully inside the frame at all times, no part of the character ever clips. The chest and coins stay within the frame as well.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), same black eyepatch, same red pirate tricorn hat. The mouth is closed in an excited happy smile — lips together, no open mouth, no teeth visible. [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24
+  },
+  "note": "2026-09-27: new item — pirate hamster opening treasure chest, gold coins bursting out"
+}

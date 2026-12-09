@@ -1,0 +1,15 @@
+{
+  "source_script": "manual, this session",
+  "prompt": "[Motion] A cute chibi hamster wearing a crossbody bag stands in place on the green background. Its tan fur and cream muzzle stay visible throughout. Its eyes narrow into a sly, playful grin. Its left hand makes a thumbs-down gesture in front of its chest, wagging up and down. Its right paw cups beside its mouth like a small megaphone. Its lips purse forward into a small round pucker. The hamster goes \"boooo~\" in a playful, teasing tone, its lips puckering in and out with each syllable. Its head rocks side to side in a bouncy, exaggerated wobble while it boos. Its feet stay planted on the ground the whole time. The whole performance stays light, silly, and cartoonish - a playful jeer. Motion stays smooth and slow, easy to read frame by frame.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera) [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24,
+    "keyframe": "output/discord/ham/00_resource/01_key_frame/base.png"
+  },
+  "prompt_source": null,
+  "note": "take 7: per user feedback - mouth reverted to take5's working 'small round pucker' (user confirmed it's fine, take6's 'O/whistle' rewrite had rendered as a stray drip mark); added 'eyes narrow into a sly, playful grin'; thumb gesture simplified from detailed fist anatomy to the plain gesture name 'thumbs-down gesture in front of its chest, wagging up and down' per user request to use the actual gesture term instead of anatomical description (take6's 'hangs down at its side' had pushed the arm off-frame entirely). 2026-10-02"
+}

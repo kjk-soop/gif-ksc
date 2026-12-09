@@ -1,0 +1,13 @@
+{
+  "prompt": "[Motion] The hamster stands still in its starting pose. It slowly lifts one paw up to its chin and looks up toward the top of the frame with a dreamy daydreaming expression. Its eyes go soft and half closed and its mouth curls into a small happy smile. At the same time a big white thought bubble forms above its head and rises into place along the very top of the frame. The bubble is a soft white cloud shape with a light grey outline. The big thought bubble is cropped hard by the top edge of the frame: only its lowest third stays inside the frame, and the upper two thirds of the bubble extend above the top edge and are cut off. Two small round bubbles of growing size trail down from the cloud toward the top of the hamster's head. Inside the visible lower part of the thought bubble glows one bright yellow star. The star pulses with a slow warm glow while the hamster keeps dreaming. The thought bubble bobs gently up and down above the head. The hamster holds the dreaming pose to the end of the clip, chin resting on its paw, eyes softly closed, small happy smile. The big thought bubble stays cropped by the top edge of the frame for the whole clip.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), wearing a crossbody bag [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24,
+    "keyframe": "output/discord/ham/00_resource/01_key_frame/base.png"
+  },
+  "note": "take 1 (original authoring): hamster daydreaming with a big thought bubble rising from its head, bubble cropped by the top edge of the frame (user: at least 2/3 of the bubble must be cut off above the top edge). Rendered the full bubble inside the frame - rejected. prompt_suffix verbatim from 00_resource/02_video/_common.json."
+}

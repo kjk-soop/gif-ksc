@@ -1,0 +1,13 @@
+{
+  "prompt": "[Motion] The hamster sits in its starting pose and slowly lifts one paw to its chin, gazing upward with a dreamy daydreaming expression, eyes soft, small happy smile. A huge white thought bubble rises from its head and locks into place along the very top of the frame. The bubble is enormous and extends far above the frame: the top edge of the frame cuts straight across the white cloud, so only the bottom third of the bubble is inside the frame and the other two thirds are outside the frame and cropped away. The bubble's soft grey outline is visible only along its lower and side edges, and the cloud runs off the top edge of the frame with no outline above it. The lower edge of the bubble sits at the top quarter of the frame, well above the hamster's head. Two small round bubbles of growing size trail from the cloud down toward the top of the hamster's head. One bright yellow star glows inside the visible bottom part of the thought bubble. The star pulses with a warm glow. The thought bubble bobs gently up and down. The hamster holds the dreaming pose, chin on its paw, eyes closed, small happy smile, until the end of the clip. The huge thought bubble stays cropped by the top edge of the frame for the whole clip.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), wearing a crossbody bag [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24,
+    "keyframe": "output/discord/ham/00_resource/01_key_frame/base.png"
+  },
+  "note": "take 2: take 1 (see _tries/video_001.json) rendered the full thought bubble inside the frame - user requires at least 2/3 of the bubble cropped above the top edge. Rewritten to force the crop: bubble is huge, its top runs off the frame, outline only on lower/side edges, bottom edge at the top quarter of the frame. prompt_suffix verbatim from 00_resource/02_video/_common.json."
+}

@@ -1,0 +1,13 @@
+{
+  "prompt": "[Motion] The boy keeps typing at the laptop on his desk, in the exact pose of the first frame, and stays seated in place. Three small white circles rise one after another above his right shoulder, growing slightly as they float up, like the steps of a thought bubble tail. A small white cloud bubble then puffs into shape above his head, in the empty green area at the top of the frame. The bubble is a neat rounded cloud with a soft gray outline and a flat white inside. Its inside stays plain and blank the whole time. The bubble stays small, about one sixth of the frame width, with green background all around it. The whole bubble stays inside the frame at all times. The bubble drifts gently up and down in place. His fingers keep moving on the keys the whole time. His eyes stay half open and awake, the same as the first frame, looking at the screen. The hamster stays on his shoulder facing the camera and turns its head slightly toward the bubble near the end.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed), always facing the camera. [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24,
+    "keyframe": "output/discord/ksc/00_resource/01_key_frame/work_think/base.png"
+  },
+  "note": "new item 2026-10-03 (user): a small white thought bubble appears, empty inside - nothing drawn in it. v1 ran from the shared base.png (chest-up, fists at chest) before the user's own keyframe existed. v2 (2026-10-03, user: 'base image replaced, regenerate'): keyframe is now the user's 00_resource/01_key_frame/work_think/base.png (640x640, sha 16c0e5e5...) - the boy sits at a desk typing on a laptop, head slightly left of center, eyes half open, and there is a real green gap above his head, so the bubble now forms above his head instead of beside it; prompt rewritten to keep him typing and pin 'eyes stay half open and awake, looking at the screen' (the new keyframe already has half-closed eyes, which this tree's renders tend to drift toward fully closed). prompt_suffix copied verbatim from _common.json character_description + constraints."
+}

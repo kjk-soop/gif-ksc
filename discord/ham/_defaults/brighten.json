@@ -1,0 +1,6 @@
+{
+  "note": "brighten_factor: flat multiplicative RGB brightness lift (alpha untouched). Copied from output/discord/ksc/12_brighten/.run/defaults.json.",
+  "values": {
+    "brighten_factor": 1.1
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "frame_count": 40,
+  "note": "ksc tree convention: 40-frame output (select_even picks from the 48-frame 19-66 clip), matching the other ksc items."
+}

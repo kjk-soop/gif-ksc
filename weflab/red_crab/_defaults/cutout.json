@@ -1,0 +1,14 @@
+{
+  "stage": "11_cutout",
+  "values": {
+    "green_hue_r_margin": 12,
+    "green_hue_b_margin": 8,
+    "median_filter_passes": [
+      3,
+      3
+    ],
+    "input_dir": "frame"
+  },
+  "source": "palette_swap stage configs (same algorithms - the ksc fork read these values)",
+  "note": "stage-wide defaults; a per-item config overrides any of these, and missing per-item fields were filled from here"
+}

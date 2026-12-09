@@ -1,0 +1,21 @@
+{
+  "constraints": "Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "character_description": "Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed), always facing the camera.",
+  "note": "v2 prompt (2026-10-03, user request): FORWARD head-first dive landing flat on his belly - v1 ended lying on his back (backward fall), user wants a dive into the bed instead. Uses its own keyframe 00_resource/01_key_frame/bed_jump/base.png (explicit path; the tree also has a shared base.png). prompt_suffix copied verbatim from _common.json. v3 (2026-10-03, user request): hamster now hops off and disappears out of frame right before the dive, instead of riding along through the dive/landing. v4 (2026-10-03, user request): item renamed jump_to_bed -> bed_jump (all tree dirs, keyframe path, packed filenames).",
+  "usage": "per-item _config.json: prompt = '[Motion] ' + motion text; prompt_suffix = '[Character] ' + character_description + ' [Constraints] ' + constraints. compose_prompt() in s02_video.py already concatenates prompt + ' ' + prompt_suffix to build the final text sent to the model - no code change needed. The [Label] prefixes visually separate each element in the final prompt.",
+  "prompt": "[Motion] Starting from this image. Just before he moves, the hamster quickly hops off his shoulder and disappears out of frame, so it is already gone. The boy's face lights up with a determined excited grin, he bends his knees and launches himself forward into a head-first dive, his body stretching out long and horizontal in the air, both arms reaching forward like a swimmer and both legs stretched out straight behind him. He dives down toward the bottom of the frame. At that same moment a cozy bed rises into view from the bottom edge of the frame: a soft white pillow and a light blue blanket with a folded white edge, drawn in the same bright cartoon style and the same vivid saturated colors as the character. He flies head-first onto the pillow and lands flat on his belly with a soft flop, his arms spread wide, the blanket puffing up softly around him. After the landing the boy lifts his head and turns his cheek onto the pillow with a sleepy content smile, his eyes half closing, cozy and happy on the bed. The bed stays in place at the bottom of the frame once it has arrived.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed), always facing the camera. [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "platform": "byteplus",
+    "duration": 4,
+    "resolution": "480p",
+    "fps": 24,
+    "keyframe": "output/discord/ksc/generated/bed_jump/rawdata/image/base.png",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300
+  }
+}

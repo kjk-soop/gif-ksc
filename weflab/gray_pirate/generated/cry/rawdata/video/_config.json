@@ -1,0 +1,21 @@
+{
+  "constraints": "Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "character_description": "Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera)",
+  "note": "2026-09-26: new item — crying with tears, lifting eyepatch to wipe tears from both eyes",
+  "usage": "per-item _config.json: prompt = '[Motion] ' + motion text; prompt_suffix = '[Character] ' + character_description + ' [Constraints] ' + constraints. compose_prompt() in s02_video.py concatenates prompt + ' ' + prompt_suffix to build the final text sent to the model.",
+  "prompt": "[Motion] The hamster stands upright on two legs, facing the camera directly, crying a sad but adorable cry. Big round teardrops keep welling up and falling from both eyes continuously throughout the entire clip — the crying never stops. The hamster lifts both small paws up to its face, one paw gently flips the black eyepatch up to reveal the teary eye underneath, and both paws wipe both eyes with a soft dabbing motion. Then the eyepatch is gently flipped back down to cover the eye, and only after the eyepatch is closed, both paws slowly lower back down to the sides. Despite the wipe, fresh tears are already welling up and falling again — the crying does not stop even for a moment. The cycle repeats: paws come up, eyepatch lifts, wipe both eyes, eyepatch closes back down, paws lower, tears keep flowing the whole time. The mouth forms a quivering pout — trembling closed lips, corners pulled down, no open mouth, no teeth visible. The shoulders hunch slightly, and the whole body gives tiny sniffle-bounces. The teardrops fall as clean droplets without staining the fur or body. The character's center point remains locked — no drifting. The hamster remains fully inside the frame at all times, no part of the character ever clips or goes off-screen.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape — BOTH eyes are plain solid black dots with NO white sclera at all, including the eye hidden under the eyepatch. The black eyepatch can be lifted and flipped up to reveal the eye underneath — the eyepatch is flexible fabric, not a rigid piece, and the revealed eye underneath is a plain solid black dot exactly like the visible eye. Both eyes are teary with big round teardrops welling up at the corners, falling as clean droplets — no wet streaks, no stains, no tear marks on the fur, cheeks, or body. The fur stays completely clean and dry. The mouth forms a quivering pout — trembling closed lips, no open mouth, no teeth visible. [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "platform": "byteplus",
+    "duration": 4,
+    "resolution": "480p",
+    "fps": 24,
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "keyframe": "output/weflab/gray_pirate/generated/cry/rawdata/image/base.png"
+  }
+}

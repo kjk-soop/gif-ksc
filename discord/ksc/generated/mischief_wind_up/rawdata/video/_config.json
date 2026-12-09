@@ -1,0 +1,23 @@
+{
+  "constraints": "Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "character_description": "Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed), always facing the camera.",
+  "note": "prompt is the one recorded in meta.json next to the clip; fps 8 is derived from 30 frames over the 4 s clip and matches config/generation_defaults.json; model/duration are the repo defaults - not a record; keyframe re-created byte-identically from frame/00.png (same sha256) after the move left a corrupt entry in 00_key_frame/mischief_wind_up/",
+  "usage": "per-item _config.json: prompt = '[Motion] ' + motion text; prompt_suffix = '[Character] ' + character_description + ' [Constraints] ' + constraints. compose_prompt() in s02_video.py already concatenates prompt + ' ' + prompt_suffix to build the final text sent to the model - no code change needed. The [Label] prefixes visually separate each element in the final prompt.",
+  "source_script": "scripts/palette_swap/ps_01_video.py",
+  "prompt": "The character starts in this pose: a teasing smirk expression with one eye closed in a wink and one eyebrow raised, the left fist still closed and held in place, the right fist (the one on the same side of the frame as the hamster) now shows only the middle finger raised straight up with the thumb, index, ring, and pinky fingers all curled down together into the palm - a single finger standing in the exact center of the fist, two folded fingers on each side of it. The hamster on the shoulder has its eyes closed and is laughing with a big happy open-mouth smile. The character ends in this pose: a mischievous, playful expression with a sly half-smile and one eyebrow raised, both hands raised in tight fists in front of the chest in a 'fighting!' cheering pose, palms facing each other, elbows tucked in close to the body, arms held vertical, the two fists side by side but not touching During the transition, the left fist makes a continuous winding motion at the wrist like winding a key, and the right hand gradually curls its middle finger back down into a plain closed fist matching the ending hand shape. Solid flat chroma-key background (#FF00FF) the entire time, filling the frame edge to edge - no photo frame, border, vignette, white margin, or card mount around the image; the chroma-key background must touch all four edges with nothing else outside it. Same character design and art style throughout. The character's exact fur, skin, and outfit colors must stay identical to the first frame for the whole clip - no color shifting, fading, darkening, or hue change. The character's body shape, proportions, and size must also stay exactly as in the first frame throughout - no stretching, squashing, warping, or other distortion of its form. No sparkles, twinkle icons, motion lines, or any other new decorative graphic - only the character and its motion.",
+  "prompt_suffix": null,
+  "api_parameter": {
+    "platform": "byteplus",
+    "duration": 4,
+    "resolution": "480p",
+    "fps": 24,
+    "keyframe": "output/discord/ksc/generated/mischief_wind_up/rawdata/image/base.png",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300
+  },
+  "prompt_source": "output/discord/mischief_wind_up/01_video/mischief_wind_up/meta.json"
+}

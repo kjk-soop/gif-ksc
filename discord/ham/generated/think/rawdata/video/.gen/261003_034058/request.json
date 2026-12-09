@@ -1,0 +1,13 @@
+{
+  "prompt": "[Motion] The camera stays locked on the same straight-on angle and the same framing as the first frame for the entire clip. The hamster sits in its starting pose and slowly lifts one paw to its chin, gazing upward with a dreamy daydreaming expression, eyes softly closed, small happy smile. Its eyes are simple solid black pupils with no white sclera whenever they show. A huge white thought bubble rises from its head into the top of the frame. The bubble is far larger than the frame, and the frame crops it: the only part inside the frame is a low band of the white cloud across the very top of the frame, about a quarter of the frame high. The other two thirds of the cloud are above the top edge of the frame and out of view. The cloud's soft grey outline runs along its lower edge only, and the cloud disappears past the top edge of the frame. Two small round bubbles of growing size trail from the cloud down to the top of the hamster's head. One bright yellow star glows inside the visible lower band of the cloud and pulses with a warm glow. The cloud bobs gently. The hamster holds the dreaming pose, chin on its paw, eyes softly closed, happy, until the end of the clip. The huge cloud stays cropped by the top edge of the frame for the whole clip.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), wearing a crossbody bag [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24,
+    "keyframe": "output/discord/ham/00_resource/01_key_frame/base.png"
+  },
+  "note": "take 3: take 2 (_tries/video_002.json) still rendered ~90-100% of the bubble inside the frame. Rewritten with a geometric crop cue (bubble far larger than the frame; only a quarter-frame-high band of the cloud visible at the top; two thirds above the top edge) plus two user-requested constraints: camera angle locked to the first frame, and eyes = solid black pupils with no white sclera."
+}

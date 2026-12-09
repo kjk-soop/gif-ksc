@@ -1,0 +1,21 @@
+{
+  "constraints": "Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "character_description": "Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed), always facing the camera.",
+  "note": "new item (2026-10-03): boy changes into pajamas, pauses, synced yawn with hamster, then synced good-night wave with hamster. prompt_suffix built directly from _common.json's character_description+constraints per ls_video-generation skill - never copied null from a sibling. Item renamed goodnight -> bed_goodnight (2026-10-03, user request).",
+  "usage": "per-item _config.json: prompt = '[Motion] ' + motion text; prompt_suffix = '[Character] ' + character_description + ' [Constraints] ' + constraints. compose_prompt() in s02_video.py already concatenates prompt + ' ' + prompt_suffix to build the final text sent to the model - no code change needed. The [Label] prefixes visually separate each element in the final prompt.",
+  "prompt": "[Motion] Starting from this image. First, in one smooth quick change, the boy's white hoodie and inner shirt transform into a cozy pajama set in bright light-blue with a cheerful yellow star pattern - the pajamas stay just as light and vivid as the hoodie was, never dark, dull, or muted. The hamster's design, fur, and blue pouch stay completely unchanged. Next the boy lowers both fists down to relaxed open hands at his sides and pauses calmly for a moment. Then he and the hamster yawn together at the exact same moment: both open their mouths in a natural yawn, eyes squeeze shut briefly, heads tilt back a little, one of the boy's hands comes up and lightly covers his mouth. Afterward their eyes open again and the boy gives a small sleepy smile. Then he raises one open hand near his shoulder and waves it gently side to side two times, a warm late-night goodbye wave, his mouth shaping a soft good-night smile - a relaxed, happy, drowsy expression. The hamster waves one tiny paw in the exact same rhythm at the exact same time. They end holding the wave with eyes half-closed, content and sleepy.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), NO TAIL, blue crossbody pouch worn in front (never removed or changed), always facing the camera. [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "platform": "byteplus",
+    "duration": 4,
+    "resolution": "480p",
+    "fps": 24,
+    "keyframe": "output/discord/ksc/generated/bed_goodnight/rawdata/image/base.png",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "source_script": "manual, this session",
+  "prompt": "The hamster, wearing a blue cloth bundle tied around its back like a backpack, throws a full-blown childish tantrum — it drops to its knees, bends forward into an OTL pose with its forehead pressed flat against the ground, then pounds the ground hard with both clenched front paws over and over like a little kid throwing a fit, fists thumping the floor with rhythmic stomping force, the whole body jolting and bouncing with each blow. Its mouth is stretched wide open in a loud, dramatic wail, eyebrows scrunched into a furious pouty V-shape, eyes squeezed tightly shut in theatrical kid-crying — the expression of a child who didn't get what they wanted, not quiet despair but a noisy, stomping meltdown. Two thick, wide streams of tears gush and pour continuously from both eyes like waterfalls, splashing down both sides of its face in large dramatic streaks that grow bigger and splashier throughout the motion. The ears droop flat and lifeless against its head, the blue bow hangs limp and sagging, the blue bundle on its back shifts and bounces with each tantrum pound. The motion builds from standing neutral into the full OTL tantrum collapse with repeated ground-pounding and waterfall tears, holds at peak meltdown for a beat, then slowly rises back up to the exact starting clap pose and framing, for a seamless looping animation. Solid flat chroma-key background (#15BE15) the entire time, filling the frame edge to edge — no photo frame, border, vignette, white margin, or card mount around the image; the chroma-key background must touch all four edges with nothing else outside it. Same character design and art style throughout. Solid black eyes only, no white sclera, no eyelashes — eyes may be squeezed shut and wet with tears but never gain a visible white or colored iris. The character's exact fur, skin, and outfit colors must stay identical to the first frame for the whole clip — no color shifting, fading, darkening, or hue change. The character's body shape, proportions, and size must also stay exactly as in the first frame throughout — no stretching, squashing, warping, or other distortion of its form.",
+  "prompt_suffix": null,
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24,
+    "keyframe": "output/discord/ham/00_resource/01_key_frame/clap.png"
+  },
+  "prompt_source": null,
+  "note": "take 5: changed to childish tantrum expression (땡강) — mouth wide open wailing, pouty V eyebrows, theatrical kid-crying not quiet despair. Tears upgraded to thick waterfall streams gushing down both sides of face. Ground-pounding framed as tantrum stomping. Green chroma #15BE15.",
+  "prompt_used": null
+}

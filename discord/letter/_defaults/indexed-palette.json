@@ -1,0 +1,11 @@
+{
+  "values": {
+    "target_colors": 25,
+    "sqrt_weighted": false,
+    "tie_margin": 2.0,
+    "min_neighbor_agree": 2,
+    "mode_filter_size": 3,
+    "mode_filter_passes": 1
+  },
+  "note": "2026-09-22 user request: target_colors 255->25 + ModeFilter(3) post-quantization cleanup, for the ic (indexed) output only - tc (23_global-palette's truecolor pool) is unaffected. passes 3->1 per follow-up request."
+}

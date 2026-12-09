@@ -1,0 +1,23 @@
+{
+  "prompt": "[Motion] Pull-back from close-up to full body. The clip opens with the character spinning one full turn right away. While its back faces the camera, its art style swaps, and the character comes around in the new style. Every full turn repeats this: back to the camera, style swap, face again. Five turns in total, the styles in order: cute, cartoon, Japanese manga, flat vector, chibi. Between turns the character holds a different pose each time: waving, hands on knees, pointing up, crouching, jumping into a cheer. The eyes stay closed until the last turn and open wide in the final pose.",
+  "prompt_suffix": "[Character] A boy with brown hair, brown eyes, a white hoodie, a blue backpack, blue jeans and blue shoes, with a small brown hamster on his shoulder; the hamster wears a bundle-shaped (bojagi) crossbody bag. [Constraints] Pure white background (#FFFFFF) from the first frame to the last, no gray tint, no swirl rings, no sparkles, no floor. Full body composition with both arms and both legs visible. The hair stays brown and the hamster stays on the shoulder in every style.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/hd_size/ksc/00_resource/01_key_frame/base.png",
+    "last_frame": null,
+    "fps": 24,
+    "duration": 10,
+    "ratio": "16:9",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "resolution": "720p",
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null
+  },
+  "note": "2026-10-29: style-morph zoom rewritten for ksc boy+hamster; white-bg keyframe; params from pdgs op_stylemorph_zoom (10s/720p/16:9) | v2: constraints tightened after take 1 (gray bg, effects, black hair, hamster on head)."
+}

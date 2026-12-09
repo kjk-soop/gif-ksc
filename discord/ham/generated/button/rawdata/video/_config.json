@@ -1,0 +1,21 @@
+{
+  "constraints": "Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "character_description": "Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), wearing a crossbody bag",
+  "note": "manual, this session: pull-out-and-press big red button remote motion. prompt_suffix copied verbatim from _common.json per ls_video-generation skill (sibling items in this tree left prompt_suffix null and embedded equivalent text in prompt instead, using #15BE15 chroma - that is the known broken convention the skill warns about, not followed here). keyframe explicit to tree's shared base.png.",
+  "usage": "per-item _config.json: prompt = '[Motion] ' + motion text; prompt_suffix = '[Character] ' + character_description + ' [Constraints] ' + constraints. compose_prompt() in s02_video.py concatenates prompt + ' ' + prompt_suffix to build the final text sent to the model.",
+  "prompt": "[Motion] The hamster reaches one paw behind its back. It pulls out a large red push-button remote control. The remote is a chunky handheld box with one big round red dome button on top. The hamster holds the remote up in front of its chest with both paws. It pauses for a beat, showing the remote to the viewer. Then the hamster presses the big red button down firmly with one paw. The red dome visibly depresses under the press. The hamster's eyes widen and its mouth opens in surprise right as the button clicks down. The hamster returns to its exact starting pose and framing at the end. The motion loops seamlessly back to the start pose. No other objects appear in the scene. Same character colors, proportions, and art style throughout. No sparkles or extra decorations.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera), wearing a crossbody bag [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "platform": "byteplus",
+    "duration": 4,
+    "resolution": "480p",
+    "fps": 24,
+    "keyframe": "output/discord/ham/generated/button/rawdata/image/base.png",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300
+  }
+}

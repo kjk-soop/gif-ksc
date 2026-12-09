@@ -1,0 +1,15 @@
+{
+  "source_script": "manual, this session",
+  "prompt": "[Motion] A cute chibi hamster wearing a crossbody bag stands in place on the green background. Its tan fur and cream muzzle stay visible throughout. Its eyes narrow into a sly, playful grin. Its left hand forms a fist held upright in front of its chest, palm facing left, with its thumb sticking straight down from the side of the fist. The fist wags up and down. Its right paw cups beside its mouth like a small megaphone. The hamster says \"boooo~\" in a playful, teasing tone. Its head rocks side to side in a bouncy, exaggerated wobble while it boos. The whole performance stays light, silly, and cartoonish - a playful jeer. Motion stays smooth and slow, easy to read frame by frame.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera) [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24,
+    "keyframe": "output/discord/ham/00_resource/01_key_frame/base.png"
+  },
+  "prompt_source": null,
+  "note": "take 11: per user feedback - take10's 'knuckles facing forward' rendered as a front-on round blob with the thumb poking out diagonally, still ambiguous. User asked for the palm to face left instead, giving a side profile where the thumb clearly protrudes from the side of the fist rather than from an indistinct round shape. 2026-10-03"
+}

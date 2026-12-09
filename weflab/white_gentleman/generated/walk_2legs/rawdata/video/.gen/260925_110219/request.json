@@ -1,0 +1,12 @@
+{
+  "prompt": "[Motion] Starting from facing forward exactly as in the first frame, the hamster turns its body and head through a partial arc of exactly 85 degrees, ending up angled to look diagonally toward its own left-front (the hamster's own left side, over its left shoulder). This is a single quarter-turn-sized arc, stopping precisely at the 85-degree angle and going no further. Once at that angle, the hamster walks forward in that direction in a steady two-legged (bipedal) walk cycle, one leg stepping forward while the other steps back, arms swinging naturally and alternately opposite to the legs, with a slight side-to-side body sway on each step. The character stays upright on two legs, stays centered in the frame, and holds that same 85-degree left-front-facing angle for the rest of the clip once reached.",
+  "prompt_suffix": "[Character] Chibi hamster with two-tone fur: pale green on head and upper body/back, warm ivory on cheeks and belly with visible boundary between zones, and a small round tail matching the pale green back fur color. Pink cheek circles, pink nose, round black dot eyes with white catchlights, bold dark cartoon outline on every contour. Wearing a small black silk top hat centered on head, a silver-rimmed round monocle on the right eye with a fine silver chain dangling loosely downward (not a band or strap), a short black shoulder cape fastened at the front with a small silver circular clasp (replaces the original blue pouch), and holding a slim black wooden walking cane with a polished silver round knob handle in one hand. Upright, dignified gentleman's posture. [Constraints] Starting from this image. Static camera, same framing/proportions/colors. Flat green chroma-key background (#00FF00).",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24
+  },
+  "note": "motion prompt from lightblue_student/walk_2legs; keyframe auto-falls back to white_gentleman shared base.png"
+}

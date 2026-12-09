@@ -1,0 +1,12 @@
+{
+  "prompt": "[Motion] The hamster stands upright on two legs, facing the camera directly. Both small paws are brought together close to the mouth — elbows tucked in, paws gently clasped near the chin and lips as if in a cute, excited gesture. The body sways side to side in a relaxed, happy rocking motion, the head tilts slightly with the sway, and the hands stay gathered near the mouth the whole time. The motion is cheerful and light, like a delighted wiggle. It does not walk, turn, or step — it stays planted in one spot. The character's center point remains locked at the exact same screen position throughout the entire clip — no drifting forward, backward, or sideways, no stepping, no turning. The hamster remains fully inside the frame at all times, no part of the character ever clips or goes off-screen, with the sway cycle staying strictly in place.",
+  "prompt_suffix": "[Character] Hamster keeps its exact design: same fur and body, same eye shape (plain solid black eye, no white sclera). The mouth is closed in a gentle smile — lips together, no open mouth, no teeth visible, a soft calm expression throughout the sway. [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion. Colors stay exactly as bright and saturated as the first frame. Flat vivid green chroma-key background(#00FF00)",
+  "api_parameter": {
+    "video_model": "bytedance/seedance-2.0-mini",
+    "duration": 4,
+    "resolution": "480p",
+    "aspect_ratio": "1:1",
+    "fps": 24
+  },
+  "note": "2026-09-26: new item — standing sway/wiggle with smile, facing camera, no walking"
+}

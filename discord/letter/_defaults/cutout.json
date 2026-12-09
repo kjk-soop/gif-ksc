@@ -1,0 +1,6 @@
+{
+  "values": {
+    "passthrough": true
+  },
+  "note": "This tree's items (comic/text illustrations) have no chroma-key background - confirmed via pixel inspection of the old 20_Fin deliverables (alpha extrema (255,255), fully opaque everywhere). passthrough skips all chroma-key/matte logic, RGB -> RGBA alpha=255."
+}

@@ -1,0 +1,13 @@
+{
+  "prompt": "The hamster stands upright on two legs the whole time and walks in place in a steady two-legged (bipedal) walk cycle, keeping the exact same diagonal three-quarter camera angle as the first frame throughout the whole clip — do not rotate toward the camera or toward a flat side view, stay at this same fixed diagonal angle. One leg steps forward while the other steps back along this diagonal line, arms swinging naturally and alternately opposite to the legs, a slight side-to-side body sway with each step. The character stays upright on two legs the entire time, NOT on all fours, NOT crouching down. The character stays centered in the frame at the same angle the whole time, like a looping walk cycle, not travelling across the screen.",
+  "prompt_suffix": "Solid flat green-screen background exactly RGB(0,255,0) — the pure, vivid, saturated bright green used in film/TV chroma-key screens. NOT teal, NOT mint, NOT cyan-tinted, NOT a desaturated or muted green — a single flat pure green filling the frame edge to edge, no gradient, no border, no vignette, no other elements. This color must not appear anywhere on the character. Same character design and art style throughout. The character's exact fur, skin, and outfit colors must stay identical to the first frame for the whole clip - no color shifting, fading, darkening, or hue change. Flat unshaded cel-shading throughout, no gradients/highlights/shadows appearing during motion. The character's body shape and proportions must stay exactly as in the first frame - no stretching, squashing, warping. The character stays centered in the frame the whole time, not walking off-screen. No sparkles, twinkle icons, motion lines, or any other new decorative graphic - only the character and its motion.",
+  "video_model": "bytedance/seedance-2.0-mini",
+  "duration": 4,
+  "resolution": "480p",
+  "aspect_ratio": "1:1",
+  "prompt_source": "user request 2026-09-24: prior attempts asked the model to rotate mid-clip from a frontal keyframe, which stayed too subtle; switched to animating from a keyframe already posed at the diagonal angle and holding that angle fixed",
+  "note": "full prompt = prompt + ' ' + prompt_suffix; iteration 4: animates from the dedicated diagonal-angle keyframe (walk_2legs.png) instead of rotating a frontal keyframe mid-clip",
+  "fps": 24,
+  "start_offset_frames": 0,
+  "keyframe": "output/weflab/gray_pirate/00_resource/01_key_frame/walk_2legs.png"
+}
