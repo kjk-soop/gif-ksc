@@ -1,4 +1,31 @@
 {
+  "outputs": [
+    {
+      "format": "webp",
+      "size": 128,
+      "max_bytes": 8000000
+    },
+    {
+      "format": "apng",
+      "size": 240,
+      "max_bytes": 524288
+    },
+    {
+      "format": "webp",
+      "size": 320,
+      "max_bytes": 8000000,
+      "legacy_truecolor": true
+    },
+    {
+      "format": "webp",
+      "size": 320,
+      "max_bytes": 8000000
+    }
+  ],
   "last_frame_hold_frames": 10,
-  "note": "hold last frame 10 extra frame-durations (user request: +5 more on top of prior 5). This item's 90_pack folder holds packs for BOTH user-requested ranges (012-063 and 063-097); the 11_clip range at build time selects which one a run (re)generates."
+  "note": "hold last frame 10 extra frame-durations (user request: +5 more on top of prior 5). This item's 90_pack folder holds packs for BOTH user-requested ranges (012-063 and 063-097); the 11_clip range at build time selects which one a run (re)generates.",
+  "playback_speed": 0.8,
+  "max_total_ms": 5000,
+  "keep_aspect": false,
+  "hstack": 1
 }

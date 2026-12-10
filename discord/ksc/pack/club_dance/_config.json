@@ -1,1 +1,16 @@
-{"keep_aspect":true,"hstack":3,"playback_speed":1.0,"max_total_ms":null,"outputs":[{"format":"webp","size":279,"max_bytes":null,"legacy_truecolor":true}],"note":"3 copies side by side (480x279), 1x speed, no limits; size = frame height"}
+{
+  "outputs": [
+    {
+      "format": "webp",
+      "size": 279,
+      "max_bytes": null,
+      "legacy_truecolor": true
+    }
+  ],
+  "keep_aspect": true,
+  "hstack": 3,
+  "playback_speed": 1.0,
+  "max_total_ms": null,
+  "note": "3 copies side by side (480x279), 1x speed, no limits; size = frame height",
+  "last_frame_hold_frames": 0
+}

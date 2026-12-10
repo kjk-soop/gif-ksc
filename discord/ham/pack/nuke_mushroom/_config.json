@@ -1,11 +1,34 @@
 {
+  "outputs": [
+    {
+      "format": "webp",
+      "size": 128,
+      "max_bytes": 999999999
+    },
+    {
+      "format": "apng",
+      "size": 240,
+      "max_bytes": 999999999
+    },
+    {
+      "format": "webp",
+      "size": 320,
+      "max_bytes": 999999999,
+      "legacy_truecolor": true
+    },
+    {
+      "format": "webp",
+      "size": 320,
+      "max_bytes": 999999999
+    }
+  ],
   "max_total_ms": 999999999,
   "playback_speed": 0.8,
-  "outputs": [
-    {"format": "webp", "size": 128, "max_bytes": 999999999},
-    {"format": "apng", "size": 240, "max_bytes": 999999999},
-    {"format": "webp", "size": 320, "max_bytes": 999999999, "legacy_truecolor": true},
-    {"format": "webp", "size": 320, "max_bytes": 999999999}
-  ],
-  "note": "2026-11-04: user request - no size/frame/time limits: max_bytes unbounded, max_total_ms unbounded, all 121 frames kept"
+  "note": "2026-11-04: user request - no size/frame/time limits: max_bytes unbounded, max_total_ms unbounded, all 121 frames kept",
+  "ic_pack_frames": 50,
+  "ic_frame_ms": 100,
+  "tc_frame_ms": 104,
+  "last_frame_hold_frames": 0,
+  "keep_aspect": false,
+  "hstack": 1
 }

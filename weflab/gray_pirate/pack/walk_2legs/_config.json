@@ -1,3 +1,33 @@
 {
-  "playback_speed": 0.7
+  "outputs": [
+    {
+      "format": "webp",
+      "size": 128,
+      "max_bytes": 8000000
+    },
+    {
+      "format": "apng",
+      "size": 240,
+      "max_bytes": 100000000
+    },
+    {
+      "format": "webp",
+      "size": 320,
+      "max_bytes": 8000000,
+      "legacy_truecolor": true
+    },
+    {
+      "format": "webp",
+      "size": 320,
+      "max_bytes": 8000000
+    }
+  ],
+  "playback_speed": 0.7,
+  "ic_pack_frames": 76,
+  "ic_frame_ms": 59,
+  "tc_frame_ms": 59,
+  "last_frame_hold_frames": 0,
+  "max_total_ms": 5000,
+  "keep_aspect": false,
+  "hstack": 1
 }

@@ -1,5 +1,4 @@
 {
-  "max_total_ms": 100000,
   "outputs": [
     {
       "format": "webp",
@@ -23,5 +22,13 @@
       "max_bytes": 1000000000
     }
   ],
-  "note": "no byte/time/frame caps (user 2026-10-29): all 145 frames packed, playback time uncapped."
+  "max_total_ms": 100000,
+  "note": "no byte/time/frame caps (user 2026-10-29): all 145 frames packed, playback time uncapped.",
+  "ic_pack_frames": 145,
+  "ic_frame_ms": 34,
+  "tc_frame_ms": 34,
+  "last_frame_hold_frames": 0,
+  "playback_speed": 0.8,
+  "keep_aspect": false,
+  "hstack": 1
 }
