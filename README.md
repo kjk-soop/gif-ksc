@@ -1,7 +1,5 @@
 # gif-ksc
 
-## 팩킹 결과물 읽는 법
-
 ### 색상 방식
 | 방식 | 설명 |
 |---|---|
@@ -32,7 +30,12 @@
 
 폴더의 `_config.json`은 그 포즈를 팩킹할 때 확정된 설정값
 
-## discord/ham (<a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fdiscord%2Fham%2Fpack" target="_blank" rel="noopener">다운로드</a>)
+## 다운로드 방법
+
+제목 옆에 다운로드를 클릭하시면 **전체 다운로드**  
+아래 이미지를 클릭하면 해당 이미지를 클릭하면 **개별 다운로드**
+
+## discord/ham (<a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fdiscord%2Fham%2Fpack" target="_blank" rel="noopener">전체 다운로드</a>)
 
 |   |   |   |
 |---|---|---|
@@ -41,7 +44,7 @@
 | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fdiscord%2Fham%2Fpack%2Flaugh" target="_blank" rel="noopener"><img src="discord/ham/pack/laugh/laugh_016-076_54_0.058_320_ic.webp" width="160" alt="laugh"></a> | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fdiscord%2Fham%2Fpack%2Fmovie" target="_blank" rel="noopener"><img src="discord/ham/pack/movie/movie_063-097_35_0.052_320_ic.webp" width="160" alt="movie"></a> | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fdiscord%2Fham%2Fpack%2Fnuke_mushroom" target="_blank" rel="noopener"><img src="discord/ham/pack/nuke_mushroom/nuke_mushroom_001-121_50_0.100_320_ic.webp" width="160" alt="nuke_mushroom"></a> |
 | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fdiscord%2Fham%2Fpack%2Fsearch" target="_blank" rel="noopener"><img src="discord/ham/pack/search/search_005-095_56_0.084_320_ic.webp" width="160" alt="search"></a> | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fdiscord%2Fham%2Fpack%2Fthink" target="_blank" rel="noopener"><img src="discord/ham/pack/think/think_044-097_54_0.052_320_ic.webp" width="160" alt="think"></a> | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fdiscord%2Fham%2Fpack%2Fwave" target="_blank" rel="noopener"><img src="discord/ham/pack/wave/wave_011-081_60_0.061_320_ic.webp" width="160" alt="wave"></a> |
 
-## discord/ksc (<a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fdiscord%2Fksc%2Fpack" target="_blank" rel="noopener">다운로드</a>)
+## discord/ksc (<a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fdiscord%2Fksc%2Fpack" target="_blank" rel="noopener">전체 다운로드</a>)
 
 |   |   |   |
 |---|---|---|
@@ -54,54 +57,54 @@
 | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fdiscord%2Fksc%2Fpack%2Frobber" target="_blank" rel="noopener"><img src="discord/ksc/pack/robber/robber_08-97_40_0.116_320_ic.webp" width="160" alt="robber"></a> | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fdiscord%2Fksc%2Fpack%2Fwork_sigh" target="_blank" rel="noopener"><img src="discord/ksc/pack/work_sigh/work_sigh_012-097_40_0.111_320_ic.webp" width="160" alt="work_sigh"></a> | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fdiscord%2Fksc%2Fpack%2Fwork_think" target="_blank" rel="noopener"><img src="discord/ksc/pack/work_think/work_think_051-097_45_0.054_320_ic.webp" width="160" alt="work_think"></a> |
 | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fdiscord%2Fksc%2Fpack%2Fyawn" target="_blank" rel="noopener"><img src="discord/ksc/pack/yawn/yawn_18-82_40_0.084_320_ic.webp" width="160" alt="yawn"></a> |   |   |
 
-## discord/letter (<a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fdiscord%2Fletter%2Fpack" target="_blank" rel="noopener">다운로드</a>)
+## discord/letter (<a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fdiscord%2Fletter%2Fpack" target="_blank" rel="noopener">전체 다운로드</a>)
 
 |   |   |   |
 |---|---|---|
 | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fdiscord%2Fletter%2Fpack%2Fex" target="_blank" rel="noopener"><img src="discord/letter/pack/ex/ex_045-097_53_0.052_320_ic.webp" width="160" alt="ex"></a> | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fdiscord%2Fletter%2Fpack%2Fksc" target="_blank" rel="noopener"><img src="discord/letter/pack/ksc/ksc_047-097_51_0.052_320_ic.webp" width="160" alt="ksc"></a> | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fdiscord%2Fletter%2Fpack%2Fkscex" target="_blank" rel="noopener"><img src="discord/letter/pack/kscex/kscex_045-097_53_0.052_320_ic.webp" width="160" alt="kscex"></a> |
 
-## hd_size/ksc (<a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fhd_size%2Fksc%2Fpack" target="_blank" rel="noopener">다운로드</a>)
+## hd_size/ksc (<a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fhd_size%2Fksc%2Fpack" target="_blank" rel="noopener">전체 다운로드</a>)
 
 |   |   |   |
 |---|---|---|
 | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fhd_size%2Fksc%2Fpack%2Fbackground" target="_blank" rel="noopener"><img src="hd_size/ksc/pack/background/background_111-241_260_0.104_640x360.webp" width="160" alt="background"></a> | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fhd_size%2Fksc%2Fpack%2Fgaming_room" target="_blank" rel="noopener"><img src="hd_size/ksc/pack/gaming_room/gaming_room_028-121_94_0.042_hold10_640x360.webp" width="160" alt="gaming_room"></a> | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fhd_size%2Fksc%2Fpack%2Fop_stylemorph_zoom" target="_blank" rel="noopener"><img src="hd_size/ksc/pack/op_stylemorph_zoom/op_stylemorph_zoom_009-241_233_0.042_640x360.webp" width="160" alt="op_stylemorph_zoom"></a> |
 
-## weflab/base (<a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fbase%2Fpack" target="_blank" rel="noopener">다운로드</a>)
+## weflab/base (<a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fbase%2Fpack" target="_blank" rel="noopener">전체 다운로드</a>)
 
 |   |   |   |
 |---|---|---|
 | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fbase%2Fpack%2Fangry" target="_blank" rel="noopener"><img src="weflab/base/pack/angry/angry_043-097_55_0.059_320_ic.webp" width="160" alt="angry"></a> | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fbase%2Fpack%2Fhappy" target="_blank" rel="noopener"><img src="weflab/base/pack/happy/happy_006-095_90_0.056_320_ic.webp" width="160" alt="happy"></a> | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fbase%2Fpack%2Fsad" target="_blank" rel="noopener"><img src="weflab/base/pack/sad/sad_023-097_75_0.059_320_ic.webp" width="160" alt="sad"></a> |
 | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fbase%2Fpack%2Fstay" target="_blank" rel="noopener"><img src="weflab/base/pack/stay/stay_031-097_67_0.059_320_ic.webp" width="160" alt="stay"></a> | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fbase%2Fpack%2Fwalk_2legs" target="_blank" rel="noopener"><img src="weflab/base/pack/walk_2legs/walk_2legs_015-095_81_0.060_320_ic.webp" width="160" alt="walk_2legs"></a> | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fbase%2Fpack%2Fwalk_4legs" target="_blank" rel="noopener"><img src="weflab/base/pack/walk_4legs/walk_4legs_050-095_46_0.060_320_ic.webp" width="160" alt="walk_4legs"></a> |
 
-## weflab/blue_ninja (<a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fblue_ninja%2Fpack" target="_blank" rel="noopener">다운로드</a>)
+## weflab/blue_ninja (<a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fblue_ninja%2Fpack" target="_blank" rel="noopener">전체 다운로드</a>)
 
 |   |   |   |
 |---|---|---|
 | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fblue_ninja%2Fpack%2Fangry" target="_blank" rel="noopener"><img src="weflab/blue_ninja/pack/angry/angry_039-097_59_0.059_320_ic.webp" width="160" alt="angry"></a> | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fblue_ninja%2Fpack%2Fcry" target="_blank" rel="noopener"><img src="weflab/blue_ninja/pack/cry/cry_012-097_60_0.083_320_ic.webp" width="160" alt="cry"></a> | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fblue_ninja%2Fpack%2Fhappy" target="_blank" rel="noopener"><img src="weflab/blue_ninja/pack/happy/happy_046-097_52_0.059_320_ic.webp" width="160" alt="happy"></a> |
 | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fblue_ninja%2Fpack%2Fstay" target="_blank" rel="noopener"><img src="weflab/blue_ninja/pack/stay/stay_051-097_47_0.059_320_ic.webp" width="160" alt="stay"></a> | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fblue_ninja%2Fpack%2Fwalk_2legs" target="_blank" rel="noopener"><img src="weflab/blue_ninja/pack/walk_2legs/walk_2legs_039-097_59_0.059_320_ic.webp" width="160" alt="walk_2legs"></a> |   |
 
-## weflab/gray_pirate (<a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fgray_pirate%2Fpack" target="_blank" rel="noopener">다운로드</a>)
+## weflab/gray_pirate (<a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fgray_pirate%2Fpack" target="_blank" rel="noopener">전체 다운로드</a>)
 
 |   |   |   |
 |---|---|---|
 | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fgray_pirate%2Fpack%2Fangry" target="_blank" rel="noopener"><img src="weflab/gray_pirate/pack/angry/angry_019-046_28_0.059_320_ic.webp" width="160" alt="angry"></a> | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fgray_pirate%2Fpack%2Fcry" target="_blank" rel="noopener"><img src="weflab/gray_pirate/pack/cry/cry_025-097_73_0.059_320_ic.webp" width="160" alt="cry"></a> | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fgray_pirate%2Fpack%2Fhappy" target="_blank" rel="noopener"><img src="weflab/gray_pirate/pack/happy/happy_007-097_91_0.055_320_ic.webp" width="160" alt="happy"></a> |
 | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fgray_pirate%2Fpack%2Fstay" target="_blank" rel="noopener"><img src="weflab/gray_pirate/pack/stay/stay_020-097_78_0.059_320_ic.webp" width="160" alt="stay"></a> | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fgray_pirate%2Fpack%2Fwalk_2legs" target="_blank" rel="noopener"><img src="weflab/gray_pirate/pack/walk_2legs/walk_2legs_022-097_76_0.059_320_ic.webp" width="160" alt="walk_2legs"></a> |   |
 
-## weflab/lightblue_student (<a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Flightblue_student%2Fpack" target="_blank" rel="noopener">다운로드</a>)
+## weflab/lightblue_student (<a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Flightblue_student%2Fpack" target="_blank" rel="noopener">전체 다운로드</a>)
 
 |   |   |   |
 |---|---|---|
 | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Flightblue_student%2Fpack%2Fangry" target="_blank" rel="noopener"><img src="weflab/lightblue_student/pack/angry/angry_swing_060-097_38_0.059_320_ic.webp" width="160" alt="angry"></a> | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Flightblue_student%2Fpack%2Fcry" target="_blank" rel="noopener"><img src="weflab/lightblue_student/pack/cry/cry_071-097_27_0.059_320_ic.webp" width="160" alt="cry"></a> | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Flightblue_student%2Fpack%2Fhappy" target="_blank" rel="noopener"><img src="weflab/lightblue_student/pack/happy/happy_040-097_58_0.059_320_ic.webp" width="160" alt="happy"></a> |
 | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Flightblue_student%2Fpack%2Fstay" target="_blank" rel="noopener"><img src="weflab/lightblue_student/pack/stay/stay_051-097_47_0.059_320_ic.webp" width="160" alt="stay"></a> | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Flightblue_student%2Fpack%2Fwalk_2legs" target="_blank" rel="noopener"><img src="weflab/lightblue_student/pack/walk_2legs/walk_2legs_032-097_66_0.059_320_ic.webp" width="160" alt="walk_2legs"></a> |   |
 
-## weflab/red_crab (<a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fred_crab%2Fpack" target="_blank" rel="noopener">다운로드</a>)
+## weflab/red_crab (<a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fred_crab%2Fpack" target="_blank" rel="noopener">전체 다운로드</a>)
 
 |   |   |   |
 |---|---|---|
 | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fred_crab%2Fpack%2Fangry" target="_blank" rel="noopener"><img src="weflab/red_crab/pack/angry/angry_015-097_60_0.081_320_ic.webp" width="160" alt="angry"></a> | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fred_crab%2Fpack%2Fhappy" target="_blank" rel="noopener"><img src="weflab/red_crab/pack/happy/happy_045-097_53_0.059_320_ic.webp" width="160" alt="happy"></a> | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fred_crab%2Fpack%2Fsad" target="_blank" rel="noopener"><img src="weflab/red_crab/pack/sad/sad_059-097_39_0.059_320_ic.webp" width="160" alt="sad"></a> |
 | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fred_crab%2Fpack%2Fstay" target="_blank" rel="noopener"><img src="weflab/red_crab/pack/stay/stay_050-097_48_0.059_320_ic.webp" width="160" alt="stay"></a> | <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fred_crab%2Fpack%2Fwalk_2legs" target="_blank" rel="noopener"><img src="weflab/red_crab/pack/walk_2legs/walk_2legs_031-097_67_0.059_320_ic.webp" width="160" alt="walk_2legs"></a> |   |
 
-## weflab/white_gentleman (<a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fwhite_gentleman%2Fpack" target="_blank" rel="noopener">다운로드</a>)
+## weflab/white_gentleman (<a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fwhite_gentleman%2Fpack" target="_blank" rel="noopener">전체 다운로드</a>)
 
 |   |   |   |
 |---|---|---|
