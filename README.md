@@ -5,16 +5,16 @@
 ### 색상 방식
 | 방식 | 설명 |
 |---|---|
-| **ic** (indexed color) | 용량 작음, 화질 낮음. 팔레트 색상으로 줄인 방식임. 같은 크기에서 tc의 약 1/3 용량임 |
-| **tc** (true color) | 용량 큼, 화질 높음. 양자화 전 원본 색상을 그대로 쓰는 방식임 |
+| **ic**<br>(indexed color) | 용량 작음, 화질 낮음. 팔레트 색상으로 줄인 방식임. 같은 크기에서 tc의 약 1/3 용량 |
+| **tc**<br>(true color) | 용량 큼, 화질 높음. 양자화 전 원본 색상을 그대로 쓰는 방식 |
 
 ### 파일 종류
 | 파일 | 용도 |
 |---|---|
-| `128_ic.webp` | 이모지용임 |
+| `128_ic.webp` | 이모지용 |
 | `240_ic.png` | 디스코드 스티커용 (APNG). (512 KB 제한) |
-| `320_ic.webp` | 원본 사이즈 ic임 |
-| `320_tc.webp` | 원본 사이즈 tc임 |
+| `320_ic.webp` | 원본 사이즈 ic |
+| `320_tc.webp` | 원본 사이즈 tc |
 
 ### 파일명
 ```
@@ -23,16 +23,18 @@
 ```
 | 항목 | 예 | 뜻 |
 |---|---|---|
-| 이름 | `apologize` | 포즈 이름임 |
-| 프레임 범위 | `007-097` | 원본 클립에서 잘라 쓴 프레임 번호 구간임 |
-| 프레임 수 | `54` | 파일에 실제로 들어간 프레임 수임 (ic와 tc는 서로 다를 수 있음) |
-| 재생속도 | `0.087` | 프레임 하나가 보이는 시간(초)임. 0.087 = 87ms |
-| 이미지 크기 | `320` | px임 |
+| 이름 | `apologize` | 포즈 이름 |
+| 프레임 범위 | `007-097` | 원본 클립에서 잘라 쓴 프레임 번호 구간 |
+| 프레임 수 | `54` | 파일에 실제로 들어간 프레임 수 (ic와 tc는 서로 다를 수 있음) |
+| 재생속도 | `0.087` | 프레임 하나가 보이는 시간(초) |
+| 이미지 크기 | `320` | 이미지 크기(px) |
 | 색상 방식 | `ic` / `tc` | 위 표 참고 |
 
-폴더의 `_config.json`은 그 포즈를 팩킹할 때 확정된 설정값임.
+폴더의 `_config.json`은 그 포즈를 팩킹할 때 확정된 설정값
 
 ## discord/ham
+
+[pack 폴더 zip 다운로드](https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fdiscord%2Fham%2Fpack)
 
 |   |   |   |
 |---|---|---|
@@ -42,6 +44,8 @@
 | <a href="discord/ham/pack/search"><img src="discord/ham/pack/search/search_005-095_56_0.084_320_ic.webp" width="160" alt="search"></a> | <a href="discord/ham/pack/think"><img src="discord/ham/pack/think/think_044-097_54_0.052_320_ic.webp" width="160" alt="think"></a> | <a href="discord/ham/pack/wave"><img src="discord/ham/pack/wave/wave_011-081_60_0.061_320_ic.webp" width="160" alt="wave"></a> |
 
 ## discord/ksc
+
+[pack 폴더 zip 다운로드](https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fdiscord%2Fksc%2Fpack)
 
 |   |   |   |
 |---|---|---|
@@ -56,17 +60,23 @@
 
 ## discord/letter
 
+[pack 폴더 zip 다운로드](https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fdiscord%2Fletter%2Fpack)
+
 |   |   |   |
 |---|---|---|
 | <a href="discord/letter/pack/ex"><img src="discord/letter/pack/ex/ex_045-097_53_0.052_320_ic.webp" width="160" alt="ex"></a> | <a href="discord/letter/pack/ksc"><img src="discord/letter/pack/ksc/ksc_047-097_51_0.052_320_ic.webp" width="160" alt="ksc"></a> | <a href="discord/letter/pack/kscex"><img src="discord/letter/pack/kscex/kscex_045-097_53_0.052_320_ic.webp" width="160" alt="kscex"></a> |
 
 ## hd_size/ksc
 
+[pack 폴더 zip 다운로드](https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fhd_size%2Fksc%2Fpack)
+
 |   |   |   |
 |---|---|---|
 | <a href="hd_size/ksc/pack/background"><img src="hd_size/ksc/pack/background/background_111-241_260_0.104_640x360.webp" width="160" alt="background"></a> | <a href="hd_size/ksc/pack/gaming_room"><img src="hd_size/ksc/pack/gaming_room/gaming_room_028-121_94_0.042_hold10_640x360.webp" width="160" alt="gaming_room"></a> | <a href="hd_size/ksc/pack/op_stylemorph_zoom"><img src="hd_size/ksc/pack/op_stylemorph_zoom/op_stylemorph_zoom_009-241_233_0.042_640x360.webp" width="160" alt="op_stylemorph_zoom"></a> |
 
 ## weflab/base
+
+[pack 폴더 zip 다운로드](https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fbase%2Fpack)
 
 |   |   |   |
 |---|---|---|
@@ -75,12 +85,16 @@
 
 ## weflab/blue_ninja
 
+[pack 폴더 zip 다운로드](https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fblue_ninja%2Fpack)
+
 |   |   |   |
 |---|---|---|
 | <a href="weflab/blue_ninja/pack/angry"><img src="weflab/blue_ninja/pack/angry/angry_039-097_59_0.059_320_ic.webp" width="160" alt="angry"></a> | <a href="weflab/blue_ninja/pack/cry"><img src="weflab/blue_ninja/pack/cry/cry_012-097_60_0.083_320_ic.webp" width="160" alt="cry"></a> | <a href="weflab/blue_ninja/pack/happy"><img src="weflab/blue_ninja/pack/happy/happy_046-097_52_0.059_320_ic.webp" width="160" alt="happy"></a> |
 | <a href="weflab/blue_ninja/pack/stay"><img src="weflab/blue_ninja/pack/stay/stay_051-097_47_0.059_320_ic.webp" width="160" alt="stay"></a> | <a href="weflab/blue_ninja/pack/walk_2legs"><img src="weflab/blue_ninja/pack/walk_2legs/walk_2legs_039-097_59_0.059_320_ic.webp" width="160" alt="walk_2legs"></a> |   |
 
 ## weflab/gray_pirate
+
+[pack 폴더 zip 다운로드](https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fgray_pirate%2Fpack)
 
 |   |   |   |
 |---|---|---|
@@ -89,6 +103,8 @@
 
 ## weflab/lightblue_student
 
+[pack 폴더 zip 다운로드](https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Flightblue_student%2Fpack)
+
 |   |   |   |
 |---|---|---|
 | <a href="weflab/lightblue_student/pack/angry"><img src="weflab/lightblue_student/pack/angry/angry_swing_060-097_38_0.059_320_ic.webp" width="160" alt="angry"></a> | <a href="weflab/lightblue_student/pack/cry"><img src="weflab/lightblue_student/pack/cry/cry_071-097_27_0.059_320_ic.webp" width="160" alt="cry"></a> | <a href="weflab/lightblue_student/pack/happy"><img src="weflab/lightblue_student/pack/happy/happy_040-097_58_0.059_320_ic.webp" width="160" alt="happy"></a> |
@@ -96,12 +112,16 @@
 
 ## weflab/red_crab
 
+[pack 폴더 zip 다운로드](https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fred_crab%2Fpack)
+
 |   |   |   |
 |---|---|---|
 | <a href="weflab/red_crab/pack/angry"><img src="weflab/red_crab/pack/angry/angry_015-097_60_0.081_320_ic.webp" width="160" alt="angry"></a> | <a href="weflab/red_crab/pack/happy"><img src="weflab/red_crab/pack/happy/happy_045-097_53_0.059_320_ic.webp" width="160" alt="happy"></a> | <a href="weflab/red_crab/pack/sad"><img src="weflab/red_crab/pack/sad/sad_059-097_39_0.059_320_ic.webp" width="160" alt="sad"></a> |
 | <a href="weflab/red_crab/pack/stay"><img src="weflab/red_crab/pack/stay/stay_050-097_48_0.059_320_ic.webp" width="160" alt="stay"></a> | <a href="weflab/red_crab/pack/walk_2legs"><img src="weflab/red_crab/pack/walk_2legs/walk_2legs_031-097_67_0.059_320_ic.webp" width="160" alt="walk_2legs"></a> |   |
 
 ## weflab/white_gentleman
+
+[pack 폴더 zip 다운로드](https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-ksc%2Ftree%2Fmaster%2Fweflab%2Fwhite_gentleman%2Fpack)
 
 |   |   |   |
 |---|---|---|
