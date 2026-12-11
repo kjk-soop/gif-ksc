@@ -5,16 +5,16 @@
 ### 색상 방식
 | 방식 | 용량 | 화질 | 설명 |
 |---|---|---|---|
-| **ic** (indexed color) | ⬇️ 작음 | ⬇️ 낮음 | 팔레트 색상으로 줄인 방식. 같은 크기에서 tc의 약 1/3 용량 |
-| **tc** (true color) | ⬆️ 큼 | ⬆️ 높음 | 양자화 전 원본 색상을 그대로 쓰는 방식 |
+| **ic** (indexed color) | ⬇️ 작음 | ⬇️ 낮음 | 팔레트 색상으로 줄인 방식임. 같은 크기에서 tc의 약 1/3 용량임 |
+| **tc** (true color) | ⬆️ 큼 | ⬆️ 높음 | 양자화 전 원본 색상을 그대로 쓰는 방식임 |
 
 ### 파일 종류
 | 파일 | 용도 |
 |---|---|
-| `128_ic.webp` | 이모지용 |
-| `240_ic.png` | 디스코드 스티커용 (APNG). 512 KB를 넘으면 프레임을 버리는 대신 8 px씩(240, 232, …) 줄이며, 파일명의 크기는 실제 크기 |
-| `320_ic.webp` | 원본 사이즈 ic |
-| `320_tc.webp` | 원본 사이즈 tc |
+| `128_ic.webp` | 이모지용임 |
+| `240_ic.png` | 디스코드 스티커용 (APNG). (512 KB 제한) |
+| `320_ic.webp` | 원본 사이즈 ic임 |
+| `320_tc.webp` | 원본 사이즈 tc임 |
 
 ### 파일명
 ```
@@ -23,18 +23,14 @@
 ```
 | 항목 | 예 | 뜻 |
 |---|---|---|
-| 이름 | `apologize` | 포즈 이름 |
-| 프레임 범위 | `007-097` | 원본 클립에서 잘라 쓴 프레임 번호 구간 |
-| 프레임 수 | `54` | 파일에 실제로 들어간 프레임 수 (ic와 tc는 서로 다를 수 있음) |
-| 재생속도 | `0.087` | 프레임 하나가 보이는 시간(초). 0.087 = 87ms |
-| 이미지 크기 | `320` | px |
+| 이름 | `apologize` | 포즈 이름임 |
+| 프레임 범위 | `007-097` | 원본 클립에서 잘라 쓴 프레임 번호 구간임 |
+| 프레임 수 | `54` | 파일에 실제로 들어간 프레임 수임 (ic와 tc는 서로 다를 수 있음) |
+| 재생속도 | `0.087` | 프레임 하나가 보이는 시간(초)임. 0.087 = 87ms |
+| 이미지 크기 | `320` | px임 |
 | 색상 방식 | `ic` / `tc` | 위 표 참고 |
 
-폴더의 `_config.json`은 그 포즈를 팩킹할 때 확정된 설정값입니다.
-
-## 320 미리보기
-
-포즈마다 320 ic를 대표 이미지로 보여 주고, ic가 없으면 320 tc를 보여 줍니다. 클릭하면 해당 팩킹 폴더로 이동합니다.
+폴더의 `_config.json`은 그 포즈를 팩킹할 때 확정된 설정값임.
 
 ## discord/ham
 
@@ -52,16 +48,23 @@
 | <a href="discord/ksc/pack/apologize"><img src="discord/ksc/pack/apologize/apologize_007-097_54_0.087_320_ic.webp" width="160" alt="apologize"></a> | <a href="discord/ksc/pack/awkward"><img src="discord/ksc/pack/awkward/awkward_38-97_40_0.077_320_ic.webp" width="160" alt="awkward"></a> | <a href="discord/ksc/pack/bed_goodnight"><img src="discord/ksc/pack/bed_goodnight/bed_goodnight_023-097_40_0.097_320_ic.webp" width="160" alt="bed_goodnight"></a> |
 | <a href="discord/ksc/pack/bed_jump"><img src="discord/ksc/pack/bed_jump/bed_jump_014-097_40_0.108_320_ic.webp" width="160" alt="bed_jump"></a> | <a href="discord/ksc/pack/bed_launch"><img src="discord/ksc/pack/bed_launch/bed_launch_001-097_40_0.125_320_ic.webp" width="160" alt="bed_launch"></a> | <a href="discord/ksc/pack/chase"><img src="discord/ksc/pack/chase/chase_025-094_48_0.075_320_ic.webp" width="160" alt="chase"></a> |
 | <a href="discord/ksc/pack/clap_thumbsup"><img src="discord/ksc/pack/clap_thumbsup/clap_thumbsup_09-97_40_0.115_320_ic.webp" width="160" alt="clap_thumbsup"></a> | <a href="discord/ksc/pack/clap_wtp"><img src="discord/ksc/pack/clap_wtp/clap_wtp_09-73_40_0.084_320_ic.webp" width="160" alt="clap_wtp"></a> | <a href="discord/ksc/pack/clock_me_out_combine"><img src="discord/ksc/pack/clock_me_out_combine/clock_me_out_combine_001-239_239_0.047_320_ic.webp" width="160" alt="clock_me_out_combine"></a> |
-| <a href="discord/ksc/pack/coffee"><img src="discord/ksc/pack/coffee/coffee_23-97_40_0.097_320_ic.webp" width="160" alt="coffee"></a> | <a href="discord/ksc/pack/crazy_glasses"><img src="discord/ksc/pack/crazy_glasses/crazy_glasses_028-097_34_0.106_320_ic.webp" width="160" alt="crazy_glasses"></a> | <a href="discord/ksc/pack/gimme_mallet"><img src="discord/ksc/pack/gimme_mallet/gimme_mallet_016-055_40_0.052_320_ic.webp" width="160" alt="gimme_mallet"></a> |
-| <a href="discord/ksc/pack/gimme_money"><img src="discord/ksc/pack/gimme_money/gimme_money_019-066_40_0.062_320_ic.webp" width="160" alt="gimme_money"></a> | <a href="discord/ksc/pack/handstand_bow"><img src="discord/ksc/pack/handstand_bow/handstand_bow_009-097_60_0.076_320_ic.webp" width="160" alt="handstand_bow"></a> | <a href="discord/ksc/pack/hospital_cold"><img src="discord/ksc/pack/hospital_cold/hospital_cold_024-193_170_0.035_320_ic.webp" width="160" alt="hospital_cold"></a> |
-| <a href="discord/ksc/pack/hospital_cry"><img src="discord/ksc/pack/hospital_cry/hospital_cry_105-193_40_0.115_320_ic.webp" width="160" alt="hospital_cry"></a> | <a href="discord/ksc/pack/kick_out"><img src="discord/ksc/pack/kick_out/kick_out_014-097_44_0.098_320_ic.webp" width="160" alt="kick_out"></a> | <a href="discord/ksc/pack/robber"><img src="discord/ksc/pack/robber/robber_08-97_40_0.116_320_ic.webp" width="160" alt="robber"></a> |
-| <a href="discord/ksc/pack/work_sigh"><img src="discord/ksc/pack/work_sigh/work_sigh_012-097_40_0.111_320_ic.webp" width="160" alt="work_sigh"></a> | <a href="discord/ksc/pack/work_think"><img src="discord/ksc/pack/work_think/work_think_051-097_45_0.054_320_ic.webp" width="160" alt="work_think"></a> | <a href="discord/ksc/pack/yawn"><img src="discord/ksc/pack/yawn/yawn_18-82_40_0.084_320_ic.webp" width="160" alt="yawn"></a> |
+| <a href="discord/ksc/pack/club_dance"><img src="discord/ksc/pack/club_dance/club_dance_015-145_260_0.041_279_tc.webp" width="160" alt="club_dance"></a> | <a href="discord/ksc/pack/coffee"><img src="discord/ksc/pack/coffee/coffee_23-97_40_0.097_320_ic.webp" width="160" alt="coffee"></a> | <a href="discord/ksc/pack/crazy_glasses"><img src="discord/ksc/pack/crazy_glasses/crazy_glasses_028-097_34_0.106_320_ic.webp" width="160" alt="crazy_glasses"></a> |
+| <a href="discord/ksc/pack/gimme_mallet"><img src="discord/ksc/pack/gimme_mallet/gimme_mallet_016-055_40_0.052_320_ic.webp" width="160" alt="gimme_mallet"></a> | <a href="discord/ksc/pack/gimme_money"><img src="discord/ksc/pack/gimme_money/gimme_money_019-066_40_0.062_320_ic.webp" width="160" alt="gimme_money"></a> | <a href="discord/ksc/pack/handstand_bow"><img src="discord/ksc/pack/handstand_bow/handstand_bow_009-097_60_0.076_320_ic.webp" width="160" alt="handstand_bow"></a> |
+| <a href="discord/ksc/pack/hospital_cold"><img src="discord/ksc/pack/hospital_cold/hospital_cold_024-193_170_0.035_320_ic.webp" width="160" alt="hospital_cold"></a> | <a href="discord/ksc/pack/hospital_cry"><img src="discord/ksc/pack/hospital_cry/hospital_cry_105-193_40_0.115_320_ic.webp" width="160" alt="hospital_cry"></a> | <a href="discord/ksc/pack/kick_out"><img src="discord/ksc/pack/kick_out/kick_out_014-097_44_0.098_320_ic.webp" width="160" alt="kick_out"></a> |
+| <a href="discord/ksc/pack/robber"><img src="discord/ksc/pack/robber/robber_08-97_40_0.116_320_ic.webp" width="160" alt="robber"></a> | <a href="discord/ksc/pack/work_sigh"><img src="discord/ksc/pack/work_sigh/work_sigh_012-097_40_0.111_320_ic.webp" width="160" alt="work_sigh"></a> | <a href="discord/ksc/pack/work_think"><img src="discord/ksc/pack/work_think/work_think_051-097_45_0.054_320_ic.webp" width="160" alt="work_think"></a> |
+| <a href="discord/ksc/pack/yawn"><img src="discord/ksc/pack/yawn/yawn_18-82_40_0.084_320_ic.webp" width="160" alt="yawn"></a> |   |   |
 
 ## discord/letter
 
 |   |   |   |
 |---|---|---|
 | <a href="discord/letter/pack/ex"><img src="discord/letter/pack/ex/ex_045-097_53_0.052_320_ic.webp" width="160" alt="ex"></a> | <a href="discord/letter/pack/ksc"><img src="discord/letter/pack/ksc/ksc_047-097_51_0.052_320_ic.webp" width="160" alt="ksc"></a> | <a href="discord/letter/pack/kscex"><img src="discord/letter/pack/kscex/kscex_045-097_53_0.052_320_ic.webp" width="160" alt="kscex"></a> |
+
+## hd_size/ksc
+
+|   |   |   |
+|---|---|---|
+| <a href="hd_size/ksc/pack/background"><img src="hd_size/ksc/pack/background/background_111-241_260_0.104_640x360.webp" width="160" alt="background"></a> | <a href="hd_size/ksc/pack/gaming_room"><img src="hd_size/ksc/pack/gaming_room/gaming_room_028-121_94_0.042_hold10_640x360.webp" width="160" alt="gaming_room"></a> | <a href="hd_size/ksc/pack/op_stylemorph_zoom"><img src="hd_size/ksc/pack/op_stylemorph_zoom/op_stylemorph_zoom_009-241_233_0.042_640x360.webp" width="160" alt="op_stylemorph_zoom"></a> |
 
 ## weflab/base
 
