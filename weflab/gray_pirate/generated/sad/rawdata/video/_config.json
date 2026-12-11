@@ -16,6 +16,6 @@
     "generate_audio": false,
     "poll_interval_s": 10,
     "timeout_s": 300,
-    "keyframe": "output/weflab/gray_pirate/generated/cry/rawdata/image/base.png"
+    "keyframe": "output/weflab/gray_pirate/generated/sad/rawdata/image/base.png"
   }
 }
