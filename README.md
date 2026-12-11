@@ -95,7 +95,7 @@
 
 |   |   |   |
 |---|---|---|
-| <a href="weflab/red_crab/pack/angry"><img src="weflab/red_crab/pack/angry/angry_018-046_29_0.052_320_ic.webp" width="160" alt="angry"></a> | <a href="weflab/red_crab/pack/happy"><img src="weflab/red_crab/pack/happy/happy_045-097_53_0.059_320_ic.webp" width="160" alt="happy"></a> | <a href="weflab/red_crab/pack/sad"><img src="weflab/red_crab/pack/sad/sad_059-097_39_0.059_320_ic.webp" width="160" alt="sad"></a> |
+| <a href="weflab/red_crab/pack/angry"><img src="weflab/red_crab/pack/angry/angry_015-097_60_0.081_320_ic.webp" width="160" alt="angry"></a> | <a href="weflab/red_crab/pack/happy"><img src="weflab/red_crab/pack/happy/happy_045-097_53_0.059_320_ic.webp" width="160" alt="happy"></a> | <a href="weflab/red_crab/pack/sad"><img src="weflab/red_crab/pack/sad/sad_059-097_39_0.059_320_ic.webp" width="160" alt="sad"></a> |
 | <a href="weflab/red_crab/pack/stay"><img src="weflab/red_crab/pack/stay/stay_050-097_48_0.059_320_ic.webp" width="160" alt="stay"></a> | <a href="weflab/red_crab/pack/walk_2legs"><img src="weflab/red_crab/pack/walk_2legs/walk_2legs_031-097_67_0.059_320_ic.webp" width="160" alt="walk_2legs"></a> |   |
 
 ## weflab/white_gentleman
